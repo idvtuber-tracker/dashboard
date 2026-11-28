@@ -87497,14 +87497,14 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-11-29 02:17 WIB"
+    "generated_at": "2026-11-29 02:38 WIB"
   },
   "BjelPWwmQok": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
-    "status": "live",
-    "generated_at": "2026-11-29 02:17 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-29 02:38 WIB"
   },
   "YaXJDKtDvYM": {
     "org_slug": "prism-nova",
@@ -87532,7 +87532,7 @@
     "ch_slug": "silveryshore-ch",
     "ch_name": "Silveryshore Ch.",
     "status": "live",
-    "generated_at": "2026-11-29 02:17 WIB"
+    "generated_at": "2026-11-29 02:38 WIB"
   },
   "30DuxEA7J1s": {
     "org_slug": "pandavva",
@@ -87546,6 +87546,6 @@
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-11-29 02:17 WIB"
+    "generated_at": "2026-11-29 02:38 WIB"
   }
 }
