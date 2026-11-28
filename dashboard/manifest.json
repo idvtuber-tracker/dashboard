@@ -87497,7 +87497,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-11-29 05:16 WIB"
+    "generated_at": "2026-11-29 05:47 WIB"
   },
   "BjelPWwmQok": {
     "org_slug": "arvi-media",
@@ -87547,5 +87547,12 @@
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "vod",
     "generated_at": "2026-11-29 04:13 WIB"
+  },
+  "3GZqG1rsm40": {
+    "org_slug": "project-livium",
+    "ch_slug": "indira-naylarissa-ch-livipro",
+    "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-11-29 05:47 WIB"
   }
 }
