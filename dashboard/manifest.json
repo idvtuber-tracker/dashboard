@@ -87434,7 +87434,7 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-11-29 01:01 WIB"
+    "generated_at": "2026-11-29 01:16 WIB"
   },
   "Qzktaqp1BhU": {
     "org_slug": "whicker-butler",
@@ -87489,22 +87489,22 @@
     "org_slug": "distrct-7",
     "ch_slug": "eros-adras-ch",
     "ch_name": "Eros Adras Ch.",
-    "status": "live",
-    "generated_at": "2026-11-29 01:01 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-29 01:16 WIB"
   },
   "YL0Z8HCnCkE": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-11-29 01:01 WIB"
+    "generated_at": "2026-11-29 01:16 WIB"
   },
   "BjelPWwmQok": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-11-29 01:01 WIB"
+    "generated_at": "2026-11-29 01:16 WIB"
   },
   "YaXJDKtDvYM": {
     "org_slug": "prism-nova",
@@ -87532,6 +87532,13 @@
     "ch_slug": "silveryshore-ch",
     "ch_name": "Silveryshore Ch.",
     "status": "live",
-    "generated_at": "2026-11-29 01:01 WIB"
+    "generated_at": "2026-11-29 01:16 WIB"
+  },
+  "30DuxEA7J1s": {
+    "org_slug": "pandavva",
+    "ch_slug": "yudistira-yogendra-pandavva",
+    "ch_name": "Yudistira Yogendra 【PANDAVVA】",
+    "status": "live",
+    "generated_at": "2026-11-29 01:16 WIB"
   }
 }
