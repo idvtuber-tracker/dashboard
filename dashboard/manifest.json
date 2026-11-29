@@ -87665,7 +87665,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-11-29 18:43 WIB"
+    "generated_at": "2026-11-29 18:58 WIB"
   },
   "KX4u6BQhxgQ": {
     "org_slug": "vcosmix",
@@ -87735,7 +87735,7 @@
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
     "status": "live",
-    "generated_at": "2026-11-29 18:43 WIB"
+    "generated_at": "2026-11-29 18:58 WIB"
   },
   "ZODunegmPwY": {
     "org_slug": "yorukaze",
@@ -87756,6 +87756,13 @@
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2026-11-29 18:43 WIB"
+    "generated_at": "2026-11-29 18:58 WIB"
+  },
+  "fuxW1V0ANto": {
+    "org_slug": "afterain",
+    "ch_slug": "flein-ryst-afterain",
+    "ch_name": "Flein Ryst【AFTERAIN】",
+    "status": "live",
+    "generated_at": "2026-11-29 18:58 WIB"
   }
 }
