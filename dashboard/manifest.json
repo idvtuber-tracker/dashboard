@@ -87665,7 +87665,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-11-29 18:10 WIB"
+    "generated_at": "2026-11-29 18:25 WIB"
   },
   "KX4u6BQhxgQ": {
     "org_slug": "vcosmix",
@@ -87713,8 +87713,8 @@
     "org_slug": "anxia",
     "ch_slug": "scarla-catessa-anxia",
     "ch_name": "Scarla Catessa【ANXiA】",
-    "status": "live",
-    "generated_at": "2026-11-29 18:10 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-29 18:25 WIB"
   },
   "sNR3VjQEHfU": {
     "org_slug": "kymera",
@@ -87735,14 +87735,14 @@
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
     "status": "live",
-    "generated_at": "2026-11-29 18:10 WIB"
+    "generated_at": "2026-11-29 18:25 WIB"
   },
   "ZODunegmPwY": {
     "org_slug": "yorukaze",
     "ch_slug": "hessa-elainore-ch-yorukaze",
     "ch_name": "Hessa Elainore Ch.【Yorukaze】",
-    "status": "live",
-    "generated_at": "2026-11-29 18:10 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-29 18:25 WIB"
   },
   "4vMd4yvMmZk": {
     "org_slug": "afterain",
@@ -87756,6 +87756,6 @@
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2026-11-29 18:10 WIB"
+    "generated_at": "2026-11-29 18:25 WIB"
   }
 }
