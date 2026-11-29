@@ -87567,7 +87567,7 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "HRO1m_wV3a0": {
     "org_slug": "pandavva",
@@ -87644,14 +87644,14 @@
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "cNKDfckoVbo": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
-    "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "sz9TK-ew9Rk": {
     "org_slug": "nawasena-live",
@@ -87665,7 +87665,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "KX4u6BQhxgQ": {
     "org_slug": "vcosmix",
@@ -87679,14 +87679,14 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "gow_0S87wBM": {
     "org_slug": "magniv",
     "ch_slug": "cancncn-ezacancan-magniv",
     "ch_name": "CANCNCN -Ezacancan-【MagniV】",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "pPYoK-5c2Xw": {
     "org_slug": "nawasena-live",
@@ -87700,41 +87700,55 @@
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "BUWI2tZZcuo": {
     "org_slug": "prism-nova",
     "ch_slug": "thalia-symphonia-prism-nova",
     "ch_name": "Thalia Symphonia 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "2pTCcnav824": {
     "org_slug": "anxia",
     "ch_slug": "scarla-catessa-anxia",
     "ch_name": "Scarla Catessa【ANXiA】",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "sNR3VjQEHfU": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
-    "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "hutUH-yF9pU": {
     "org_slug": "whicker-butler",
     "ch_slug": "yukine-clawy-whicker-butler",
     "ch_name": "Yukine Clawy【Whicker Butler】",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
   },
   "OskuhrzXU6U": {
     "org_slug": "evren-community",
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
     "status": "live",
-    "generated_at": "2026-11-29 15:01 WIB"
+    "generated_at": "2026-11-29 15:33 WIB"
+  },
+  "ZODunegmPwY": {
+    "org_slug": "yorukaze",
+    "ch_slug": "hessa-elainore-ch-yorukaze",
+    "ch_name": "Hessa Elainore Ch.【Yorukaze】",
+    "status": "live",
+    "generated_at": "2026-11-29 15:33 WIB"
+  },
+  "4vMd4yvMmZk": {
+    "org_slug": "afterain",
+    "ch_slug": "nemu-yasumi-afterain",
+    "ch_name": "Nemu Yasumi 【AFTERAIN】",
+    "status": "live",
+    "generated_at": "2026-11-29 15:33 WIB"
   }
 }
