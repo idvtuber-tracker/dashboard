@@ -87567,7 +87567,7 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "HRO1m_wV3a0": {
     "org_slug": "pandavva",
@@ -87581,21 +87581,21 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "aLUUcp-lYxM": {
     "org_slug": "aisatset",
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
-    "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "GDNL2pF_5CE": {
     "org_slug": "aurora-project",
     "ch_slug": "aleeon-ch",
     "ch_name": "Aleeon Ch.",
     "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "fMJ2EIP2Ffw": {
     "org_slug": "aisatset",
@@ -87616,14 +87616,14 @@
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "OsSDFf6DDHg": {
     "org_slug": "distrct-7",
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "EEFEFw25gPk": {
     "org_slug": "utora",
@@ -87644,27 +87644,41 @@
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "cNKDfckoVbo": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "sz9TK-ew9Rk": {
     "org_slug": "nawasena-live",
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
-    "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-29 13:08 WIB"
   },
   "4tBRLzO9k-4": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-11-29 12:53 WIB"
+    "generated_at": "2026-11-29 13:08 WIB"
+  },
+  "KX4u6BQhxgQ": {
+    "org_slug": "vcosmix",
+    "ch_slug": "li-mingshu-ch",
+    "ch_name": "Li Mingshu Ch.",
+    "status": "live",
+    "generated_at": "2026-11-29 13:08 WIB"
+  },
+  "g9-HLFwr9J0": {
+    "org_slug": "neoespoir",
+    "ch_slug": "kurotsuki-amaris-ch",
+    "ch_name": "Kurotsuki Amaris Ch.",
+    "status": "live",
+    "generated_at": "2026-11-29 13:08 WIB"
   }
 }
