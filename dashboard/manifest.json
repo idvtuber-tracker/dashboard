@@ -88386,7 +88386,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-01 05:10 WIB"
+    "generated_at": "2026-12-01 05:26 WIB"
   },
   "1qyX9ZBZr1w": {
     "org_slug": "cozycazt",
@@ -88406,7 +88406,14 @@
     "org_slug": "miqela",
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
+    "status": "vod",
+    "generated_at": "2026-12-01 05:26 WIB"
+  },
+  "ku2SKl4N9Jw": {
+    "org_slug": "kanau-virtual",
+    "ch_slug": "luii-lafete-kanau-virtual",
+    "ch_name": "Luii Lafete【KANAU Virtual】",
     "status": "live",
-    "generated_at": "2026-12-01 05:10 WIB"
+    "generated_at": "2026-12-01 05:26 WIB"
   }
 }
