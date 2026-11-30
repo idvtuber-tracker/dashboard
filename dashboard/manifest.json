@@ -88043,14 +88043,14 @@
     "ch_slug": "yuura-yozakura-ch-livipro",
     "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-11-30 15:24 WIB"
+    "generated_at": "2026-11-30 16:10 WIB"
   },
   "vF3sQKSxtfE": {
     "org_slug": "vcosmix",
     "ch_slug": "miichan-chu-ch",
     "ch_name": "Miichan Chu Ch.",
-    "status": "live",
-    "generated_at": "2026-11-30 15:24 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-30 16:10 WIB"
   },
   "_g0NXE49ts0": {
     "org_slug": "project-livium",
@@ -88064,7 +88064,7 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-11-30 15:24 WIB"
+    "generated_at": "2026-11-30 16:10 WIB"
   },
   "_B-8Ir5xKT4": {
     "org_slug": "anxia",
@@ -88077,8 +88077,8 @@
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
-    "status": "live",
-    "generated_at": "2026-11-30 15:24 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-30 16:10 WIB"
   },
   "_uY9nEL0HOc": {
     "org_slug": "kymera",
@@ -88092,20 +88092,34 @@
     "ch_slug": "keiko-lynx-ch-villain",
     "ch_name": "Keiko Lynx Ch. #villain",
     "status": "live",
-    "generated_at": "2026-11-30 15:24 WIB"
+    "generated_at": "2026-11-30 16:10 WIB"
   },
   "6NozDtcGvgo": {
     "org_slug": "cozycazt",
     "ch_slug": "rannia-taiga-cozycazt",
     "ch_name": "Rannia Taiga 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-11-30 15:24 WIB"
+    "generated_at": "2026-11-30 16:10 WIB"
   },
   "HYtSz_HQZ84": {
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-11-30 15:24 WIB"
+    "generated_at": "2026-11-30 16:10 WIB"
+  },
+  "tQjmHF3gdNI": {
+    "org_slug": "laeta",
+    "ch_slug": "shiraishi-oriel-laeta",
+    "ch_name": "Shiraishi Oriel【LAETA】",
+    "status": "live",
+    "generated_at": "2026-11-30 16:10 WIB"
+  },
+  "_2Kbox97AAY": {
+    "org_slug": "kymera",
+    "ch_slug": "mythia-batford-ky-mera",
+    "ch_name": "Mythia Batford 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-11-30 16:10 WIB"
   }
 }
