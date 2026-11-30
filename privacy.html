@@ -212,9 +212,10 @@
 
   <div class="agreement-banner">
     <strong>Summary:</strong> IDVTuber Tracker collects publicly available YouTube
-    livestream statistics. We do not collect personal data from visitors. All YouTube
-    API data is automatically deleted after <strong>30 days</strong> in compliance
-    with the YouTube API Services Terms of Service.
+    statistics. We do not collect personal data from visitors. Raw data in our live
+    database is deleted after <strong>30 days</strong>. Aggregated per-stream and
+    per-channel statistics are copied to a separate long-term archive before
+    deletion, as described in sections 4 and 5.
   </div>
 
   <!-- TOC -->
@@ -269,6 +270,8 @@
       <li>Stream status (live / upcoming / ended)</li>
       <li>Scheduled start time and actual start time</li>
       <li>Timestamp of when the data point was collected</li>
+      <li>Channel-level public statistics, collected once per day: subscriber count (only where the channel makes it public), total view count, and video count</li>
+      <li>Per-stream summaries derived from the above (peak and average concurrent viewers, peak likes and comments, duration)</li>
     </ul>
     <div class="callout">
       <span class="callout-icon">ℹ</span>
@@ -364,15 +367,23 @@
       <h2>Storage &amp; Retention</h2>
     </div>
     <p>
-      Collected API data is stored in a PostgreSQL database hosted on Supabase.
-      Data is retained for a rolling <strong>30-day window</strong>. A scheduled
-      database job automatically deletes rows older than 30 days on a daily basis.
+      Collected API data is stored in a PostgreSQL database (the "live database").
+      Rows in the live database are retained for a rolling <strong>30-day window</strong>
+      and deleted automatically every day by a scheduled job.
+    </p>
+    <p>
+      Before deletion, summary statistics are copied to a long-term archive: an
+      SQLite file kept in a private repository. The archive holds per-stream
+      summaries and viewer time series, and the daily per-channel subscriber, view
+      and video counts. It is used only to display historical trends on this
+      Dashboard and contains no personal data about visitors or viewers.
     </p>
     <div class="highlight-box">
-      <p><strong>Retention period:</strong> 30 days</p>
-      <p><strong>Database host:</strong> Supabase (PostgreSQL)</p>
-      <p><strong>Deletion schedule:</strong> Daily at 03:00 UTC via pg_cron</p>
-    </div>
+      <p><strong>Live database retention:</strong> 30 days</p>
+      <p><strong>Long-term archive:</strong> per-stream and per-channel statistics, kept to show historical trends</p>
+      <p><strong>Live deletion schedule:</strong> daily at 03:00 UTC via pg_cron</p>
+      <p><strong>Database host:</strong> [your actual host: Supabase or Aiven]</p>
+    </div>       
     <p>
       The static Dashboard pages (HTML files) are hosted on GitHub Pages.
       These pages display aggregated statistics only and do not contain any
@@ -387,21 +398,21 @@
       <h2>Deletion</h2>
     </div>
     <p>
-      Individual data records older than 30 days are deleted automatically via a
-      pg_cron scheduled job running daily at 03:00 UTC.
+      Individual rows in the live database older than 30 days are deleted
+      automatically by a scheduled job running daily at 03:00 UTC.
     </p>
     <p>
       Users may also request deletion of any stored data by contacting us at
       <a href="mailto:idvtuber.tracker@gmail.com">idvtuber.tracker@gmail.com</a>.
       Upon receiving a verified deletion request, all associated data will be
       permanently removed within <strong>7 business days</strong>.
-    </p>
+    </p> 
     <div class="callout warn">
       <span class="callout-icon">⚠</span>
       <p>Because we collect only public YouTube statistics and no personal data,
       deletion requests are typically for the removal of a specific channel's
       data from our database. Please include the channel name or YouTube channel
-      URL in your request.</p>
+      URL, as well as the proof of ownership in your request.</p>
     </div>
   </div>
 
@@ -459,6 +470,9 @@
         <strong>Supabase</strong> — database hosting.
         Governed by <a href="https://supabase.com/privacy" target="_blank" rel="noopener">Supabase's Privacy Policy</a>.
       </li>
+      <li>
+        <strong>GitHub</strong> (GitHub, Inc.), also hosts the private repository that stores the long-term archive file.
+      </li>         
       <li>
         <strong>GitHub Pages</strong> (GitHub, Inc.) — static site hosting.
         Governed by <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub's Privacy Statement</a>.
