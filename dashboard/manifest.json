@@ -88225,7 +88225,7 @@
     "ch_slug": "sheira-chavise-ch",
     "ch_name": "Sheira Chavise Ch.",
     "status": "live",
-    "generated_at": "2026-12-01 00:21 WIB"
+    "generated_at": "2026-12-01 00:36 WIB"
   },
   "7Gw0ld7uhuo": {
     "org_slug": "anxia",
@@ -88295,7 +88295,7 @@
     "ch_slug": "istmodius-magniv",
     "ch_name": "Istmodius【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-01 00:21 WIB"
+    "generated_at": "2026-12-01 00:36 WIB"
   },
   "ot8eu4r2iJc": {
     "org_slug": "afterain",
@@ -88309,7 +88309,7 @@
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-01 00:21 WIB"
+    "generated_at": "2026-12-01 00:36 WIB"
   },
   "AQCxnPDiaUU": {
     "org_slug": "magniv",
@@ -88329,8 +88329,8 @@
     "org_slug": "afterain",
     "ch_slug": "poffie-hunni-afterain",
     "ch_name": "Poffie Hunni【AFTERAIN】",
-    "status": "live",
-    "generated_at": "2026-12-01 00:21 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-01 00:36 WIB"
   },
   "FLmnXmSlJnU": {
     "org_slug": "crims-on",
@@ -88344,7 +88344,7 @@
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-01 00:21 WIB"
+    "generated_at": "2026-12-01 00:36 WIB"
   },
   "747kvJdUj0A": {
     "org_slug": "aisatset",
@@ -88386,20 +88386,20 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-01 00:21 WIB"
+    "generated_at": "2026-12-01 00:36 WIB"
   },
   "1qyX9ZBZr1w": {
     "org_slug": "cozycazt",
     "ch_slug": "vianna-risendria-cozycazt",
     "ch_name": "Vianna Risendria 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-01 00:21 WIB"
+    "generated_at": "2026-12-01 00:36 WIB"
   },
   "BXbKkv9ciU4": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
-    "status": "live",
-    "generated_at": "2026-12-01 00:21 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-01 00:36 WIB"
   }
 }
