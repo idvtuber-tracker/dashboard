@@ -88133,8 +88133,8 @@
     "org_slug": "project-livium",
     "ch_slug": "yuela-guigui-ch-livipro",
     "ch_name": "Yuela GuiGui Ch.〔LiviPro〕",
-    "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "GeTP-DPG4_k": {
     "org_slug": "magniv",
@@ -88155,7 +88155,7 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "-K4_HipAvSQ": {
     "org_slug": "kymera",
@@ -88169,69 +88169,111 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "yqdlX_BPieM": {
     "org_slug": "kymera",
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "rnefhxaLAak": {
     "org_slug": "afterain",
     "ch_slug": "delia-rinquinn-afterain",
     "ch_name": "Delia Rinquinn【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "4fRtI6b5Jgg": {
     "org_slug": "asobu-production",
     "ch_slug": "lyra-monphelia-asobu",
     "ch_name": "Lyra Monphelia 【ASOBU】",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "job2PrT_m94": {
     "org_slug": "kira-idol-project",
     "ch_slug": "miku-tachibana-ch-kira-idol",
     "ch_name": "Miku Tachibana CH.ミク橘[KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "yXMjZzwtVDU": {
     "org_slug": "magisona",
     "ch_slug": "iofiel-feliz-ch-magisona",
     "ch_name": "ioFiel Feliz Ch.【MagiSona】",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "Dcs0rfxWpnI": {
     "org_slug": "project-livium",
     "ch_slug": "silvia-valleria-ch-livipro",
     "ch_name": "Silvia Valleria Ch.〔LiviPro〕",
-    "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "wBSu1ddO1Nk": {
     "org_slug": "aurora-project",
     "ch_slug": "eizie-aletha-ch",
     "ch_name": "Eizie Aletha Ch.",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "Q_WSEDDyys0": {
     "org_slug": "styxmata",
     "ch_slug": "sheira-chavise-ch",
     "ch_name": "Sheira Chavise Ch.",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
   },
   "7Gw0ld7uhuo": {
     "org_slug": "anxia",
     "ch_slug": "faeleren-vael-ch-anxia",
     "ch_name": "Faeleren Vael Ch.【ANXiA】",
     "status": "live",
-    "generated_at": "2026-11-30 19:52 WIB"
+    "generated_at": "2026-11-30 20:10 WIB"
+  },
+  "RdZOFi1I2Kc": {
+    "org_slug": "afterain",
+    "ch_slug": "nemu-yasumi-afterain",
+    "ch_name": "Nemu Yasumi 【AFTERAIN】",
+    "status": "live",
+    "generated_at": "2026-11-30 20:10 WIB"
+  },
+  "ffYXNRXKlDI": {
+    "org_slug": "pandavva",
+    "ch_slug": "nakula-nalendra-pandavva",
+    "ch_name": "Nakula Nalendra【PANDAVVA】",
+    "status": "live",
+    "generated_at": "2026-11-30 20:10 WIB"
+  },
+  "lQGRWhud0o0": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "thalita-sylvaine-whicker-butler",
+    "ch_name": "Thalita Sylvaine【Whicker Butler】",
+    "status": "live",
+    "generated_at": "2026-11-30 20:10 WIB"
+  },
+  "UjYk6SjRCt4": {
+    "org_slug": "afterain",
+    "ch_slug": "sierra-mooniva",
+    "ch_name": "Sierra Mooniva",
+    "status": "live",
+    "generated_at": "2026-11-30 20:10 WIB"
+  },
+  "wXVPnotJyng": {
+    "org_slug": "styxmata",
+    "ch_slug": "phillipe-ariel-styx",
+    "ch_name": "Phillipe Ariel『 STYX 』",
+    "status": "live",
+    "generated_at": "2026-11-30 20:10 WIB"
+  },
+  "i2tnsPQeISo": {
+    "org_slug": "anxia",
+    "ch_slug": "punielle-lyneth-anxia",
+    "ch_name": "Punielle Lyneth【ANXiA】",
+    "status": "live",
+    "generated_at": "2026-11-30 20:10 WIB"
   }
 }
