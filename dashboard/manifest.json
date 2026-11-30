@@ -88014,8 +88014,8 @@
     "org_slug": "whicker-butler",
     "ch_slug": "thalita-sylvaine-whicker-butler",
     "ch_name": "Thalita Sylvaine【Whicker Butler】",
-    "status": "live",
-    "generated_at": "2026-11-30 12:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-30 13:15 WIB"
   },
   "Vt4C3_PZLEg": {
     "org_slug": "styxmata",
@@ -88036,20 +88036,34 @@
     "ch_slug": "rannia-taiga-cozycazt",
     "ch_name": "Rannia Taiga 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-11-30 12:59 WIB"
+    "generated_at": "2026-11-30 13:15 WIB"
   },
   "LBjXb_tF1ec": {
     "org_slug": "project-livium",
     "ch_slug": "yuura-yozakura-ch-livipro",
     "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-11-30 12:59 WIB"
+    "generated_at": "2026-11-30 13:15 WIB"
   },
   "vF3sQKSxtfE": {
     "org_slug": "vcosmix",
     "ch_slug": "miichan-chu-ch",
     "ch_name": "Miichan Chu Ch.",
     "status": "live",
-    "generated_at": "2026-11-30 12:59 WIB"
+    "generated_at": "2026-11-30 13:15 WIB"
+  },
+  "_g0NXE49ts0": {
+    "org_slug": "project-livium",
+    "ch_slug": "indira-naylarissa-ch-livipro",
+    "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-11-30 13:15 WIB"
+  },
+  "LTCPHDK8xy8": {
+    "org_slug": "neoespoir",
+    "ch_slug": "kurotsuki-amaris-ch",
+    "ch_name": "Kurotsuki Amaris Ch.",
+    "status": "live",
+    "generated_at": "2026-11-30 13:15 WIB"
   }
 }
