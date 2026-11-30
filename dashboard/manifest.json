@@ -88134,7 +88134,7 @@
     "ch_slug": "yuela-guigui-ch-livipro",
     "ch_name": "Yuela GuiGui Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-11-30 19:20 WIB"
+    "generated_at": "2026-11-30 19:36 WIB"
   },
   "GeTP-DPG4_k": {
     "org_slug": "magniv",
@@ -88155,48 +88155,69 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-11-30 19:20 WIB"
+    "generated_at": "2026-11-30 19:36 WIB"
   },
   "-K4_HipAvSQ": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
-    "status": "live",
-    "generated_at": "2026-11-30 19:20 WIB"
+    "status": "vod",
+    "generated_at": "2026-11-30 19:36 WIB"
   },
   "0i8M1CpbWCg": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-11-30 19:20 WIB"
+    "generated_at": "2026-11-30 19:36 WIB"
   },
   "yqdlX_BPieM": {
     "org_slug": "kymera",
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-11-30 19:20 WIB"
+    "generated_at": "2026-11-30 19:36 WIB"
   },
   "rnefhxaLAak": {
     "org_slug": "afterain",
     "ch_slug": "delia-rinquinn-afterain",
     "ch_name": "Delia Rinquinn【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-11-30 19:20 WIB"
+    "generated_at": "2026-11-30 19:36 WIB"
   },
   "4fRtI6b5Jgg": {
     "org_slug": "asobu-production",
     "ch_slug": "lyra-monphelia-asobu",
     "ch_name": "Lyra Monphelia 【ASOBU】",
     "status": "live",
-    "generated_at": "2026-11-30 19:20 WIB"
+    "generated_at": "2026-11-30 19:36 WIB"
   },
   "job2PrT_m94": {
     "org_slug": "kira-idol-project",
     "ch_slug": "miku-tachibana-ch-kira-idol",
     "ch_name": "Miku Tachibana CH.ミク橘[KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-11-30 19:20 WIB"
+    "generated_at": "2026-11-30 19:36 WIB"
+  },
+  "yXMjZzwtVDU": {
+    "org_slug": "magisona",
+    "ch_slug": "iofiel-feliz-ch-magisona",
+    "ch_name": "ioFiel Feliz Ch.【MagiSona】",
+    "status": "live",
+    "generated_at": "2026-11-30 19:36 WIB"
+  },
+  "Dcs0rfxWpnI": {
+    "org_slug": "project-livium",
+    "ch_slug": "silvia-valleria-ch-livipro",
+    "ch_name": "Silvia Valleria Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-11-30 19:36 WIB"
+  },
+  "wBSu1ddO1Nk": {
+    "org_slug": "aurora-project",
+    "ch_slug": "eizie-aletha-ch",
+    "ch_name": "Eizie Aletha Ch.",
+    "status": "live",
+    "generated_at": "2026-11-30 19:36 WIB"
   }
 }
