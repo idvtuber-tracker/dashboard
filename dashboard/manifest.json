@@ -88462,8 +88462,8 @@
     "org_slug": "distrct-7",
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
-    "status": "live",
-    "generated_at": "2026-12-01 15:16 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-01 15:32 WIB"
   },
   "_fpNnzmma5s": {
     "org_slug": "afterain",
@@ -88484,27 +88484,34 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-01 15:16 WIB"
+    "generated_at": "2026-12-01 15:32 WIB"
   },
   "T_ViLIGR9e8": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-01 15:16 WIB"
+    "generated_at": "2026-12-01 15:32 WIB"
   },
   "ihCG9GCsjEo": {
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-01 15:16 WIB"
+    "generated_at": "2026-12-01 15:32 WIB"
   },
   "rwPRHJ047aI": {
     "org_slug": "laeta",
     "ch_slug": "shiraishi-oriel-laeta",
     "ch_name": "Shiraishi Oriel【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-01 15:16 WIB"
+    "generated_at": "2026-12-01 15:32 WIB"
+  },
+  "DI0dxgKByy0": {
+    "org_slug": "project-livium",
+    "ch_slug": "yuela-guigui-ch-livipro",
+    "ch_name": "Yuela GuiGui Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-01 15:32 WIB"
   }
 }
