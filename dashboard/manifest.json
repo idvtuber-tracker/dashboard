@@ -88673,7 +88673,7 @@
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "wCGdFhBVA88": {
     "org_slug": "kymera",
@@ -88714,22 +88714,22 @@
     "org_slug": "oristarium",
     "ch_slug": "juliana-shafira",
     "ch_name": "Juliana Shafira",
-    "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "Zb1unJX6bQ8": {
     "org_slug": "anxia",
     "ch_slug": "faeleren-vael-ch-anxia",
     "ch_name": "Faeleren Vael Ch.【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "NnPbhOBL8g8": {
     "org_slug": "anxia",
     "ch_slug": "punielle-lyneth-anxia",
     "ch_name": "Punielle Lyneth【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "KpH3JPE7oEc": {
     "org_slug": "enygmyst-project",
@@ -88750,28 +88750,28 @@
     "ch_slug": "lillis-infernallies-ch-livipro",
     "ch_name": "Lillis Infernallies Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "137q92Pv918": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "r1aelb9tpRM": {
     "org_slug": "crims-on",
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "-E6H1tAICUc": {
     "org_slug": "evren-community",
     "ch_slug": "amami-yoruna",
     "ch_name": "Amami Yoruna",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "30j9dYszjs4": {
     "org_slug": "dasoriyal",
@@ -88785,7 +88785,7 @@
     "ch_slug": "eros-adras-ch",
     "ch_name": "Eros Adras Ch.",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "YXLVGf4Kfgk": {
     "org_slug": "magniv",
@@ -88799,41 +88799,48 @@
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "Tz8bYCDYs10": {
     "org_slug": "crims-on",
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "e2FcOo3PaOU": {
     "org_slug": "pandavva",
     "ch_slug": "arjuna-arkana-pandavva",
     "ch_name": "Arjuna Arkana【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "5ErR1C9BR7M": {
     "org_slug": "whicker-butler",
     "ch_slug": "keiko-lynx-ch-villain",
     "ch_name": "Keiko Lynx Ch. #villain",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "O4-bRhDktBc": {
     "org_slug": "cozycazt",
     "ch_slug": "vianna-risendria-cozycazt",
     "ch_name": "Vianna Risendria 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
   },
   "boMu8AgjWag": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-01 23:48 WIB"
+    "generated_at": "2026-12-02 00:03 WIB"
+  },
+  "F9B7TyRPZnk": {
+    "org_slug": "magniv",
+    "ch_slug": "gema-gathika-magniv",
+    "ch_name": "Gema Gathika【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-02 00:03 WIB"
   }
 }
