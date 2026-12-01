@@ -88497,15 +88497,15 @@
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
-    "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "rwPRHJ047aI": {
     "org_slug": "laeta",
     "ch_slug": "shiraishi-oriel-laeta",
     "ch_name": "Shiraishi Oriel【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "DI0dxgKByy0": {
     "org_slug": "project-livium",
@@ -88518,8 +88518,8 @@
     "org_slug": "aisatset",
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
-    "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "cf8TPBLekRI": {
     "org_slug": "dasoriyal",
@@ -88533,7 +88533,7 @@
     "ch_slug": "hessa-elainore-ch-yorukaze",
     "ch_name": "Hessa Elainore Ch.【Yorukaze】",
     "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "fu6BdLRJ04s": {
     "org_slug": "yorukaze",
@@ -88547,41 +88547,62 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "jKHO3g4HWD8": {
     "org_slug": "pandavva",
     "ch_slug": "yudistira-yogendra-pandavva",
     "ch_name": "Yudistira Yogendra 【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "3OpE7nBPA2I": {
     "org_slug": "versa",
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "evjryOEBAvk": {
     "org_slug": "crims-on",
     "ch_slug": "makoto-takuma-crims-on",
     "ch_name": "Makoto Takuma 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "veziELa-Jps": {
     "org_slug": "utora",
     "ch_slug": "petite-sabrina-ch",
     "ch_name": "Petite Sabrina Ch.",
     "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "generated_at": "2026-12-01 19:13 WIB"
   },
   "8tko8sm39Vw": {
     "org_slug": "distrct-7",
     "ch_slug": "vayne-arcellio",
     "ch_name": "Vayne Arcellio",
     "status": "live",
-    "generated_at": "2026-12-01 18:57 WIB"
+    "generated_at": "2026-12-01 19:13 WIB"
+  },
+  "hUoN8r2pd2Y": {
+    "org_slug": "prism-nova",
+    "ch_slug": "oxa-lydea-prism-nova",
+    "ch_name": "Oxa Lydea 【Prism:NOVA】",
+    "status": "live",
+    "generated_at": "2026-12-01 19:13 WIB"
+  },
+  "42-g7HlrJA8": {
+    "org_slug": "crims-on",
+    "ch_slug": "iana-crims-on",
+    "ch_name": "Iana【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-01 19:13 WIB"
+  },
+  "ayS0Cc9f64o": {
+    "org_slug": "anxia",
+    "ch_slug": "aesma-deux-ch-anxia",
+    "ch_name": "Aesma Deux Ch.【ANXiA】",
+    "status": "live",
+    "generated_at": "2026-12-01 19:13 WIB"
   }
 }
