@@ -88414,13 +88414,20 @@
     "ch_slug": "luii-lafete-kanau-virtual",
     "ch_name": "Luii Lafete【KANAU Virtual】",
     "status": "live",
-    "generated_at": "2026-12-01 09:25 WIB"
+    "generated_at": "2026-12-01 09:40 WIB"
   },
   "75YQnwnfIkc": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-01 09:25 WIB"
+    "generated_at": "2026-12-01 09:40 WIB"
+  },
+  "qmxD3RFx-w8": {
+    "org_slug": "asobu-production",
+    "ch_slug": "namazu-reire-asobu",
+    "ch_name": "Namazu Reire【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-01 09:40 WIB"
   }
 }
