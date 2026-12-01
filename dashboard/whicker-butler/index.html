@@ -16,7 +16,38 @@
   gtag('js', new Date());
   gtag('config', 'G-29RTBLR6HQ');
 </script>
-
+<style>
+:root { --subs-up: #47ffb2; }
+[data-theme="light"] { --subs-up: #0b7a4b; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --subs-up: #0b7a4b; } }
+.sp { display:inline-flex; border:1px solid var(--border); border-radius:99px; overflow:hidden;
+      font-family:var(--font-mono); font-size:0.58rem; line-height:1.5; white-space:nowrap; vertical-align:middle; }
+.sp .sk { padding:0 0.45rem; background:var(--surface2); color:var(--muted); letter-spacing:0.1em; }
+.sp .sv { padding:0 0.5rem; }
+.sv[hidden], .ohs-d[hidden], .sg-chart[hidden] { display:none !important; }
+.sv.up, .ohs-d.up { color:var(--subs-up); } .sv.dn, .ohs-d.dn { color:var(--red); }
+.sv.fl, .ohs-d.fl { color:var(--muted); }
+.sp .sv.up { background:color-mix(in srgb, var(--subs-up) 12%, transparent); }
+.sp .sv.dn { background:color-mix(in srgb, var(--red) 12%, transparent); }
+.ch-sub-delta { margin:0.35rem 0 0; min-height:1.15rem; }
+.ohs-sub { font-size:0.58rem; margin-top:0.1rem; } .sv-note { color:var(--muted); }
+.hero-meta-item .sp { margin-left:0.35rem; }
+.subs-spark { width:100%; height:44px; display:block; margin-top:0.6rem; }
+.subs-spark path { fill:none; stroke:var(--org-color); stroke-width:2; }
+.subs-drow { display:flex; justify-content:space-between; padding:0.5rem 1.25rem; border-top:1px solid var(--border); font-size:0.7rem; }
+.subs-dlbl { color:var(--muted); text-transform:uppercase; letter-spacing:0.12em; font-size:0.58rem; }
+.subs-drow .up { color:var(--subs-up); } .subs-drow .dn { color:var(--red); } .subs-drow .fl, .subs-pct { color:var(--muted); }
+.subs-more { display:block; padding:0.6rem 1.25rem; border-top:1px solid var(--border); font-size:0.62rem;
+             letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; color:var(--accent-text); }
+.subs-more:hover { background:var(--surface2); }
+.sg-grid { stroke:var(--border); } .sg-ax { fill:var(--muted); font:10px var(--font-mono); }
+.sg-line { fill:none; stroke:var(--org-color); stroke-width:2; }
+.sg-up { fill:var(--subs-up); fill-opacity:0.75; } .sg-dn { fill:var(--red); fill-opacity:0.75; }
+.sg-legend { font-size:0.62rem; color:var(--muted); }
+.sg-key { display:inline-block; vertical-align:middle; margin-right:0.2rem; }
+.sg-key-line { width:14px; height:2px; background:var(--org-color); } .sg-key-bar { width:8px; height:10px; background:var(--subs-up); }
+.monthly-tbl .up { color:var(--subs-up); } .monthly-tbl .dn { color:var(--red); } .monthly-tbl .fl { color:var(--muted); }
+</style>
 <link rel="stylesheet" href="../theme.css">
 <link rel="stylesheet" href="../dashboard.css">
 <style>
@@ -73,10 +104,11 @@
     <span class="sort-chip">Peak CCV</span>
     <span class="sort-chip">Peak Likes</span>
     <span class="sort-chip">Streams</span>
+    <span class="sort-chip">Growth</span>
     <span class="sort-chip">A&#8211;Z</span>
   </div>
   <div class="channels-grid">
-    <a class="channel-card" href="whicker-butler/index.html" data-name="Whicker Butler" data-subs="8060" data-likes="394" data-streams-7d="0" data-streams-30d="1" data-streams-all="4" data-peak-7d="0" data-peak-30d="274" data-peak-all="274">
+    <a class="channel-card" href="whicker-butler/index.html" data-name="Whicker Butler" data-subs="8060" data-likes="394" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="0" data-streams-30d="1" data-streams-all="4" data-peak-7d="0" data-peak-30d="274" data-peak-all="274">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/Tff-V8i3A-qLKdIT6Dxzu9V-r2i9t8dXF_rFSwtja69NNwLGrg7ctUd9OKQx6Vf8vl_BBJGb=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>WB</div>'">
         
@@ -84,6 +116,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Whicker Butler</div>
         <div class="ch-card-role">Org Channel</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">8.1K</div></div>
@@ -92,7 +125,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">394</div></div>
       </div>
     </a>
-    <a class="channel-card" href="keiko-lynx-ch-villain/index.html" data-name="Keiko Lynx Ch. #villain" data-subs="28800" data-likes="616" data-streams-7d="8" data-streams-30d="20" data-streams-all="58" data-peak-7d="304" data-peak-30d="304" data-peak-all="388">
+    <a class="channel-card" href="keiko-lynx-ch-villain/index.html" data-name="Keiko Lynx Ch. #villain" data-subs="28800" data-likes="616" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="8" data-streams-30d="20" data-streams-all="58" data-peak-7d="304" data-peak-30d="304" data-peak-all="388">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/9pQvZj57p9RozdpUhO9sY5GWlG2-qWALDJ8D7GI66q-dM6BOi-UX5H-IVX9dDwmR0Fy4fxw6bpo=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>KL</div>'">
         
@@ -100,6 +133,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Keiko Lynx Ch. #villain</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">28.8K</div></div>
@@ -108,7 +142,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">616</div></div>
       </div>
     </a>
-    <a class="channel-card" href="valthea-nankila-whicker-butler/index.html" data-name="Valthea Nankila 【 Whicker Butler 】" data-subs="15200" data-likes="296" data-streams-7d="1" data-streams-30d="12" data-streams-all="124" data-peak-7d="145" data-peak-30d="145" data-peak-all="145">
+    <a class="channel-card" href="valthea-nankila-whicker-butler/index.html" data-name="Valthea Nankila 【 Whicker Butler 】" data-subs="15200" data-likes="296" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="1" data-streams-30d="12" data-streams-all="124" data-peak-7d="145" data-peak-30d="145" data-peak-all="145">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/cfJtWQk-roSLSTUTP37XzulIXsd1xJCJKPJYAQEi0vOk-2v7zjyHQ9cVvkL_M_Y-qP8EOx265A=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>VN</div>'">
         
@@ -116,6 +150,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Valthea Nankila 【 Whicker Butler 】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">15.2K</div></div>
@@ -124,7 +159,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">296</div></div>
       </div>
     </a>
-    <a class="channel-card" href="ignis-grimoire-whicker-butler/index.html" data-name="Ignis Grimoire【Whicker Butler】" data-subs="8250" data-likes="140" data-streams-7d="3" data-streams-30d="10" data-streams-all="102" data-peak-7d="55" data-peak-30d="70" data-peak-all="115">
+    <a class="channel-card" href="ignis-grimoire-whicker-butler/index.html" data-name="Ignis Grimoire【Whicker Butler】" data-subs="8250" data-likes="140" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="3" data-streams-30d="10" data-streams-all="102" data-peak-7d="55" data-peak-30d="70" data-peak-all="115">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/fXvUDopMON120iLEqz6pPSNSe6foJ72jMeBsefC2a2j-ZCAOshGon_fS3gQbCnvvN8RMnftDjw=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>IG</div>'">
         
@@ -132,6 +167,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Ignis Grimoire【Whicker Butler】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">8.2K</div></div>
@@ -140,7 +176,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">140</div></div>
       </div>
     </a>
-    <a class="channel-card" href="darlyne-nightbloom-whicker-butler/index.html" data-name="Darlyne Nightbloom【Whicker Butler】" data-subs="34600" data-likes="387" data-streams-7d="3" data-streams-30d="16" data-streams-all="170" data-peak-7d="174" data-peak-30d="192" data-peak-all="341">
+    <a class="channel-card" href="darlyne-nightbloom-whicker-butler/index.html" data-name="Darlyne Nightbloom【Whicker Butler】" data-subs="34600" data-likes="387" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="3" data-streams-30d="16" data-streams-all="170" data-peak-7d="174" data-peak-30d="192" data-peak-all="341">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/n8fc9bepP0Up5xMkJS3vDunILf-Q1DO1C2zGQQ7hYg6kMOzSkehf5ET4D616emV3uoyr52v_mg=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>DN</div>'">
         
@@ -148,6 +184,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Darlyne Nightbloom【Whicker Butler】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">34.6K</div></div>
@@ -156,7 +193,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">387</div></div>
       </div>
     </a>
-    <a class="channel-card" href="thalita-sylvaine-whicker-butler/index.html" data-name="Thalita Sylvaine【Whicker Butler】" data-subs="22600" data-likes="473" data-streams-7d="5" data-streams-30d="21" data-streams-all="154" data-peak-7d="160" data-peak-30d="160" data-peak-all="564">
+    <a class="channel-card" href="thalita-sylvaine-whicker-butler/index.html" data-name="Thalita Sylvaine【Whicker Butler】" data-subs="22600" data-likes="473" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="5" data-streams-30d="21" data-streams-all="154" data-peak-7d="160" data-peak-30d="160" data-peak-all="564">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/IUZ0dUgOcORHFo9b2aGsLwyqXqhcvNGPIWTKhIM9WKBUw8kI9B62H91ugny954Ig1tdRGjkRxg=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>TS</div>'">
         
@@ -164,6 +201,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Thalita Sylvaine【Whicker Butler】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">22.6K</div></div>
@@ -172,7 +210,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">473</div></div>
       </div>
     </a>
-    <a class="channel-card" href="vanessa-yue/index.html" data-name="Vanessa Yue" data-subs="2600" data-likes="292" data-streams-7d="3" data-streams-30d="15" data-streams-all="15" data-peak-7d="85" data-peak-30d="272" data-peak-all="272">
+    <a class="channel-card" href="vanessa-yue/index.html" data-name="Vanessa Yue" data-subs="2600" data-likes="292" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="3" data-streams-30d="15" data-streams-all="15" data-peak-7d="85" data-peak-30d="272" data-peak-all="272">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/T6WjfJZZKai6YOOf-pyn3CeZDLdf6LIsYN9Pm7ESS7OieUxPU8Mr58JF_qXbGltf2-5r1P9VMg=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>VY</div>'">
         
@@ -180,6 +218,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Vanessa Yue</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">2.6K</div></div>
@@ -188,7 +227,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">292</div></div>
       </div>
     </a>
-    <a class="channel-card" href="hiyori-renalie/index.html" data-name="Hiyori Renalie" data-subs="2640" data-likes="328" data-streams-7d="5" data-streams-30d="18" data-streams-all="18" data-peak-7d="131" data-peak-30d="328" data-peak-all="328">
+    <a class="channel-card" href="hiyori-renalie/index.html" data-name="Hiyori Renalie" data-subs="2640" data-likes="328" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="5" data-streams-30d="18" data-streams-all="18" data-peak-7d="131" data-peak-30d="328" data-peak-all="328">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/m8S-4eeor7CX4zb9O6Y5Ytiquyi4zIpl4LrAmJc0vX72i1V6Qae2__DnzkdQeWI-kxVNG6b98Q=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>HR</div>'">
         
@@ -196,6 +235,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Hiyori Renalie</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">2.6K</div></div>
@@ -204,7 +244,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">328</div></div>
       </div>
     </a>
-    <a class="channel-card" href="yukine-clawy-whicker-butler/index.html" data-name="Yukine Clawy【Whicker Butler】" data-subs="3460" data-likes="352" data-streams-7d="6" data-streams-30d="20" data-streams-all="20" data-peak-7d="148" data-peak-30d="278" data-peak-all="278">
+    <a class="channel-card" href="yukine-clawy-whicker-butler/index.html" data-name="Yukine Clawy【Whicker Butler】" data-subs="3460" data-likes="352" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="6" data-streams-30d="20" data-streams-all="20" data-peak-7d="148" data-peak-30d="278" data-peak-all="278">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/2qdhmzSx7d5IpCtYvFtuGxHO_k9ZpmOuIkA3YWpaXFxs4QaVBoSPtZGpmEwydQ-Dv73dmEvJYIw=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>YC</div>'">
         
@@ -212,6 +252,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Yukine Clawy【Whicker Butler】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">3.5K</div></div>
@@ -220,7 +261,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">352</div></div>
       </div>
     </a>
-    <a class="channel-card" href="lilian-grimmxandra/index.html" data-name="Lilian Grimmxandra" data-subs="180000" data-likes="384" data-streams-7d="7" data-streams-30d="29" data-streams-all="59" data-peak-7d="145" data-peak-30d="170" data-peak-all="181">
+    <a class="channel-card" href="lilian-grimmxandra/index.html" data-name="Lilian Grimmxandra" data-subs="180000" data-likes="384" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="7" data-streams-30d="29" data-streams-all="59" data-peak-7d="145" data-peak-30d="170" data-peak-all="181">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/eCmk9zzjcNl-qYBZwa42VzGhotsb5s5WrDy80nZlwEmRvPQSRQUBzohJ2la5OIGtjtRelRu6vGM=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>LG</div>'">
         <span class="live-badge-sm"><span class="live-dot-sm"></span>LIVE</span>
@@ -228,6 +269,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Lilian Grimmxandra</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">180.0K</div></div>
@@ -468,6 +510,8 @@
   var rangeChips = rangeWrap ? rangeWrap.querySelectorAll('.range-chip') : [];
   var heroStreamsEl = document.querySelector('.org-hero-stats .js-streams');
   var heroPeakEl    = document.querySelector('.org-hero-stats .js-peak');
+  var growthChip = null;
+  chips.forEach(function (c) { if (c.textContent.trim() === 'Growth') growthChip = c; });
   var mode  = 'subs';   // 'subs' | 'peak' | 'likes' | 'streams' | 'az'
   var range = '30d';    // '7d' | '30d' | 'all'
 
@@ -491,13 +535,32 @@
       });
     } else {
       var map = { 'subs': 'data-subs', 'likes': 'data-likes',
-                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range };
+                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range,
+                  'growth': 'data-g-' + range };
       cards.sort(function (a, b) { return getVal(b, map[mode]) - getVal(a, map[mode]); });
     }
     cards.forEach(function (c) { grid.appendChild(c); });
   }
 
   function applyRange() {
+    // Subscriber growth exists for 7D and 30D only; ALL hides every delta and
+    // the Growth sort chip (falling back to Subscribers if it was active).
+    var allRange = range === 'all';
+    document.querySelectorAll('[data-sr]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-sr') !== range;
+    });
+    document.querySelectorAll('.js-subs-wrap').forEach(function (el) {
+      el.style.visibility = allRange ? 'hidden' : '';
+    });
+    if (growthChip) {
+      growthChip.style.display = allRange ? 'none' : '';
+      if (allRange && mode === 'growth') {
+        mode = 'subs';
+        chips.forEach(function (c) {
+          c.classList.toggle('active', c.textContent.trim() === 'Subscribers');
+        });
+      }
+    }
     if (grid) {
       Array.from(grid.querySelectorAll('.channel-card')).forEach(function (card) {
         var streamsEl = card.querySelector('.js-streams');
@@ -524,6 +587,7 @@
     'Peak CCV':    'peak',
     'Peak Likes':  'likes',
     'Streams':     'streams',
+    'Growth':      'growth',
     'A–Z':   'az',
   };
 

@@ -16,7 +16,38 @@
   gtag('js', new Date());
   gtag('config', 'G-29RTBLR6HQ');
 </script>
-
+<style>
+:root { --subs-up: #47ffb2; }
+[data-theme="light"] { --subs-up: #0b7a4b; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --subs-up: #0b7a4b; } }
+.sp { display:inline-flex; border:1px solid var(--border); border-radius:99px; overflow:hidden;
+      font-family:var(--font-mono); font-size:0.58rem; line-height:1.5; white-space:nowrap; vertical-align:middle; }
+.sp .sk { padding:0 0.45rem; background:var(--surface2); color:var(--muted); letter-spacing:0.1em; }
+.sp .sv { padding:0 0.5rem; }
+.sv[hidden], .ohs-d[hidden], .sg-chart[hidden] { display:none !important; }
+.sv.up, .ohs-d.up { color:var(--subs-up); } .sv.dn, .ohs-d.dn { color:var(--red); }
+.sv.fl, .ohs-d.fl { color:var(--muted); }
+.sp .sv.up { background:color-mix(in srgb, var(--subs-up) 12%, transparent); }
+.sp .sv.dn { background:color-mix(in srgb, var(--red) 12%, transparent); }
+.ch-sub-delta { margin:0.35rem 0 0; min-height:1.15rem; }
+.ohs-sub { font-size:0.58rem; margin-top:0.1rem; } .sv-note { color:var(--muted); }
+.hero-meta-item .sp { margin-left:0.35rem; }
+.subs-spark { width:100%; height:44px; display:block; margin-top:0.6rem; }
+.subs-spark path { fill:none; stroke:var(--org-color); stroke-width:2; }
+.subs-drow { display:flex; justify-content:space-between; padding:0.5rem 1.25rem; border-top:1px solid var(--border); font-size:0.7rem; }
+.subs-dlbl { color:var(--muted); text-transform:uppercase; letter-spacing:0.12em; font-size:0.58rem; }
+.subs-drow .up { color:var(--subs-up); } .subs-drow .dn { color:var(--red); } .subs-drow .fl, .subs-pct { color:var(--muted); }
+.subs-more { display:block; padding:0.6rem 1.25rem; border-top:1px solid var(--border); font-size:0.62rem;
+             letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; color:var(--accent-text); }
+.subs-more:hover { background:var(--surface2); }
+.sg-grid { stroke:var(--border); } .sg-ax { fill:var(--muted); font:10px var(--font-mono); }
+.sg-line { fill:none; stroke:var(--org-color); stroke-width:2; }
+.sg-up { fill:var(--subs-up); fill-opacity:0.75; } .sg-dn { fill:var(--red); fill-opacity:0.75; }
+.sg-legend { font-size:0.62rem; color:var(--muted); }
+.sg-key { display:inline-block; vertical-align:middle; margin-right:0.2rem; }
+.sg-key-line { width:14px; height:2px; background:var(--org-color); } .sg-key-bar { width:8px; height:10px; background:var(--subs-up); }
+.monthly-tbl .up { color:var(--subs-up); } .monthly-tbl .dn { color:var(--red); } .monthly-tbl .fl { color:var(--muted); }
+</style>
 <link rel="stylesheet" href="../theme.css">
 <link rel="stylesheet" href="../dashboard.css">
 <style>
@@ -73,10 +104,11 @@
     <span class="sort-chip">Peak CCV</span>
     <span class="sort-chip">Peak Likes</span>
     <span class="sort-chip">Streams</span>
+    <span class="sort-chip">Growth</span>
     <span class="sort-chip">A&#8211;Z</span>
   </div>
   <div class="channels-grid">
-    <a class="channel-card" href="noisette-vtuber-community/index.html" data-name="NOISETTE VTUBER COMMUNITY" data-subs="229" data-likes="0" data-streams-7d="0" data-streams-30d="0" data-streams-all="0" data-peak-7d="0" data-peak-30d="0" data-peak-all="0">
+    <a class="channel-card" href="noisette-vtuber-community/index.html" data-name="NOISETTE VTUBER COMMUNITY" data-subs="228" data-likes="0" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="0" data-streams-30d="0" data-streams-all="0" data-peak-7d="0" data-peak-30d="0" data-peak-all="0">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/QpF_4BGu2QpNT9FkQn2xVOklkXJp0UziePfqi7_RtbvA2ZVXq5Fj_eKqIZC4G2rhzJAjrkaCUNY=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>NV</div>'">
         
@@ -84,15 +116,16 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">NOISETTE VTUBER COMMUNITY</div>
         <div class="ch-card-role">Org Channel</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
-        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">229</div></div>
+        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">228</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Streams</div><div class="ch-stat-cell-val js-streams">0</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak CCV</div><div class="ch-stat-cell-val js-peak">—</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">—</div></div>
       </div>
     </a>
-    <a class="channel-card" href="cici-wilder-noisette/index.html" data-name="Cici Wilder【Noisette】" data-subs="1750" data-likes="0" data-streams-7d="0" data-streams-30d="0" data-streams-all="0" data-peak-7d="0" data-peak-30d="0" data-peak-all="0">
+    <a class="channel-card" href="cici-wilder-noisette/index.html" data-name="Cici Wilder【Noisette】" data-subs="1750" data-likes="0" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="0" data-streams-30d="0" data-streams-all="0" data-peak-7d="0" data-peak-30d="0" data-peak-all="0">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/ZOOzL_BALz6GIFQfljFUNLZrbALGm9J4idv66szOi2SO43Zy1I9K6YPAsInjvo8Ern4GbjXPdek=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>CW</div>'">
         
@@ -100,6 +133,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Cici Wilder【Noisette】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">1.8K</div></div>
@@ -108,7 +142,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">—</div></div>
       </div>
     </a>
-    <a class="channel-card" href="chinami-fumi-noisette/index.html" data-name="Chinami Fumi【Noisette】" data-subs="2090" data-likes="60" data-streams-7d="0" data-streams-30d="0" data-streams-all="4" data-peak-7d="0" data-peak-30d="0" data-peak-all="19">
+    <a class="channel-card" href="chinami-fumi-noisette/index.html" data-name="Chinami Fumi【Noisette】" data-subs="2090" data-likes="60" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="0" data-streams-30d="0" data-streams-all="4" data-peak-7d="0" data-peak-30d="0" data-peak-all="19">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/8aetoOczH_0hmJwMUJMC9BR1W7FIlrmyZ8ybthEP45N7Hm39lpkcnivhYB-6YefhNqj_VqCImbg=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>CF</div>'">
         
@@ -116,6 +150,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Chinami Fumi【Noisette】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">2.1K</div></div>
@@ -124,7 +159,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">60</div></div>
       </div>
     </a>
-    <a class="channel-card" href="madu-rumble-noisette/index.html" data-name="Madu Rumble【Noisette】" data-subs="2110" data-likes="30" data-streams-7d="2" data-streams-30d="8" data-streams-all="26" data-peak-7d="17" data-peak-30d="17" data-peak-all="17">
+    <a class="channel-card" href="madu-rumble-noisette/index.html" data-name="Madu Rumble【Noisette】" data-subs="2120" data-likes="30" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="2" data-streams-30d="8" data-streams-all="26" data-peak-7d="17" data-peak-30d="17" data-peak-all="17">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/Gd0kab_WbBHtdyQiCwMPTiWWgoBrI4nwncSVZ1vlXqumYiS5_PWjAp9XEIw0hLbAON-woFrm=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>MR</div>'">
         
@@ -132,6 +167,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Madu Rumble【Noisette】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">2.1K</div></div>
@@ -372,6 +408,8 @@
   var rangeChips = rangeWrap ? rangeWrap.querySelectorAll('.range-chip') : [];
   var heroStreamsEl = document.querySelector('.org-hero-stats .js-streams');
   var heroPeakEl    = document.querySelector('.org-hero-stats .js-peak');
+  var growthChip = null;
+  chips.forEach(function (c) { if (c.textContent.trim() === 'Growth') growthChip = c; });
   var mode  = 'subs';   // 'subs' | 'peak' | 'likes' | 'streams' | 'az'
   var range = '30d';    // '7d' | '30d' | 'all'
 
@@ -395,13 +433,32 @@
       });
     } else {
       var map = { 'subs': 'data-subs', 'likes': 'data-likes',
-                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range };
+                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range,
+                  'growth': 'data-g-' + range };
       cards.sort(function (a, b) { return getVal(b, map[mode]) - getVal(a, map[mode]); });
     }
     cards.forEach(function (c) { grid.appendChild(c); });
   }
 
   function applyRange() {
+    // Subscriber growth exists for 7D and 30D only; ALL hides every delta and
+    // the Growth sort chip (falling back to Subscribers if it was active).
+    var allRange = range === 'all';
+    document.querySelectorAll('[data-sr]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-sr') !== range;
+    });
+    document.querySelectorAll('.js-subs-wrap').forEach(function (el) {
+      el.style.visibility = allRange ? 'hidden' : '';
+    });
+    if (growthChip) {
+      growthChip.style.display = allRange ? 'none' : '';
+      if (allRange && mode === 'growth') {
+        mode = 'subs';
+        chips.forEach(function (c) {
+          c.classList.toggle('active', c.textContent.trim() === 'Subscribers');
+        });
+      }
+    }
     if (grid) {
       Array.from(grid.querySelectorAll('.channel-card')).forEach(function (card) {
         var streamsEl = card.querySelector('.js-streams');
@@ -428,6 +485,7 @@
     'Peak CCV':    'peak',
     'Peak Likes':  'likes',
     'Streams':     'streams',
+    'Growth':      'growth',
     'A–Z':   'az',
   };
 

@@ -16,7 +16,38 @@
   gtag('js', new Date());
   gtag('config', 'G-29RTBLR6HQ');
 </script>
-
+<style>
+:root { --subs-up: #47ffb2; }
+[data-theme="light"] { --subs-up: #0b7a4b; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --subs-up: #0b7a4b; } }
+.sp { display:inline-flex; border:1px solid var(--border); border-radius:99px; overflow:hidden;
+      font-family:var(--font-mono); font-size:0.58rem; line-height:1.5; white-space:nowrap; vertical-align:middle; }
+.sp .sk { padding:0 0.45rem; background:var(--surface2); color:var(--muted); letter-spacing:0.1em; }
+.sp .sv { padding:0 0.5rem; }
+.sv[hidden], .ohs-d[hidden], .sg-chart[hidden] { display:none !important; }
+.sv.up, .ohs-d.up { color:var(--subs-up); } .sv.dn, .ohs-d.dn { color:var(--red); }
+.sv.fl, .ohs-d.fl { color:var(--muted); }
+.sp .sv.up { background:color-mix(in srgb, var(--subs-up) 12%, transparent); }
+.sp .sv.dn { background:color-mix(in srgb, var(--red) 12%, transparent); }
+.ch-sub-delta { margin:0.35rem 0 0; min-height:1.15rem; }
+.ohs-sub { font-size:0.58rem; margin-top:0.1rem; } .sv-note { color:var(--muted); }
+.hero-meta-item .sp { margin-left:0.35rem; }
+.subs-spark { width:100%; height:44px; display:block; margin-top:0.6rem; }
+.subs-spark path { fill:none; stroke:var(--org-color); stroke-width:2; }
+.subs-drow { display:flex; justify-content:space-between; padding:0.5rem 1.25rem; border-top:1px solid var(--border); font-size:0.7rem; }
+.subs-dlbl { color:var(--muted); text-transform:uppercase; letter-spacing:0.12em; font-size:0.58rem; }
+.subs-drow .up { color:var(--subs-up); } .subs-drow .dn { color:var(--red); } .subs-drow .fl, .subs-pct { color:var(--muted); }
+.subs-more { display:block; padding:0.6rem 1.25rem; border-top:1px solid var(--border); font-size:0.62rem;
+             letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; color:var(--accent-text); }
+.subs-more:hover { background:var(--surface2); }
+.sg-grid { stroke:var(--border); } .sg-ax { fill:var(--muted); font:10px var(--font-mono); }
+.sg-line { fill:none; stroke:var(--org-color); stroke-width:2; }
+.sg-up { fill:var(--subs-up); fill-opacity:0.75; } .sg-dn { fill:var(--red); fill-opacity:0.75; }
+.sg-legend { font-size:0.62rem; color:var(--muted); }
+.sg-key { display:inline-block; vertical-align:middle; margin-right:0.2rem; }
+.sg-key-line { width:14px; height:2px; background:var(--org-color); } .sg-key-bar { width:8px; height:10px; background:var(--subs-up); }
+.monthly-tbl .up { color:var(--subs-up); } .monthly-tbl .dn { color:var(--red); } .monthly-tbl .fl { color:var(--muted); }
+</style>
 <link rel="stylesheet" href="../theme.css">
 <link rel="stylesheet" href="../dashboard.css">
 <style>
@@ -55,12 +86,12 @@
         <div class="org-hero-desc">Small group with long history.</div>
         <div class="org-hero-stats">
           <div class="ohs"><div class="ohs-val">3</div><div class="ohs-lbl">Channels</div></div>
-          <div class="ohs"><div class="ohs-val js-streams">29</div><div class="ohs-lbl">Streams</div></div>
+          <div class="ohs"><div class="ohs-val js-streams">24</div><div class="ohs-lbl">Streams</div></div>
           <div class="ohs"><div class="ohs-val js-peak">54</div><div class="ohs-lbl">Peak CCV</div></div>
-          <div class="ohs"><div class="ohs-val">669.2K</div><div class="ohs-lbl">Combined subs</div></div>
+          <div class="ohs"><div class="ohs-val">669.4K</div><div class="ohs-lbl">Combined subs</div></div>
         </div>
       </div>
-      <div class="range-chips" id="orgRange" data-peak-7d="43" data-peak-30d="54" data-peak-all="306" data-streams-7d="3" data-streams-30d="29" data-streams-all="101">
+      <div class="range-chips" id="orgRange" data-peak-7d="26" data-peak-30d="54" data-peak-all="306" data-streams-7d="1" data-streams-30d="24" data-streams-all="101">
         <span class="range-chip" data-range="7d">7D</span>
         <span class="range-chip active" data-range="30d">30D</span>
         <span class="range-chip" data-range="all">ALL</span>
@@ -73,10 +104,11 @@
     <span class="sort-chip">Peak CCV</span>
     <span class="sort-chip">Peak Likes</span>
     <span class="sort-chip">Streams</span>
+    <span class="sort-chip">Growth</span>
     <span class="sort-chip">A&#8211;Z</span>
   </div>
   <div class="channels-grid">
-    <a class="channel-card" href="oristarium/index.html" data-name="Oristarium" data-subs="748" data-likes="58" data-streams-7d="0" data-streams-30d="1" data-streams-all="4" data-peak-7d="0" data-peak-30d="15" data-peak-all="24">
+    <a class="channel-card" href="oristarium/index.html" data-name="Oristarium" data-subs="755" data-likes="58" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="0" data-streams-30d="1" data-streams-all="4" data-peak-7d="0" data-peak-30d="15" data-peak-all="24">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/jQRV-Z1T9YZuqWd5y1qmrZ9VQrRNPWmTJ6GNoAViiitpWnFl_R0lY7C25-lfQXAuGZWe2USF_K8=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>O</div>'">
         
@@ -84,15 +116,16 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Oristarium</div>
         <div class="ch-card-role">Org Channel</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
-        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">748</div></div>
+        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">755</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Streams</div><div class="ch-stat-cell-val js-streams">1</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak CCV</div><div class="ch-stat-cell-val js-peak">15</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">58</div></div>
       </div>
     </a>
-    <a class="channel-card" href="ahomika-ch-oristarium/index.html" data-name="Ahomika_Ch【Oristarium】" data-subs="11500" data-likes="131" data-streams-7d="1" data-streams-30d="12" data-streams-all="41" data-peak-7d="26" data-peak-30d="50" data-peak-all="306">
+    <a class="channel-card" href="ahomika-ch-oristarium/index.html" data-name="Ahomika_Ch【Oristarium】" data-subs="11600" data-likes="131" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="1" data-streams-30d="10" data-streams-all="41" data-peak-7d="26" data-peak-30d="50" data-peak-all="306">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/4UFXOYylqEpYcOYQVo-xk0hIl3uFRP7fs4G63hpyjl1yWk-0k4z7lexUlFnntd2msyt6FqQwlHY=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>AO</div>'">
         
@@ -100,15 +133,16 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Ahomika_Ch【Oristarium】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
-        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">11.5K</div></div>
-        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Streams</div><div class="ch-stat-cell-val js-streams">12</div></div>
+        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">11.6K</div></div>
+        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Streams</div><div class="ch-stat-cell-val js-streams">10</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak CCV</div><div class="ch-stat-cell-val js-peak">50</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">131</div></div>
       </div>
     </a>
-    <a class="channel-card" href="juliana-shafira/index.html" data-name="Juliana Shafira" data-subs="657000" data-likes="306" data-streams-7d="2" data-streams-30d="16" data-streams-all="56" data-peak-7d="43" data-peak-30d="54" data-peak-all="114">
+    <a class="channel-card" href="juliana-shafira/index.html" data-name="Juliana Shafira" data-subs="657000" data-likes="306" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="0" data-streams-30d="13" data-streams-all="56" data-peak-7d="0" data-peak-30d="54" data-peak-all="114">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/kAjDTrgqKm3gt7kWvvYTBcMAYgToc_lfHVvvTt9FTKMRhxC1jMwgFaSF8pAkRruBsaLI_nq4eA=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>JS</div>'">
         
@@ -116,10 +150,11 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Juliana Shafira</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">657.0K</div></div>
-        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Streams</div><div class="ch-stat-cell-val js-streams">16</div></div>
+        <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Streams</div><div class="ch-stat-cell-val js-streams">13</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak CCV</div><div class="ch-stat-cell-val js-peak">54</div></div>
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">306</div></div>
       </div>
@@ -356,6 +391,8 @@
   var rangeChips = rangeWrap ? rangeWrap.querySelectorAll('.range-chip') : [];
   var heroStreamsEl = document.querySelector('.org-hero-stats .js-streams');
   var heroPeakEl    = document.querySelector('.org-hero-stats .js-peak');
+  var growthChip = null;
+  chips.forEach(function (c) { if (c.textContent.trim() === 'Growth') growthChip = c; });
   var mode  = 'subs';   // 'subs' | 'peak' | 'likes' | 'streams' | 'az'
   var range = '30d';    // '7d' | '30d' | 'all'
 
@@ -379,13 +416,32 @@
       });
     } else {
       var map = { 'subs': 'data-subs', 'likes': 'data-likes',
-                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range };
+                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range,
+                  'growth': 'data-g-' + range };
       cards.sort(function (a, b) { return getVal(b, map[mode]) - getVal(a, map[mode]); });
     }
     cards.forEach(function (c) { grid.appendChild(c); });
   }
 
   function applyRange() {
+    // Subscriber growth exists for 7D and 30D only; ALL hides every delta and
+    // the Growth sort chip (falling back to Subscribers if it was active).
+    var allRange = range === 'all';
+    document.querySelectorAll('[data-sr]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-sr') !== range;
+    });
+    document.querySelectorAll('.js-subs-wrap').forEach(function (el) {
+      el.style.visibility = allRange ? 'hidden' : '';
+    });
+    if (growthChip) {
+      growthChip.style.display = allRange ? 'none' : '';
+      if (allRange && mode === 'growth') {
+        mode = 'subs';
+        chips.forEach(function (c) {
+          c.classList.toggle('active', c.textContent.trim() === 'Subscribers');
+        });
+      }
+    }
     if (grid) {
       Array.from(grid.querySelectorAll('.channel-card')).forEach(function (card) {
         var streamsEl = card.querySelector('.js-streams');
@@ -412,6 +468,7 @@
     'Peak CCV':    'peak',
     'Peak Likes':  'likes',
     'Streams':     'streams',
+    'Growth':      'growth',
     'A–Z':   'az',
   };
 

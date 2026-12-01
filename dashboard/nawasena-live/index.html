@@ -16,7 +16,38 @@
   gtag('js', new Date());
   gtag('config', 'G-29RTBLR6HQ');
 </script>
-
+<style>
+:root { --subs-up: #47ffb2; }
+[data-theme="light"] { --subs-up: #0b7a4b; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) { --subs-up: #0b7a4b; } }
+.sp { display:inline-flex; border:1px solid var(--border); border-radius:99px; overflow:hidden;
+      font-family:var(--font-mono); font-size:0.58rem; line-height:1.5; white-space:nowrap; vertical-align:middle; }
+.sp .sk { padding:0 0.45rem; background:var(--surface2); color:var(--muted); letter-spacing:0.1em; }
+.sp .sv { padding:0 0.5rem; }
+.sv[hidden], .ohs-d[hidden], .sg-chart[hidden] { display:none !important; }
+.sv.up, .ohs-d.up { color:var(--subs-up); } .sv.dn, .ohs-d.dn { color:var(--red); }
+.sv.fl, .ohs-d.fl { color:var(--muted); }
+.sp .sv.up { background:color-mix(in srgb, var(--subs-up) 12%, transparent); }
+.sp .sv.dn { background:color-mix(in srgb, var(--red) 12%, transparent); }
+.ch-sub-delta { margin:0.35rem 0 0; min-height:1.15rem; }
+.ohs-sub { font-size:0.58rem; margin-top:0.1rem; } .sv-note { color:var(--muted); }
+.hero-meta-item .sp { margin-left:0.35rem; }
+.subs-spark { width:100%; height:44px; display:block; margin-top:0.6rem; }
+.subs-spark path { fill:none; stroke:var(--org-color); stroke-width:2; }
+.subs-drow { display:flex; justify-content:space-between; padding:0.5rem 1.25rem; border-top:1px solid var(--border); font-size:0.7rem; }
+.subs-dlbl { color:var(--muted); text-transform:uppercase; letter-spacing:0.12em; font-size:0.58rem; }
+.subs-drow .up { color:var(--subs-up); } .subs-drow .dn { color:var(--red); } .subs-drow .fl, .subs-pct { color:var(--muted); }
+.subs-more { display:block; padding:0.6rem 1.25rem; border-top:1px solid var(--border); font-size:0.62rem;
+             letter-spacing:0.1em; text-transform:uppercase; text-decoration:none; color:var(--accent-text); }
+.subs-more:hover { background:var(--surface2); }
+.sg-grid { stroke:var(--border); } .sg-ax { fill:var(--muted); font:10px var(--font-mono); }
+.sg-line { fill:none; stroke:var(--org-color); stroke-width:2; }
+.sg-up { fill:var(--subs-up); fill-opacity:0.75; } .sg-dn { fill:var(--red); fill-opacity:0.75; }
+.sg-legend { font-size:0.62rem; color:var(--muted); }
+.sg-key { display:inline-block; vertical-align:middle; margin-right:0.2rem; }
+.sg-key-line { width:14px; height:2px; background:var(--org-color); } .sg-key-bar { width:8px; height:10px; background:var(--subs-up); }
+.monthly-tbl .up { color:var(--subs-up); } .monthly-tbl .dn { color:var(--red); } .monthly-tbl .fl { color:var(--muted); }
+</style>
 <link rel="stylesheet" href="../theme.css">
 <link rel="stylesheet" href="../dashboard.css">
 <style>
@@ -60,7 +91,7 @@
           <div class="ohs"><div class="ohs-val">54.6K</div><div class="ohs-lbl">Combined subs</div></div>
         </div>
       </div>
-      <div class="range-chips" id="orgRange" data-peak-7d="81" data-peak-30d="100" data-peak-all="162" data-streams-7d="18" data-streams-30d="52" data-streams-all="115">
+      <div class="range-chips" id="orgRange" data-peak-7d="81" data-peak-30d="100" data-peak-all="162" data-streams-7d="17" data-streams-30d="52" data-streams-all="115">
         <span class="range-chip" data-range="7d">7D</span>
         <span class="range-chip active" data-range="30d">30D</span>
         <span class="range-chip" data-range="all">ALL</span>
@@ -73,10 +104,11 @@
     <span class="sort-chip">Peak CCV</span>
     <span class="sort-chip">Peak Likes</span>
     <span class="sort-chip">Streams</span>
+    <span class="sort-chip">Growth</span>
     <span class="sort-chip">A&#8211;Z</span>
   </div>
   <div class="channels-grid">
-    <a class="channel-card" href="nawasena-official/index.html" data-name="Nawasena Official" data-subs="1050" data-likes="38" data-streams-7d="1" data-streams-30d="1" data-streams-all="1" data-peak-7d="33" data-peak-30d="33" data-peak-all="33">
+    <a class="channel-card" href="nawasena-official/index.html" data-name="Nawasena Official" data-subs="1050" data-likes="38" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="1" data-streams-30d="1" data-streams-all="1" data-peak-7d="33" data-peak-30d="33" data-peak-all="33">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/DX0hnRs0xjD_zA_as9XJ1mGFsGnHBi9mfMjiw7wu7ExAtONeWz3pQXkdo0OodiEU_zv1dq9Acg0=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>NO</div>'">
         
@@ -84,6 +116,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Nawasena Official</div>
         <div class="ch-card-role">Org Channel</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">1.1K</div></div>
@@ -92,7 +125,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">38</div></div>
       </div>
     </a>
-    <a class="channel-card" href="aiko-zurie-nawasena/index.html" data-name="Aiko Zurie 【NAWASENA】" data-subs="11200" data-likes="81" data-streams-7d="3" data-streams-30d="12" data-streams-all="43" data-peak-7d="31" data-peak-30d="31" data-peak-all="70">
+    <a class="channel-card" href="aiko-zurie-nawasena/index.html" data-name="Aiko Zurie 【NAWASENA】" data-subs="11200" data-likes="81" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="2" data-streams-30d="12" data-streams-all="43" data-peak-7d="20" data-peak-30d="31" data-peak-all="70">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/j8790WP9LkYO4UXmdnqRuaBtlcOx06-ORGhSYJ9-ELrFOBi9_jXvZQIYmM6ckdg7m56FK2RP=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>AZ</div>'">
         
@@ -100,6 +133,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Aiko Zurie 【NAWASENA】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">11.2K</div></div>
@@ -108,7 +142,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">81</div></div>
       </div>
     </a>
-    <a class="channel-card" href="akira-kanon-ch-nawasena/index.html" data-name="Akira Kanon Ch.【NAWASENA】" data-subs="15400" data-likes="0" data-streams-7d="0" data-streams-30d="0" data-streams-all="0" data-peak-7d="0" data-peak-30d="0" data-peak-all="0">
+    <a class="channel-card" href="akira-kanon-ch-nawasena/index.html" data-name="Akira Kanon Ch.【NAWASENA】" data-subs="15400" data-likes="0" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="0" data-streams-30d="0" data-streams-all="0" data-peak-7d="0" data-peak-30d="0" data-peak-all="0">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/dr1GZpY-l2ZnJDXS-NwtYJv-OI_WO5NGwFmxD0DgRTgaLE2UbIl3eLBpErQnIXED0CrGLZ7-YZY=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>AK</div>'">
         
@@ -116,6 +150,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Akira Kanon Ch.【NAWASENA】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">15.4K</div></div>
@@ -124,7 +159,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">—</div></div>
       </div>
     </a>
-    <a class="channel-card" href="kuma-wang-nawasena/index.html" data-name="Kuma Wang【NAWASENA】" data-subs="16100" data-likes="78" data-streams-7d="0" data-streams-30d="0" data-streams-all="13" data-peak-7d="0" data-peak-30d="0" data-peak-all="34">
+    <a class="channel-card" href="kuma-wang-nawasena/index.html" data-name="Kuma Wang【NAWASENA】" data-subs="16100" data-likes="78" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="0" data-streams-30d="0" data-streams-all="13" data-peak-7d="0" data-peak-30d="0" data-peak-all="34">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/kiX9pUyMDkSV8-79OlZuAzr_fHY5xLt-yNZeM5JfwDnq5cu9xiuTNxN_b6ry02M8ICPb-9Yc8A=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>KW</div>'">
         
@@ -132,6 +167,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Kuma Wang【NAWASENA】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">16.1K</div></div>
@@ -140,7 +176,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">78</div></div>
       </div>
     </a>
-    <a class="channel-card" href="kukuryu-nawasena/index.html" data-name="KUKURYU【NAWASENA】" data-subs="2000" data-likes="161" data-streams-7d="4" data-streams-30d="15" data-streams-all="23" data-peak-7d="48" data-peak-30d="48" data-peak-all="72">
+    <a class="channel-card" href="kukuryu-nawasena/index.html" data-name="KUKURYU【NAWASENA】" data-subs="2000" data-likes="161" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="4" data-streams-30d="15" data-streams-all="23" data-peak-7d="48" data-peak-30d="48" data-peak-all="72">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/ZKTS_aZg9DTGjA12grzNUhS5cXaV1mJU_hWorMR6WjHdwWVoGU-POU6z1mVKzbQ-Aj412q4oC40=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>KN</div>'">
         
@@ -148,6 +184,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">KUKURYU【NAWASENA】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">2.0K</div></div>
@@ -156,7 +193,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">161</div></div>
       </div>
     </a>
-    <a class="channel-card" href="moomi-latte-nawasena/index.html" data-name="MooMi Latte 【NAWASENA】" data-subs="6830" data-likes="455" data-streams-7d="4" data-streams-30d="16" data-streams-all="27" data-peak-7d="81" data-peak-30d="100" data-peak-all="162">
+    <a class="channel-card" href="moomi-latte-nawasena/index.html" data-name="MooMi Latte 【NAWASENA】" data-subs="6830" data-likes="455" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="4" data-streams-30d="16" data-streams-all="27" data-peak-7d="81" data-peak-30d="100" data-peak-all="162">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/S1T3uOmP82qliadSlPKXXJ_LZOLiI3RWBEg_kysqXdTwCYdpVGdzmKmr3BYsFHW7HDNIBqj4=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>ML</div>'">
         
@@ -164,6 +201,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">MooMi Latte 【NAWASENA】</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">6.8K</div></div>
@@ -172,7 +210,7 @@
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Peak Likes</div><div class="ch-stat-cell-val">455</div></div>
       </div>
     </a>
-    <a class="channel-card" href="matchuan-nawasena/index.html" data-name="Matchuan [NAWASENA]" data-subs="2050" data-likes="164" data-streams-7d="6" data-streams-30d="8" data-streams-all="8" data-peak-7d="35" data-peak-30d="64" data-peak-all="64">
+    <a class="channel-card" href="matchuan-nawasena/index.html" data-name="Matchuan [NAWASENA]" data-subs="2050" data-likes="164" data-g-7d="-1000000000000" data-g-30d="-1000000000000" data-streams-7d="6" data-streams-30d="8" data-streams-all="8" data-peak-7d="35" data-peak-30d="64" data-peak-all="64">
       <div class="ch-card-top">
         <img class="channel-avatar" src="https://yt3.ggpht.com/qv-nuJXYbl2dX_nQ_UYe2I1QXuYq1NlZW9tdcqofWoh4nBvng0D2kF914xCMpxb47fcVVw4sFA=s240-c-k-c0x00ffffff-no-rj" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML='<div class=&quot;channel-avatar-placeholder&quot;>M[</div>'">
         
@@ -180,6 +218,7 @@
       <div class="ch-card-name-wrap">
         <div class="ch-card-name">Matchuan [NAWASENA]</div>
         <div class="ch-card-role">Talent</div>
+        <div class="ch-sub-delta js-subs-wrap"><span class="sp"><span class="sk">SUBS</span><span class="sv fl" data-sr="7d" hidden>collecting · 1d</span><span class="sv fl" data-sr="30d">collecting · 1d</span></span></div>
       </div>
       <div class="ch-card-stat-grid">
         <div class="ch-stat-cell"><div class="ch-stat-cell-lbl">Subscribers</div><div class="ch-stat-cell-val">2.0K</div></div>
@@ -420,6 +459,8 @@
   var rangeChips = rangeWrap ? rangeWrap.querySelectorAll('.range-chip') : [];
   var heroStreamsEl = document.querySelector('.org-hero-stats .js-streams');
   var heroPeakEl    = document.querySelector('.org-hero-stats .js-peak');
+  var growthChip = null;
+  chips.forEach(function (c) { if (c.textContent.trim() === 'Growth') growthChip = c; });
   var mode  = 'subs';   // 'subs' | 'peak' | 'likes' | 'streams' | 'az'
   var range = '30d';    // '7d' | '30d' | 'all'
 
@@ -443,13 +484,32 @@
       });
     } else {
       var map = { 'subs': 'data-subs', 'likes': 'data-likes',
-                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range };
+                  'peak': 'data-peak-' + range, 'streams': 'data-streams-' + range,
+                  'growth': 'data-g-' + range };
       cards.sort(function (a, b) { return getVal(b, map[mode]) - getVal(a, map[mode]); });
     }
     cards.forEach(function (c) { grid.appendChild(c); });
   }
 
   function applyRange() {
+    // Subscriber growth exists for 7D and 30D only; ALL hides every delta and
+    // the Growth sort chip (falling back to Subscribers if it was active).
+    var allRange = range === 'all';
+    document.querySelectorAll('[data-sr]').forEach(function (el) {
+      el.hidden = el.getAttribute('data-sr') !== range;
+    });
+    document.querySelectorAll('.js-subs-wrap').forEach(function (el) {
+      el.style.visibility = allRange ? 'hidden' : '';
+    });
+    if (growthChip) {
+      growthChip.style.display = allRange ? 'none' : '';
+      if (allRange && mode === 'growth') {
+        mode = 'subs';
+        chips.forEach(function (c) {
+          c.classList.toggle('active', c.textContent.trim() === 'Subscribers');
+        });
+      }
+    }
     if (grid) {
       Array.from(grid.querySelectorAll('.channel-card')).forEach(function (card) {
         var streamsEl = card.querySelector('.js-streams');
@@ -476,6 +536,7 @@
     'Peak CCV':    'peak',
     'Peak Likes':  'likes',
     'Streams':     'streams',
+    'Growth':      'growth',
     'A–Z':   'az',
   };
 
