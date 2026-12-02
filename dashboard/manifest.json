@@ -89107,7 +89107,7 @@
     "ch_slug": "iofiel-feliz-ch-magisona",
     "ch_name": "ioFiel Feliz Ch.【MagiSona】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "5V3P-9-Ljr8": {
     "org_slug": "aisatset",
@@ -89128,7 +89128,7 @@
     "ch_slug": "nemu-yasumi-afterain",
     "ch_name": "Nemu Yasumi 【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "rsX3N86afA0": {
     "org_slug": "afterain",
@@ -89155,8 +89155,8 @@
     "org_slug": "utora",
     "ch_slug": "violetta-calytrix",
     "ch_name": "Violetta Calytrix",
-    "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "y2_rpvcseyE": {
     "org_slug": "prism-nova",
@@ -89169,8 +89169,8 @@
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
-    "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "jbOUUAyU-cY": {
     "org_slug": "project-livium",
@@ -89184,7 +89184,7 @@
     "ch_slug": "sourizu-versa",
     "ch_name": "SouRizu☪︎【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "K3moFmryccs": {
     "org_slug": "versa",
@@ -89198,7 +89198,7 @@
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "v9-oXBNHwtU": {
     "org_slug": "evren-community",
@@ -89218,22 +89218,22 @@
     "org_slug": "anxia",
     "ch_slug": "ken-ravenhart-ch-anxia",
     "ch_name": "Ken Ravenhart Ch.【ANXiA】",
-    "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "EEILMOh6EDw": {
     "org_slug": "anxia",
     "ch_slug": "elysia-yinara-anxia",
     "ch_name": "Elysia Yinara【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "Y2e_vG0f21M": {
     "org_slug": "versa",
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "JLWbMbjld2c": {
     "org_slug": "snowdrop-live",
@@ -89254,21 +89254,21 @@
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "5grobwc_XbM": {
     "org_slug": "whicker-butler",
     "ch_slug": "valthea-nankila-whicker-butler",
     "ch_name": "Valthea Nankila 【 Whicker Butler 】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "oAopGbqjQ08": {
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "sgwGUw_NpQg": {
     "org_slug": "arvi-media",
@@ -89282,69 +89282,83 @@
     "ch_slug": "silveryshore-ch",
     "ch_name": "Silveryshore Ch.",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "ALTeqcrEkbY": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "xWxRq7jZ-gc": {
     "org_slug": "enygmyst-project",
     "ch_slug": "aera-ovistalia-enigmyst-project",
     "ch_name": "Aera Ovistalia 【ENIGMYST Project】",
-    "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "PzhrtwwuzQA": {
     "org_slug": "project-livium",
     "ch_slug": "fareye-closhartt-ch-livipro",
     "ch_name": "Fareye Closhartt Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "sYhdGsH4jdY": {
     "org_slug": "crims-on",
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "RQMu3HKTl1M": {
     "org_slug": "magniv",
     "ch_slug": "gema-gathika-magniv",
     "ch_name": "Gema Gathika【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "dQwbNS5FlXg": {
     "org_slug": "crims-on",
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "zxClRi-3tO4": {
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "7SrO405IiJk": {
     "org_slug": "miqela",
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
   },
   "O_lDVv2SBt0": {
     "org_slug": "crims-on",
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-02 22:49 WIB"
+    "generated_at": "2026-12-02 23:09 WIB"
+  },
+  "c0ElHw-1AWM": {
+    "org_slug": "arvi-media",
+    "ch_slug": "makotoshi-ch",
+    "ch_name": "Makotoshi Ch.",
+    "status": "live",
+    "generated_at": "2026-12-02 23:09 WIB"
+  },
+  "rt3bFRJyTNo": {
+    "org_slug": "miqela",
+    "ch_slug": "teaqillla-ch-miqela",
+    "ch_name": "Teaqillla Ch. 【MIQELA】",
+    "status": "live",
+    "generated_at": "2026-12-02 23:09 WIB"
   }
 }
