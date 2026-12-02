@@ -89127,8 +89127,8 @@
     "org_slug": "afterain",
     "ch_slug": "nemu-yasumi-afterain",
     "ch_name": "Nemu Yasumi 【AFTERAIN】",
-    "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "rsX3N86afA0": {
     "org_slug": "afterain",
@@ -89233,7 +89233,7 @@
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "JLWbMbjld2c": {
     "org_slug": "snowdrop-live",
@@ -89254,14 +89254,14 @@
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "5grobwc_XbM": {
     "org_slug": "whicker-butler",
     "ch_slug": "valthea-nankila-whicker-butler",
     "ch_name": "Valthea Nankila 【 Whicker Butler 】",
-    "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "oAopGbqjQ08": {
     "org_slug": "dasoriyal",
@@ -89303,14 +89303,14 @@
     "ch_slug": "fareye-closhartt-ch-livipro",
     "ch_name": "Fareye Closhartt Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "sYhdGsH4jdY": {
     "org_slug": "crims-on",
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "RQMu3HKTl1M": {
     "org_slug": "magniv",
@@ -89324,7 +89324,7 @@
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "zxClRi-3tO4": {
     "org_slug": "uver-id",
@@ -89338,27 +89338,34 @@
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "O_lDVv2SBt0": {
     "org_slug": "crims-on",
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "c0ElHw-1AWM": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
   },
   "rt3bFRJyTNo": {
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-02 23:50 WIB"
+    "generated_at": "2026-12-03 00:08 WIB"
+  },
+  "XKxk0z55Oss": {
+    "org_slug": "uver-id",
+    "ch_slug": "norn-haira-uver-id",
+    "ch_name": "Norn Haira〔UVER ID〕",
+    "status": "live",
+    "generated_at": "2026-12-03 00:08 WIB"
   }
 }
