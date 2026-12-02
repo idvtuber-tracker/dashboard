@@ -88861,8 +88861,8 @@
     "org_slug": "distrct-7",
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
-    "status": "live",
-    "generated_at": "2026-12-02 13:13 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 13:29 WIB"
   },
   "Q8bRFzkjOIM": {
     "org_slug": "aurora-project",
@@ -88876,41 +88876,62 @@
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-02 13:13 WIB"
+    "generated_at": "2026-12-02 13:29 WIB"
   },
   "73RVi9sw5kc": {
     "org_slug": "distrct-7",
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-02 13:13 WIB"
+    "generated_at": "2026-12-02 13:29 WIB"
   },
   "LjpH6Pb160M": {
     "org_slug": "hibikasekai",
     "ch_slug": "alex-von-astaroth-hibikasekai",
     "ch_name": "Alex von Astaroth 🦇 🦊〖 HIBIKASEKAI 】",
-    "status": "live",
-    "generated_at": "2026-12-02 13:13 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 13:29 WIB"
   },
   "t3-qwL0llzA": {
     "org_slug": "styxmata",
     "ch_slug": "atalia-altair-styx",
     "ch_name": "Atalia Altair 『 STYX 』",
     "status": "live",
-    "generated_at": "2026-12-02 13:13 WIB"
+    "generated_at": "2026-12-02 13:29 WIB"
   },
   "ZhQs93zs9ek": {
     "org_slug": "versa",
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-02 13:13 WIB"
+    "generated_at": "2026-12-02 13:29 WIB"
   },
   "nPVGNlrTqNI": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-02 13:13 WIB"
+    "generated_at": "2026-12-02 13:29 WIB"
+  },
+  "JbPEcd9Mcvs": {
+    "org_slug": "distrct-7",
+    "ch_slug": "kiyomi-gummy-ch",
+    "ch_name": "Kiyomi Gummy Ch.",
+    "status": "live",
+    "generated_at": "2026-12-02 13:29 WIB"
+  },
+  "IW_FpVak-xU": {
+    "org_slug": "uver-id",
+    "ch_slug": "jae-min-ho-uver-id",
+    "ch_name": "Jae Min Ho [ UVER ID ]",
+    "status": "live",
+    "generated_at": "2026-12-02 13:29 WIB"
+  },
+  "BGGRdwDTOy8": {
+    "org_slug": "vcosmix",
+    "ch_slug": "miichan-chu-ch",
+    "ch_name": "Miichan Chu Ch.",
+    "status": "live",
+    "generated_at": "2026-12-02 13:29 WIB"
   }
 }
