@@ -88924,8 +88924,8 @@
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
-    "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "BGGRdwDTOy8": {
     "org_slug": "vcosmix",
@@ -88945,8 +88945,8 @@
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
-    "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "nGrrodi5gzE": {
     "org_slug": "arvi-media",
@@ -88967,21 +88967,21 @@
     "ch_slug": "poffie-hunni-afterain",
     "ch_name": "Poffie Hunni【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "nz0Ia3EQimA": {
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "P_3sN0dfnB0": {
     "org_slug": "kanau-virtual",
     "ch_slug": "ryuzaki-ayato-ch-worstgenesis",
     "ch_name": "Ryuzaki Ayato Ch. #WorstGenesis",
     "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "owBduGIuJ1I": {
     "org_slug": "arvi-media",
@@ -89002,7 +89002,7 @@
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "jTmRF8CJEwM": {
     "org_slug": "kymera",
@@ -89016,27 +89016,34 @@
     "ch_slug": "gema-gathika-magniv",
     "ch_name": "Gema Gathika【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "c4svsyuxpn0": {
     "org_slug": "asobu-production",
     "ch_slug": "hakuro-nakayoshi-asobu",
     "ch_name": "Hakuro Nakayoshi 【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "oBtX_IG1DSQ": {
     "org_slug": "kymera",
     "ch_slug": "lioye-ky-mera",
     "ch_name": "lioye 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "generated_at": "2026-12-02 18:15 WIB"
   },
   "YEvdVxvfi9o": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-02 18:00 WIB"
+    "generated_at": "2026-12-02 18:15 WIB"
+  },
+  "EIywrzSKeKA": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "lilian-grimmxandra",
+    "ch_name": "Lilian Grimmxandra",
+    "status": "live",
+    "generated_at": "2026-12-02 18:15 WIB"
   }
 }
