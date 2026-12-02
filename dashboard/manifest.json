@@ -89380,6 +89380,13 @@
     "ch_slug": "luii-lafete-kanau-virtual",
     "ch_name": "Luii Lafete【KANAU Virtual】",
     "status": "live",
-    "generated_at": "2026-12-03 06:20 WIB"
+    "generated_at": "2026-12-03 06:47 WIB"
+  },
+  "pK3e47eG6oM": {
+    "org_slug": "pandavva",
+    "ch_slug": "pandavva-official",
+    "ch_name": "PANDAVVA Official",
+    "status": "vod",
+    "generated_at": "2026-12-03 06:47 WIB"
   }
 }
