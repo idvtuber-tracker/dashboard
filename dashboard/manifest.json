@@ -89233,7 +89233,7 @@
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-03 04:59 WIB"
+    "generated_at": "2026-12-03 05:14 WIB"
   },
   "JLWbMbjld2c": {
     "org_slug": "snowdrop-live",
@@ -89374,5 +89374,12 @@
     "ch_name": "Norn Haira〔UVER ID〕",
     "status": "vod",
     "generated_at": "2026-12-03 03:23 WIB"
+  },
+  "7SfJNuxyImI": {
+    "org_slug": "kanau-virtual",
+    "ch_slug": "luii-lafete-kanau-virtual",
+    "ch_name": "Luii Lafete【KANAU Virtual】",
+    "status": "live",
+    "generated_at": "2026-12-03 05:14 WIB"
   }
 }
