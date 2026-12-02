@@ -88847,7 +88847,14 @@
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
+    "status": "vod",
+    "generated_at": "2026-12-02 10:02 WIB"
+  },
+  "lCxc1nadV8M": {
+    "org_slug": "neoespoir",
+    "ch_slug": "nachann-wa-harmonie-ch",
+    "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-02 08:26 WIB"
+    "generated_at": "2026-12-02 10:02 WIB"
   }
 }
