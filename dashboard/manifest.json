@@ -89898,14 +89898,14 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-04 06:33 WIB"
+    "generated_at": "2026-12-04 06:49 WIB"
   },
   "wyZ40TSRQTE": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-04 06:33 WIB"
+    "generated_at": "2026-12-04 06:49 WIB"
   },
   "7VSCCMClXWA": {
     "org_slug": "uver-id",
@@ -89934,5 +89934,12 @@
     "ch_name": "DragonWifey",
     "status": "vod",
     "generated_at": "2026-12-04 06:30 WIB"
+  },
+  "F7SZW5pajf4": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-04 06:49 WIB"
   }
 }
