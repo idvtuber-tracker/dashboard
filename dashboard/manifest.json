@@ -89898,13 +89898,41 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-04 06:18 WIB"
+    "generated_at": "2026-12-04 06:30 WIB"
   },
   "wyZ40TSRQTE": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-04 06:18 WIB"
+    "generated_at": "2026-12-04 06:30 WIB"
+  },
+  "7VSCCMClXWA": {
+    "org_slug": "uver-id",
+    "ch_slug": "hiro-kyasuta-uver-id",
+    "ch_name": "Hiro Kyasuta [ UVER ID ]",
+    "status": "vod",
+    "generated_at": "2026-12-04 06:30 WIB"
+  },
+  "9tjnPd7ISe8": {
+    "org_slug": "kanau-virtual",
+    "ch_slug": "fein-kanau-virtual",
+    "ch_name": "fein 【KANAU Virtual】",
+    "status": "vod",
+    "generated_at": "2026-12-04 06:30 WIB"
+  },
+  "aEXYOuisG-g": {
+    "org_slug": "laeta",
+    "ch_slug": "shiraishi-oriel-laeta",
+    "ch_name": "Shiraishi Oriel【LAETA】",
+    "status": "vod",
+    "generated_at": "2026-12-04 06:30 WIB"
+  },
+  "AsPe5H95mfU": {
+    "org_slug": "snowdrop-live",
+    "ch_slug": "dragonwifey",
+    "ch_name": "DragonWifey",
+    "status": "vod",
+    "generated_at": "2026-12-04 06:30 WIB"
   }
 }
