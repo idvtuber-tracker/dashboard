@@ -89379,8 +89379,8 @@
     "org_slug": "kanau-virtual",
     "ch_slug": "luii-lafete-kanau-virtual",
     "ch_name": "Luii Lafete【KANAU Virtual】",
-    "status": "live",
-    "generated_at": "2026-12-03 07:54 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-03 08:58 WIB"
   },
   "pK3e47eG6oM": {
     "org_slug": "pandavva",
@@ -89388,5 +89388,12 @@
     "ch_name": "PANDAVVA Official",
     "status": "vod",
     "generated_at": "2026-12-03 06:47 WIB"
+  },
+  "6EqlNZ_ectM": {
+    "org_slug": "pandavva",
+    "ch_slug": "bima-bayusena-pandavva",
+    "ch_name": "Bima Bayusena【PANDAVVA】",
+    "status": "live",
+    "generated_at": "2026-12-03 08:58 WIB"
   }
 }
