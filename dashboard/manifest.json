@@ -89394,7 +89394,7 @@
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "13pAkFxp2Tw": {
     "org_slug": "aisatset",
@@ -89435,8 +89435,8 @@
     "org_slug": "dasoriyal",
     "ch_slug": "karissa-sharlotte-dasoriyal",
     "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
-    "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "DgJOSenyStI": {
     "org_slug": "uver-id",
@@ -89457,7 +89457,7 @@
     "ch_slug": "isabella-naemi-ch-uver-id",
     "ch_name": "Isabella Naemi. Ch. ★ [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "f_fUaiGLEwM": {
     "org_slug": "yorukaze",
@@ -89485,14 +89485,14 @@
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "wDrJBDMUtsA": {
     "org_slug": "utora",
     "ch_slug": "petite-sabrina-ch",
     "ch_name": "Petite Sabrina Ch.",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "GBT3n1gsJwQ": {
     "org_slug": "uver-id",
@@ -89513,41 +89513,48 @@
     "ch_slug": "istmodius-magniv",
     "ch_name": "Istmodius【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "M4TwIpyPExw": {
     "org_slug": "oristarium",
     "ch_slug": "ahomika-ch-oristarium",
     "ch_name": "Ahomika_Ch【Oristarium】",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "1b2OZqq-8a0": {
     "org_slug": "whicker-butler",
     "ch_slug": "keiko-lynx-ch-villain",
     "ch_name": "Keiko Lynx Ch. #villain",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "882J6GiiLgU": {
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "NlZzcZRa-cs": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
   },
   "zz4_a_1TqjQ": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-03 17:42 WIB"
+    "generated_at": "2026-12-03 17:59 WIB"
+  },
+  "F_cBhyyvZY8": {
+    "org_slug": "laeta",
+    "ch_slug": "shiraishi-oriel-laeta",
+    "ch_name": "Shiraishi Oriel【LAETA】",
+    "status": "live",
+    "generated_at": "2026-12-03 17:59 WIB"
   }
 }
