@@ -506,7 +506,7 @@ ORG_MAP = {
             ("Snowdrop LIVE", "org", "UCmdVviyzAHYC-f-M4y9-9ag"),  
             ("Gentiana Helix | SNOWDROP VZ", "talent", "UCT5aSxMIv85OaqTA7oAvi4g"),  
             ("Ninomiya Sho | SNOWDROP LIVE", "talent", "UCQBWPJIGvWPLIMSHdU7563Q"),  
-            ("Snowdrop's Red Dragon I SNOWDROP", "talent", "UCdwHe_9u1moNCuaZHIXn3_Q"),  
+            ("DragonWifey", "talent", "UCkik-4eddfFbKWmq6iTy3oA"),
             ("Allen Yolbars | SNOWDROP", "talent", "UCbsaetZJWm-oBVP_h9isGkA"),  
             ("Bouya Kyuuroku | SNOWDROP", "talent", "UCMxpS_MslNzxto09z4c9tmg"),  
             ("Althea Aurita 🫧【SNOWDROP】", "talent", "UC7cXN2YsLzFYOja1ilAgCMQ"),  
