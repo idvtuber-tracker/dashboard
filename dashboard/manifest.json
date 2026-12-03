@@ -89394,13 +89394,20 @@
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-03 09:59 WIB"
+    "generated_at": "2026-12-03 10:14 WIB"
   },
   "13pAkFxp2Tw": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-03 09:59 WIB"
+    "generated_at": "2026-12-03 10:14 WIB"
+  },
+  "QL2GqbMKDAc": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "usami-cyra",
+    "ch_name": "Usami Cyra",
+    "status": "live",
+    "generated_at": "2026-12-03 10:14 WIB"
   }
 }
