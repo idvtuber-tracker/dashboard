@@ -90073,48 +90073,55 @@
     "ch_slug": "shana-ophelia-uver-id",
     "ch_name": "Shana Ophelia [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-04 18:14 WIB"
+    "generated_at": "2026-12-04 18:31 WIB"
   },
   "f-a_dP3UANI": {
     "org_slug": "yorukaze",
     "ch_slug": "hessa-elainore-ch-yorukaze",
     "ch_name": "Hessa Elainore Ch.【Yorukaze】",
     "status": "live",
-    "generated_at": "2026-12-04 18:14 WIB"
+    "generated_at": "2026-12-04 18:31 WIB"
   },
   "VnXJHbR1z34": {
     "org_slug": "yorukaze",
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-04 18:14 WIB"
+    "generated_at": "2026-12-04 18:31 WIB"
   },
   "VqranysO5Jw": {
     "org_slug": "styxmata",
     "ch_slug": "atalia-altair-styx",
     "ch_name": "Atalia Altair 『 STYX 』",
     "status": "live",
-    "generated_at": "2026-12-04 18:14 WIB"
+    "generated_at": "2026-12-04 18:31 WIB"
   },
   "Wi9hlwqsL1s": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-04 18:14 WIB"
+    "generated_at": "2026-12-04 18:31 WIB"
   },
   "gGjJ0tnGcI8": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-04 18:14 WIB"
+    "generated_at": "2026-12-04 18:31 WIB"
   },
   "picfbGyonT4": {
     "org_slug": "nawasena-live",
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-04 18:14 WIB"
+    "generated_at": "2026-12-04 18:31 WIB"
+  },
+  "xymWc5OqCJE": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-04 18:31 WIB"
   }
 }
