@@ -89898,7 +89898,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-04 09:29 WIB"
+    "generated_at": "2026-12-04 09:45 WIB"
   },
   "wyZ40TSRQTE": {
     "org_slug": "distrct-7",
@@ -89939,14 +89939,21 @@
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
-    "status": "live",
-    "generated_at": "2026-12-04 09:29 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-04 09:45 WIB"
   },
   "4nSGMBcg4wc": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-04 09:29 WIB"
+    "generated_at": "2026-12-04 09:45 WIB"
+  },
+  "KMTqnhbWgX0": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "hali-ch-dasoriyal",
+    "ch_name": "Hali Ch. 『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-04 09:45 WIB"
   }
 }
