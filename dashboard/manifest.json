@@ -89898,7 +89898,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-04 09:45 WIB"
+    "generated_at": "2026-12-04 10:00 WIB"
   },
   "wyZ40TSRQTE": {
     "org_slug": "distrct-7",
@@ -89947,13 +89947,20 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-04 09:45 WIB"
+    "generated_at": "2026-12-04 10:00 WIB"
   },
   "KMTqnhbWgX0": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-04 09:45 WIB"
+    "generated_at": "2026-12-04 10:00 WIB"
+  },
+  "Uvh-lTzkldA": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "gabriel-abyssia-dasoriyal",
+    "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-04 10:00 WIB"
   }
 }
