@@ -89898,14 +89898,14 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-04 07:23 WIB"
+    "generated_at": "2026-12-04 07:41 WIB"
   },
   "wyZ40TSRQTE": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
-    "status": "live",
-    "generated_at": "2026-12-04 07:23 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-04 07:41 WIB"
   },
   "7VSCCMClXWA": {
     "org_slug": "uver-id",
@@ -89940,6 +89940,6 @@
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-04 07:23 WIB"
+    "generated_at": "2026-12-04 07:41 WIB"
   }
 }
