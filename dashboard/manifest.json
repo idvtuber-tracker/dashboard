@@ -89898,7 +89898,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-04 14:31 WIB"
+    "generated_at": "2026-12-04 14:46 WIB"
   },
   "wyZ40TSRQTE": {
     "org_slug": "distrct-7",
@@ -89996,41 +89996,48 @@
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-04 14:31 WIB"
+    "generated_at": "2026-12-04 14:46 WIB"
   },
   "bzl-PHcbx9I": {
     "org_slug": "versa",
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-04 14:31 WIB"
+    "generated_at": "2026-12-04 14:46 WIB"
   },
   "W-xBuvem_CY": {
     "org_slug": "laeta",
     "ch_slug": "shiraishi-oriel-laeta",
     "ch_name": "Shiraishi Oriel【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-04 14:31 WIB"
+    "generated_at": "2026-12-04 14:46 WIB"
   },
   "hjlRRhBeQW4": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-04 14:31 WIB"
+    "generated_at": "2026-12-04 14:46 WIB"
   },
   "IMmVWdE7--E": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-04 14:31 WIB"
+    "generated_at": "2026-12-04 14:46 WIB"
   },
   "xPjnR1HHvTE": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-04 14:31 WIB"
+    "generated_at": "2026-12-04 14:46 WIB"
+  },
+  "bkn5ocSDgMk": {
+    "org_slug": "uver-id",
+    "ch_slug": "nephthya-anya-ch-uver-id",
+    "ch_name": "Nephthya Anya Ch. [ UVER ID ]",
+    "status": "live",
+    "generated_at": "2026-12-04 14:46 WIB"
   }
 }
