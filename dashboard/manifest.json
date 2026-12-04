@@ -89898,7 +89898,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-04 10:34 WIB"
+    "generated_at": "2026-12-04 10:49 WIB"
   },
   "wyZ40TSRQTE": {
     "org_slug": "distrct-7",
@@ -89947,34 +89947,41 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-04 10:34 WIB"
+    "generated_at": "2026-12-04 10:49 WIB"
   },
   "KMTqnhbWgX0": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
-    "status": "live",
-    "generated_at": "2026-12-04 10:34 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-04 10:49 WIB"
   },
   "Uvh-lTzkldA": {
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-04 10:34 WIB"
+    "generated_at": "2026-12-04 10:49 WIB"
   },
   "3dwXY3CZzB8": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-04 10:34 WIB"
+    "generated_at": "2026-12-04 10:49 WIB"
   },
   "1q4j2WA4-1w": {
     "org_slug": "hibikasekai",
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-04 10:34 WIB"
+    "generated_at": "2026-12-04 10:49 WIB"
+  },
+  "LOJNW-JFhFc": {
+    "org_slug": "project-livium",
+    "ch_slug": "indira-naylarissa-ch-livipro",
+    "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-04 10:49 WIB"
   }
 }
