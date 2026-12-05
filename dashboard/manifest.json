@@ -90583,8 +90583,8 @@
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
-    "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "iGUXZSh_sGs": {
     "org_slug": "utora",
@@ -90604,8 +90604,8 @@
     "org_slug": "pandavva",
     "ch_slug": "nakula-nalendra-pandavva",
     "ch_name": "Nakula Nalendra【PANDAVVA】",
-    "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "IJ-9MVlgUto": {
     "org_slug": "project-livium",
@@ -90661,7 +90661,7 @@
     "ch_slug": "avnore-daryush",
     "ch_name": "Avnore Daryush",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "zTqDIambQcU": {
     "org_slug": "kymera",
@@ -90675,7 +90675,7 @@
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "CY5whOJ5OsQ": {
     "org_slug": "whicker-butler",
@@ -90695,8 +90695,8 @@
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
-    "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "q_m8XoTNzEY": {
     "org_slug": "magniv",
@@ -90717,48 +90717,69 @@
     "ch_slug": "yuko27",
     "ch_name": "Yuko27",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "5WXlieUZ0mU": {
     "org_slug": "arvi-media",
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "wlo9mstu98Q": {
     "org_slug": "prism-nova",
     "ch_slug": "oxa-lydea-prism-nova",
     "ch_name": "Oxa Lydea 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "M3nosm2iGNE": {
     "org_slug": "afterain",
     "ch_slug": "nemu-yasumi-afterain",
     "ch_name": "Nemu Yasumi 【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "W-ixWSzzt5c": {
     "org_slug": "pandavva",
     "ch_slug": "arjuna-arkana-pandavva",
     "ch_name": "Arjuna Arkana【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "x5_dt2liZ0k": {
     "org_slug": "anxia",
     "ch_slug": "scarla-catessa-anxia",
     "ch_name": "Scarla Catessa【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
   },
   "tTiEsfz_Eg8": {
     "org_slug": "kymera",
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-05 19:08 WIB"
+    "generated_at": "2026-12-05 19:23 WIB"
+  },
+  "dZKrfXF3u-Q": {
+    "org_slug": "project-livium",
+    "ch_slug": "indira-naylarissa-ch-livipro",
+    "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-05 19:23 WIB"
+  },
+  "ep873k5JR9w": {
+    "org_slug": "kanau-virtual",
+    "ch_slug": "nela-mellifera-kanau-virtual",
+    "ch_name": "Nela Mellifera【KANAU Virtual】",
+    "status": "live",
+    "generated_at": "2026-12-05 19:23 WIB"
+  },
+  "aQ3tyoEt1A8": {
+    "org_slug": "arvi-media",
+    "ch_slug": "makotoshi-ch",
+    "ch_name": "Makotoshi Ch.",
+    "status": "live",
+    "generated_at": "2026-12-05 19:23 WIB"
   }
 }
