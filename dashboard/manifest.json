@@ -90983,7 +90983,7 @@
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-06 02:33 WIB"
+    "generated_at": "2026-12-06 02:48 WIB"
   },
   "0GcQBNegGrM": {
     "org_slug": "hibikasekai",
@@ -91045,8 +91045,8 @@
     "org_slug": "crims-on",
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
-    "status": "live",
-    "generated_at": "2026-12-06 02:33 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-06 02:48 WIB"
   },
   "oIapDBZDICk": {
     "org_slug": "dasoriyal",
@@ -91074,7 +91074,7 @@
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2026-12-06 02:33 WIB"
+    "generated_at": "2026-12-06 02:48 WIB"
   },
   "itqKP2ELuXs": {
     "org_slug": "magniv",
@@ -91109,6 +91109,6 @@
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-06 02:33 WIB"
+    "generated_at": "2026-12-06 02:48 WIB"
   }
 }
