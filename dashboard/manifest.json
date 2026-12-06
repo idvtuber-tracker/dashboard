@@ -91255,8 +91255,8 @@
     "org_slug": "pandavva",
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
-    "status": "live",
-    "generated_at": "2026-12-06 17:56 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-06 18:13 WIB"
   },
   "jrRRUecS21k": {
     "org_slug": "anxia",
@@ -91270,7 +91270,7 @@
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
     "status": "live",
-    "generated_at": "2026-12-06 17:56 WIB"
+    "generated_at": "2026-12-06 18:13 WIB"
   },
   "lvF7dQLfD4M": {
     "org_slug": "asobu-production",
@@ -91284,7 +91284,7 @@
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2026-12-06 17:56 WIB"
+    "generated_at": "2026-12-06 18:13 WIB"
   },
   "nTnaeeifBHw": {
     "org_slug": "utora",
@@ -91304,8 +91304,8 @@
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
-    "status": "live",
-    "generated_at": "2026-12-06 17:56 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-06 18:13 WIB"
   },
   "nxq0DDYYaJU": {
     "org_slug": "kymera",
@@ -91326,7 +91326,7 @@
     "ch_slug": "hessa-elainore-ch-yorukaze",
     "ch_name": "Hessa Elainore Ch.【Yorukaze】",
     "status": "live",
-    "generated_at": "2026-12-06 17:56 WIB"
+    "generated_at": "2026-12-06 18:13 WIB"
   },
   "YyGabDRmrUA": {
     "org_slug": "uver-id",
@@ -91340,6 +91340,13 @@
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-06 17:56 WIB"
+    "generated_at": "2026-12-06 18:13 WIB"
+  },
+  "RJ1nTbt1E6o": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "moomi-latte-nawasena",
+    "ch_name": "MooMi Latte 【NAWASENA】",
+    "status": "live",
+    "generated_at": "2026-12-06 18:13 WIB"
   }
 }
