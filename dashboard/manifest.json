@@ -91270,7 +91270,7 @@
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
     "status": "live",
-    "generated_at": "2026-12-06 18:59 WIB"
+    "generated_at": "2026-12-06 19:15 WIB"
   },
   "lvF7dQLfD4M": {
     "org_slug": "asobu-production",
@@ -91284,7 +91284,7 @@
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2026-12-06 18:59 WIB"
+    "generated_at": "2026-12-06 19:15 WIB"
   },
   "nTnaeeifBHw": {
     "org_slug": "utora",
@@ -91347,6 +91347,27 @@
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-06 18:59 WIB"
+    "generated_at": "2026-12-06 19:15 WIB"
+  },
+  "jmlkiAbSjck": {
+    "org_slug": "enygmyst-project",
+    "ch_slug": "aera-ovistalia-enigmyst-project",
+    "ch_name": "Aera Ovistalia 【ENIGMYST Project】",
+    "status": "live",
+    "generated_at": "2026-12-06 19:15 WIB"
+  },
+  "iaUKQMglWVw": {
+    "org_slug": "kymera",
+    "ch_slug": "shin-derra-ky-mera",
+    "ch_name": "Shin Derra 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-06 19:15 WIB"
+  },
+  "SusKVnyhfeE": {
+    "org_slug": "magniv",
+    "ch_slug": "shiru-magniv",
+    "ch_name": "Shiru 【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-06 19:15 WIB"
   }
 }
