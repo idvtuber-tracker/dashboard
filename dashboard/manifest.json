@@ -91347,41 +91347,76 @@
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-06 19:48 WIB"
+    "generated_at": "2026-12-06 20:04 WIB"
   },
   "jmlkiAbSjck": {
     "org_slug": "enygmyst-project",
     "ch_slug": "aera-ovistalia-enigmyst-project",
     "ch_name": "Aera Ovistalia 【ENIGMYST Project】",
     "status": "live",
-    "generated_at": "2026-12-06 19:48 WIB"
+    "generated_at": "2026-12-06 20:04 WIB"
   },
   "iaUKQMglWVw": {
     "org_slug": "kymera",
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-06 19:48 WIB"
+    "generated_at": "2026-12-06 20:04 WIB"
   },
   "SusKVnyhfeE": {
     "org_slug": "magniv",
     "ch_slug": "shiru-magniv",
     "ch_name": "Shiru 【MagniV】",
-    "status": "live",
-    "generated_at": "2026-12-06 19:48 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-06 20:04 WIB"
   },
   "DbnICEGUwYc": {
     "org_slug": "hibikasekai",
     "ch_slug": "euphyllia-crimson",
     "ch_name": "Euphyllia Crimson",
     "status": "live",
-    "generated_at": "2026-12-06 19:48 WIB"
+    "generated_at": "2026-12-06 20:04 WIB"
   },
   "coVFr1U3iW8": {
     "org_slug": "prism-nova",
     "ch_slug": "oxa-lydea-prism-nova",
     "ch_name": "Oxa Lydea 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-06 19:48 WIB"
+    "generated_at": "2026-12-06 20:04 WIB"
+  },
+  "V5am5wPIeLw": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "ignis-grimoire-whicker-butler",
+    "ch_name": "Ignis Grimoire【Whicker Butler】",
+    "status": "live",
+    "generated_at": "2026-12-06 20:04 WIB"
+  },
+  "v4CqkpHqCw4": {
+    "org_slug": "project-livium",
+    "ch_slug": "yuela-guigui-ch-livipro",
+    "ch_name": "Yuela GuiGui Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-06 20:04 WIB"
+  },
+  "DJwQf65W-VM": {
+    "org_slug": "crims-on",
+    "ch_slug": "iana-crims-on",
+    "ch_name": "Iana【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-06 20:04 WIB"
+  },
+  "jiPX0Zq36_w": {
+    "org_slug": "crims-on",
+    "ch_slug": "rijii-crims-on",
+    "ch_name": "Rijii【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-06 20:04 WIB"
+  },
+  "NfARfADaKg0": {
+    "org_slug": "utora",
+    "ch_slug": "onshannon",
+    "ch_name": "ONShannon",
+    "status": "live",
+    "generated_at": "2026-12-06 20:04 WIB"
   }
 }
