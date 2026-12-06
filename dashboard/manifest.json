@@ -91129,14 +91129,28 @@
     "org_slug": "cozycazt",
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
-    "status": "live",
-    "generated_at": "2026-12-06 09:56 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-06 10:15 WIB"
   },
   "7RwaXWhqBMs": {
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-06 09:56 WIB"
+    "generated_at": "2026-12-06 10:15 WIB"
+  },
+  "t0X5pO9kDQg": {
+    "org_slug": "pandavva",
+    "ch_slug": "nakula-nalendra-pandavva",
+    "ch_name": "Nakula Nalendra【PANDAVVA】",
+    "status": "live",
+    "generated_at": "2026-12-06 10:15 WIB"
+  },
+  "RlqntD6Pg6I": {
+    "org_slug": "afterain",
+    "ch_slug": "delia-rinquinn-afterain",
+    "ch_name": "Delia Rinquinn【AFTERAIN】",
+    "status": "live",
+    "generated_at": "2026-12-06 10:15 WIB"
   }
 }
