@@ -91283,8 +91283,8 @@
     "org_slug": "afterain",
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
-    "status": "live",
-    "generated_at": "2026-12-06 19:30 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-06 19:48 WIB"
   },
   "nTnaeeifBHw": {
     "org_slug": "utora",
@@ -91347,27 +91347,41 @@
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-06 19:30 WIB"
+    "generated_at": "2026-12-06 19:48 WIB"
   },
   "jmlkiAbSjck": {
     "org_slug": "enygmyst-project",
     "ch_slug": "aera-ovistalia-enigmyst-project",
     "ch_name": "Aera Ovistalia 【ENIGMYST Project】",
     "status": "live",
-    "generated_at": "2026-12-06 19:30 WIB"
+    "generated_at": "2026-12-06 19:48 WIB"
   },
   "iaUKQMglWVw": {
     "org_slug": "kymera",
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-06 19:30 WIB"
+    "generated_at": "2026-12-06 19:48 WIB"
   },
   "SusKVnyhfeE": {
     "org_slug": "magniv",
     "ch_slug": "shiru-magniv",
     "ch_name": "Shiru 【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-06 19:30 WIB"
+    "generated_at": "2026-12-06 19:48 WIB"
+  },
+  "DbnICEGUwYc": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "euphyllia-crimson",
+    "ch_name": "Euphyllia Crimson",
+    "status": "live",
+    "generated_at": "2026-12-06 19:48 WIB"
+  },
+  "coVFr1U3iW8": {
+    "org_slug": "prism-nova",
+    "ch_slug": "oxa-lydea-prism-nova",
+    "ch_name": "Oxa Lydea 【Prism:NOVA】",
+    "status": "live",
+    "generated_at": "2026-12-06 19:48 WIB"
   }
 }
