@@ -91633,8 +91633,8 @@
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
-    "status": "live",
-    "generated_at": "2026-12-07 13:26 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-07 13:41 WIB"
   },
   "v0UrlXZVDEg": {
     "org_slug": "nawasena-live",
@@ -91648,13 +91648,20 @@
     "ch_slug": "miri-murasaki-afterain",
     "ch_name": "Miri Murasaki🐨【AfteRain】",
     "status": "live",
-    "generated_at": "2026-12-07 13:26 WIB"
+    "generated_at": "2026-12-07 13:41 WIB"
   },
   "Nw4uCVbGu5k": {
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-07 13:26 WIB"
+    "generated_at": "2026-12-07 13:41 WIB"
+  },
+  "ge_DjFxMWm0": {
+    "org_slug": "pandavva",
+    "ch_slug": "bima-bayusena-pandavva",
+    "ch_name": "Bima Bayusena【PANDAVVA】",
+    "status": "live",
+    "generated_at": "2026-12-07 13:41 WIB"
   }
 }
