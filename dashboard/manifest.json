@@ -91970,7 +91970,7 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-08 04:50 WIB"
+    "generated_at": "2026-12-08 05:25 WIB"
   },
   "gEN8u9MWL48": {
     "org_slug": "magniv",
@@ -91985,5 +91985,12 @@
     "ch_name": "Makotoshi Ch.",
     "status": "vod",
     "generated_at": "2026-12-08 02:52 WIB"
+  },
+  "LPoLfxoH-eU": {
+    "org_slug": "kanau-virtual",
+    "ch_slug": "luii-lafete-kanau-virtual",
+    "ch_name": "Luii Lafete【KANAU Virtual】",
+    "status": "live",
+    "generated_at": "2026-12-08 05:25 WIB"
   }
 }
