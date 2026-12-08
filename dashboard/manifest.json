@@ -92075,7 +92075,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-08 18:23 WIB"
+    "generated_at": "2026-12-08 18:36 WIB"
   },
   "589oEPytZ5s": {
     "org_slug": "kymera",
@@ -92110,7 +92110,7 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-08 18:23 WIB"
+    "generated_at": "2026-12-08 18:36 WIB"
   },
   "tUL0kw__tkM": {
     "org_slug": "whicker-butler",
@@ -92124,7 +92124,7 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-08 18:23 WIB"
+    "generated_at": "2026-12-08 18:36 WIB"
   },
   "LkamkSKOPNs": {
     "org_slug": "nawasena-live",
@@ -92159,6 +92159,13 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-08 18:23 WIB"
+    "generated_at": "2026-12-08 18:36 WIB"
+  },
+  "uAaB96awvjU": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-08 18:36 WIB"
   }
 }
