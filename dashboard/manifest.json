@@ -92039,8 +92039,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
-    "status": "live",
-    "generated_at": "2026-12-08 17:53 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-08 18:08 WIB"
   },
   "Ded_0AEh42s": {
     "org_slug": "project-livium",
@@ -92060,8 +92060,8 @@
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
-    "status": "live",
-    "generated_at": "2026-12-08 17:53 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-08 18:08 WIB"
   },
   "iO8wt9HJVLk": {
     "org_slug": "dasoriyal",
@@ -92075,7 +92075,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-08 17:53 WIB"
+    "generated_at": "2026-12-08 18:08 WIB"
   },
   "589oEPytZ5s": {
     "org_slug": "kymera",
@@ -92110,7 +92110,7 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-08 17:53 WIB"
+    "generated_at": "2026-12-08 18:08 WIB"
   },
   "tUL0kw__tkM": {
     "org_slug": "whicker-butler",
@@ -92124,21 +92124,21 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-08 17:53 WIB"
+    "generated_at": "2026-12-08 18:08 WIB"
   },
   "LkamkSKOPNs": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-08 17:53 WIB"
+    "generated_at": "2026-12-08 18:08 WIB"
   },
   "YRYN1GzFI_Q": {
     "org_slug": "styxmata",
     "ch_slug": "alyosha-styx",
     "ch_name": "Alyosha 『 STYX 』",
-    "status": "live",
-    "generated_at": "2026-12-08 17:53 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-08 18:08 WIB"
   },
   "T8LjXLuaEyA": {
     "org_slug": "kira-idol-project",
@@ -92152,6 +92152,13 @@
     "ch_slug": "miku-tachibana-ch-kira-idol",
     "ch_name": "Miku Tachibana CH.ミク橘[KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-12-08 17:53 WIB"
+    "generated_at": "2026-12-08 18:08 WIB"
+  },
+  "FzcQLNwZrUY": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "lilian-grimmxandra",
+    "ch_name": "Lilian Grimmxandra",
+    "status": "live",
+    "generated_at": "2026-12-08 18:08 WIB"
   }
 }
