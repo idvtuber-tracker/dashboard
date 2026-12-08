@@ -92298,8 +92298,8 @@
     "org_slug": "afterain",
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
-    "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "5wd6b_L3eIk": {
     "org_slug": "cozycazt",
@@ -92467,7 +92467,7 @@
     "ch_slug": "valthea-nankila-whicker-butler",
     "ch_name": "Valthea Nankila 【 Whicker Butler 】",
     "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "C7tnNlupZtY": {
     "org_slug": "whicker-butler",
@@ -92487,15 +92487,15 @@
     "org_slug": "afterain",
     "ch_slug": "flein-ryst-afterain",
     "ch_name": "Flein Ryst【AFTERAIN】",
-    "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "R_LBpe-v0pw": {
     "org_slug": "crims-on",
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "rL3QTJUD8G4": {
     "org_slug": "snowdrop-live",
@@ -92523,7 +92523,7 @@
     "ch_slug": "silveryshore-ch",
     "ch_name": "Silveryshore Ch.",
     "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "ECboHsc7tHA": {
     "org_slug": "prism-nova",
@@ -92544,28 +92544,28 @@
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "yNlzxogaPRI": {
     "org_slug": "afterain",
     "ch_slug": "miri-murasaki-afterain",
     "ch_name": "Miri Murasaki🐨【AfteRain】",
-    "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "F2rD5HoAoSE": {
     "org_slug": "crims-on",
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "Yj8NcQiyl2M": {
     "org_slug": "whicker-butler",
     "ch_slug": "keiko-lynx-ch-villain",
     "ch_name": "Keiko Lynx Ch. #villain",
     "status": "live",
-    "generated_at": "2026-12-09 00:27 WIB"
+    "generated_at": "2026-12-09 00:42 WIB"
   },
   "lYa-m1o65Ew": {
     "org_slug": "dasoriyal",
@@ -92573,5 +92573,12 @@
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "vod",
     "generated_at": "2026-12-08 23:41 WIB"
+  },
+  "dCA_qywiy3I": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "kira-hyuu-famisa-hibikasekai",
+    "ch_name": "Kira Hyuu Famisa 〖 HIBIKASEKAI 】",
+    "status": "live",
+    "generated_at": "2026-12-09 00:42 WIB"
   }
 }
