@@ -92012,7 +92012,7 @@
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-08 12:47 WIB"
+    "generated_at": "2026-12-08 13:07 WIB"
   },
   "y2j29pUKG_A": {
     "org_slug": "magisona",
@@ -92026,34 +92026,41 @@
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-08 12:47 WIB"
+    "generated_at": "2026-12-08 13:07 WIB"
   },
   "9M2urbHStoA": {
     "org_slug": "project-livium",
     "ch_slug": "yuela-guigui-ch-livipro",
     "ch_name": "Yuela GuiGui Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-08 12:47 WIB"
+    "generated_at": "2026-12-08 13:07 WIB"
   },
   "yutRrZpOtZI": {
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-08 12:47 WIB"
+    "generated_at": "2026-12-08 13:07 WIB"
   },
   "Ded_0AEh42s": {
     "org_slug": "project-livium",
     "ch_slug": "yuura-yozakura-ch-livipro",
     "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-08 12:47 WIB"
+    "generated_at": "2026-12-08 13:07 WIB"
   },
   "YtcEF6rESCQ": {
     "org_slug": "distrct-7",
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-08 12:47 WIB"
+    "generated_at": "2026-12-08 13:07 WIB"
+  },
+  "ySOOsd8VJEQ": {
+    "org_slug": "neoespoir",
+    "ch_slug": "kurotsuki-amaris-ch",
+    "ch_name": "Kurotsuki Amaris Ch.",
+    "status": "live",
+    "generated_at": "2026-12-08 13:07 WIB"
   }
 }
