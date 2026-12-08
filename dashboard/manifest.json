@@ -91997,8 +91997,8 @@
     "org_slug": "vcosmix",
     "ch_slug": "lea-lestari-ch",
     "ch_name": "Lea Lestari Ch.",
-    "status": "live",
-    "generated_at": "2026-12-08 10:56 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-08 11:11 WIB"
   },
   "UGV1YeHTpYw": {
     "org_slug": "oristarium",
@@ -92012,20 +92012,27 @@
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-08 10:56 WIB"
+    "generated_at": "2026-12-08 11:11 WIB"
   },
   "y2j29pUKG_A": {
     "org_slug": "magisona",
     "ch_slug": "reika-ayasa-magisona",
     "ch_name": "Reika Ayasa 【MagiSona】",
     "status": "live",
-    "generated_at": "2026-12-08 10:56 WIB"
+    "generated_at": "2026-12-08 11:11 WIB"
   },
   "TeSSzjapUXE": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-08 10:56 WIB"
+    "generated_at": "2026-12-08 11:11 WIB"
+  },
+  "9M2urbHStoA": {
+    "org_slug": "project-livium",
+    "ch_slug": "yuela-guigui-ch-livipro",
+    "ch_name": "Yuela GuiGui Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-08 11:11 WIB"
   }
 }
