@@ -92075,7 +92075,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-08 18:54 WIB"
+    "generated_at": "2026-12-08 19:09 WIB"
   },
   "589oEPytZ5s": {
     "org_slug": "kymera",
@@ -92110,7 +92110,7 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-08 18:54 WIB"
+    "generated_at": "2026-12-08 19:09 WIB"
   },
   "tUL0kw__tkM": {
     "org_slug": "whicker-butler",
@@ -92124,7 +92124,7 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-08 18:54 WIB"
+    "generated_at": "2026-12-08 19:09 WIB"
   },
   "LkamkSKOPNs": {
     "org_slug": "nawasena-live",
@@ -92159,27 +92159,83 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-08 18:54 WIB"
+    "generated_at": "2026-12-08 19:09 WIB"
   },
   "uAaB96awvjU": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-08 18:54 WIB"
+    "generated_at": "2026-12-08 19:09 WIB"
   },
   "6TNv3H1jaBs": {
     "org_slug": "prism-nova",
     "ch_slug": "thalia-symphonia-prism-nova",
     "ch_name": "Thalia Symphonia 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-08 18:54 WIB"
+    "generated_at": "2026-12-08 19:09 WIB"
   },
   "itoZzgEcHtM": {
     "org_slug": "crims-on",
     "ch_slug": "makoto-takuma-crims-on",
     "ch_name": "Makoto Takuma 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-08 18:54 WIB"
+    "generated_at": "2026-12-08 19:09 WIB"
+  },
+  "YVOHpy2Gicg": {
+    "org_slug": "crims-on",
+    "ch_slug": "iana-crims-on",
+    "ch_name": "Iana【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-08 19:09 WIB"
+  },
+  "Jh3aR5OI5vw": {
+    "org_slug": "asobu-production",
+    "ch_slug": "lyra-monphelia-asobu",
+    "ch_name": "Lyra Monphelia 【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-08 19:09 WIB"
+  },
+  "D3ddH3bEx7E": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "kukuryu-nawasena",
+    "ch_name": "KUKURYU【NAWASENA】",
+    "status": "live",
+    "generated_at": "2026-12-08 19:09 WIB"
+  },
+  "yt1nrhBwPQE": {
+    "org_slug": "distrct-7",
+    "ch_slug": "avnore-daryush",
+    "ch_name": "Avnore Daryush",
+    "status": "live",
+    "generated_at": "2026-12-08 19:09 WIB"
+  },
+  "n9L1ReMMLe0": {
+    "org_slug": "utora",
+    "ch_slug": "onshannon",
+    "ch_name": "ONShannon",
+    "status": "live",
+    "generated_at": "2026-12-08 19:09 WIB"
+  },
+  "JvF891gW14Y": {
+    "org_slug": "distrct-7",
+    "ch_slug": "vayne-arcellio",
+    "ch_name": "Vayne Arcellio",
+    "status": "live",
+    "generated_at": "2026-12-08 19:09 WIB"
+  },
+  "vkqaIPeRfoo": {
+    "org_slug": "kira-idol-project",
+    "ch_slug": "moehara-shizuku-ch-kira-idol",
+    "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
+    "status": "live",
+    "generated_at": "2026-12-08 19:09 WIB"
+  },
+  "mZt1XSpS0N4": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "moomi-latte-nawasena",
+    "ch_name": "MooMi Latte 【NAWASENA】",
+    "status": "live",
+    "generated_at": "2026-12-08 19:09 WIB"
   }
 }
