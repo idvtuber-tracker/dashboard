@@ -93033,8 +93033,8 @@
     "org_slug": "crims-on",
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
-    "status": "live",
-    "generated_at": "2026-12-10 03:55 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-10 04:11 WIB"
   },
   "KH7rZnbYCDg": {
     "org_slug": "utora",
@@ -93104,6 +93104,6 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-10 03:55 WIB"
+    "generated_at": "2026-12-10 04:11 WIB"
   }
 }
