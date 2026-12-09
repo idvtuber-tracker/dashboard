@@ -92607,34 +92607,41 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-09 10:43 WIB"
+    "generated_at": "2026-12-09 10:58 WIB"
   },
   "Lsl9ovtnWi8": {
     "org_slug": "cozycazt",
     "ch_slug": "rannia-taiga-cozycazt",
     "ch_name": "Rannia Taiga 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-09 10:43 WIB"
+    "generated_at": "2026-12-09 10:58 WIB"
   },
   "Uu6oo0Rrbfs": {
     "org_slug": "distrct-7",
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-12-09 10:43 WIB"
+    "generated_at": "2026-12-09 10:58 WIB"
   },
   "mxykVtjUKto": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-09 10:43 WIB"
+    "generated_at": "2026-12-09 10:58 WIB"
   },
   "5aLl0RTOAJE": {
     "org_slug": "hibikasekai",
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-09 10:43 WIB"
+    "generated_at": "2026-12-09 10:58 WIB"
+  },
+  "5yiRonbaRDM": {
+    "org_slug": "project-livium",
+    "ch_slug": "lillis-infernallies-ch-livipro",
+    "ch_name": "Lillis Infernallies Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-09 10:58 WIB"
   }
 }
