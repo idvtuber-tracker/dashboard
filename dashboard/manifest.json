@@ -92677,7 +92677,7 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-09 15:42 WIB"
+    "generated_at": "2026-12-09 15:58 WIB"
   },
   "mVr2O70x7_o": {
     "org_slug": "dasoriyal",
@@ -92698,21 +92698,21 @@
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-09 15:42 WIB"
+    "generated_at": "2026-12-09 15:58 WIB"
   },
   "IoQ5Jgt-OW4": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-09 15:42 WIB"
+    "generated_at": "2026-12-09 15:58 WIB"
   },
   "9v0pZ4eQv78": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-09 15:42 WIB"
+    "generated_at": "2026-12-09 15:58 WIB"
   },
   "4HEw6dzE_i4": {
     "org_slug": "kymera",
@@ -92720,5 +92720,12 @@
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "vod",
     "generated_at": "2026-12-09 15:27 WIB"
+  },
+  "7OSRdtSCQiY": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "hiyori-renalie",
+    "ch_name": "Hiyori Renalie",
+    "status": "live",
+    "generated_at": "2026-12-09 15:58 WIB"
   }
 }
