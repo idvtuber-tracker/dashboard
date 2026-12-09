@@ -92698,21 +92698,21 @@
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-09 18:09 WIB"
+    "generated_at": "2026-12-09 18:24 WIB"
   },
   "IoQ5Jgt-OW4": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-09 18:09 WIB"
+    "generated_at": "2026-12-09 18:24 WIB"
   },
   "9v0pZ4eQv78": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-09 18:09 WIB"
+    "generated_at": "2026-12-09 18:24 WIB"
   },
   "4HEw6dzE_i4": {
     "org_slug": "kymera",
@@ -92747,7 +92747,7 @@
     "ch_slug": "mila-dragon-laeta",
     "ch_name": "Mila Dragon【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-09 18:09 WIB"
+    "generated_at": "2026-12-09 18:24 WIB"
   },
   "5sJijyhGJhs": {
     "org_slug": "kanau-virtual",
@@ -92761,20 +92761,27 @@
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-09 18:09 WIB"
+    "generated_at": "2026-12-09 18:24 WIB"
   },
   "G8sEvEzR74M": {
     "org_slug": "pandavva",
     "ch_slug": "yudistira-yogendra-pandavva",
     "ch_name": "Yudistira Yogendra 【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-09 18:09 WIB"
+    "generated_at": "2026-12-09 18:24 WIB"
   },
   "O5HL4WjQ2ew": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-09 18:09 WIB"
+    "generated_at": "2026-12-09 18:24 WIB"
+  },
+  "cuj2g8i-voE": {
+    "org_slug": "kanau-virtual",
+    "ch_slug": "fein-kanau-virtual",
+    "ch_name": "fein 【KANAU Virtual】",
+    "status": "live",
+    "generated_at": "2026-12-09 18:24 WIB"
   }
 }
