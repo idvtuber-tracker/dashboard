@@ -92635,7 +92635,7 @@
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-09 13:37 WIB"
+    "generated_at": "2026-12-09 13:53 WIB"
   },
   "5yiRonbaRDM": {
     "org_slug": "project-livium",
@@ -92649,7 +92649,7 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-09 13:37 WIB"
+    "generated_at": "2026-12-09 13:53 WIB"
   },
   "mn51zNqkhKk": {
     "org_slug": "cozycazt",
@@ -92663,34 +92663,41 @@
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-09 13:37 WIB"
+    "generated_at": "2026-12-09 13:53 WIB"
   },
   "IcVTC1nM_48": {
     "org_slug": "vcosmix",
     "ch_slug": "miichan-chu-ch",
     "ch_name": "Miichan Chu Ch.",
     "status": "live",
-    "generated_at": "2026-12-09 13:37 WIB"
+    "generated_at": "2026-12-09 13:53 WIB"
   },
   "PB8db8h7ETc": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-09 13:37 WIB"
+    "generated_at": "2026-12-09 13:53 WIB"
   },
   "mVr2O70x7_o": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-09 13:37 WIB"
+    "generated_at": "2026-12-09 13:53 WIB"
   },
   "eInUA9hyu3c": {
     "org_slug": "cozycazt",
     "ch_slug": "rannia-taiga-cozycazt",
     "ch_name": "Rannia Taiga 【CozyCazt】",
+    "status": "vod",
+    "generated_at": "2026-12-09 13:53 WIB"
+  },
+  "JE-4I4gLLqQ": {
+    "org_slug": "versa",
+    "ch_slug": "ryoutaa-versa",
+    "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-09 13:37 WIB"
+    "generated_at": "2026-12-09 13:53 WIB"
   }
 }
