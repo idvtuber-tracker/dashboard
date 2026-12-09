@@ -92907,8 +92907,8 @@
     "org_slug": "anxia",
     "ch_slug": "ken-ravenhart-ch-anxia",
     "ch_name": "Ken Ravenhart Ch.【ANXiA】",
-    "status": "live",
-    "generated_at": "2026-12-10 00:10 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-10 00:30 WIB"
   },
   "y8g-RHsMj84": {
     "org_slug": "whicker-butler",
@@ -92971,7 +92971,7 @@
     "ch_slug": "yuela-guigui-ch-livipro",
     "ch_name": "Yuela GuiGui Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-10 00:10 WIB"
+    "generated_at": "2026-12-10 00:30 WIB"
   },
   "x3I9HNO0nrw": {
     "org_slug": "arvi-media",
@@ -93012,8 +93012,8 @@
     "org_slug": "project-livium",
     "ch_slug": "fareye-closhartt-ch-livipro",
     "ch_name": "Fareye Closhartt Ch.〔LiviPro〕",
-    "status": "live",
-    "generated_at": "2026-12-10 00:10 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-10 00:30 WIB"
   },
   "H7N77xYSCRM": {
     "org_slug": "kymera",
@@ -93034,14 +93034,14 @@
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-10 00:10 WIB"
+    "generated_at": "2026-12-10 00:30 WIB"
   },
   "KH7rZnbYCDg": {
     "org_slug": "utora",
     "ch_slug": "violetta-calytrix",
     "ch_name": "Violetta Calytrix",
     "status": "live",
-    "generated_at": "2026-12-10 00:10 WIB"
+    "generated_at": "2026-12-10 00:30 WIB"
   },
   "q5bnJaslBKg": {
     "org_slug": "uver-id",
@@ -93069,20 +93069,27 @@
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-10 00:10 WIB"
+    "generated_at": "2026-12-10 00:30 WIB"
   },
   "iPZRUPDcx9o": {
     "org_slug": "crims-on",
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-10 00:10 WIB"
+    "generated_at": "2026-12-10 00:30 WIB"
   },
   "2vnOdZpRLdc": {
     "org_slug": "hibikasekai",
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-10 00:10 WIB"
+    "generated_at": "2026-12-10 00:30 WIB"
+  },
+  "zWNP6xpotmw": {
+    "org_slug": "afterain",
+    "ch_slug": "sierra-mooniva",
+    "ch_name": "Sierra Mooniva",
+    "status": "live",
+    "generated_at": "2026-12-10 00:30 WIB"
   }
 }
