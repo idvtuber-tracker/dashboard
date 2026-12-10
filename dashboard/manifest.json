@@ -93132,7 +93132,7 @@
     "ch_slug": "aiko-zurie-nawasena",
     "ch_name": "Aiko Zurie 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-10 12:53 WIB"
+    "generated_at": "2026-12-10 13:13 WIB"
   },
   "e3ZuSnzIojo": {
     "org_slug": "hibikasekai",
@@ -93154,5 +93154,12 @@
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "vod",
     "generated_at": "2026-12-10 12:38 WIB"
+  },
+  "8QUxvdTb5VI": {
+    "org_slug": "neoespoir",
+    "ch_slug": "kurotsuki-amaris-ch",
+    "ch_name": "Kurotsuki Amaris Ch.",
+    "status": "live",
+    "generated_at": "2026-12-10 13:13 WIB"
   }
 }
