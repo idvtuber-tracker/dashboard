@@ -93131,8 +93131,8 @@
     "org_slug": "nawasena-live",
     "ch_slug": "aiko-zurie-nawasena",
     "ch_name": "Aiko Zurie 【NAWASENA】",
-    "status": "live",
-    "generated_at": "2026-12-10 14:14 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-10 14:29 WIB"
   },
   "e3ZuSnzIojo": {
     "org_slug": "hibikasekai",
@@ -93160,27 +93160,34 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-10 14:14 WIB"
+    "generated_at": "2026-12-10 14:29 WIB"
   },
   "sxZoiPtleGg": {
     "org_slug": "magisona",
     "ch_slug": "reika-ayasa-magisona",
     "ch_name": "Reika Ayasa 【MagiSona】",
     "status": "live",
-    "generated_at": "2026-12-10 14:14 WIB"
+    "generated_at": "2026-12-10 14:29 WIB"
   },
   "Eki4tfLXvbk": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-10 14:14 WIB"
+    "generated_at": "2026-12-10 14:29 WIB"
   },
   "I89F4uW-oFg": {
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-10 14:14 WIB"
+    "generated_at": "2026-12-10 14:29 WIB"
+  },
+  "qVykNew7Wvs": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-10 14:29 WIB"
   }
 }
