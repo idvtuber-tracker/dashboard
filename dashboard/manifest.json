@@ -93104,7 +93104,7 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-10 08:26 WIB"
+    "generated_at": "2026-12-10 08:41 WIB"
   },
   "RMqTFVqsEVU": {
     "org_slug": "yunome",
@@ -93119,5 +93119,12 @@
     "ch_name": "Sierra Mooniva",
     "status": "vod",
     "generated_at": "2026-12-10 07:32 WIB"
+  },
+  "vQemOY8H2e4": {
+    "org_slug": "vcosmix",
+    "ch_slug": "lea-lestari-ch",
+    "ch_name": "Lea Lestari Ch.",
+    "status": "live",
+    "generated_at": "2026-12-10 08:41 WIB"
   }
 }
