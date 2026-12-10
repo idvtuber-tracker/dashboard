@@ -93202,21 +93202,21 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "jZuwu3hlk38": {
     "org_slug": "whicker-butler",
     "ch_slug": "thalita-sylvaine-whicker-butler",
     "ch_name": "Thalita Sylvaine【Whicker Butler】",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "K-dMlfTWxuc": {
     "org_slug": "snowdrop-live",
     "ch_slug": "bouya-kyuuroku-snowdrop",
     "ch_name": "Bouya Kyuuroku | SNOWDROP",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "GithVnz87jU": {
     "org_slug": "dasoriyal",
@@ -93250,8 +93250,8 @@
     "org_slug": "uver-id",
     "ch_slug": "shana-ophelia-uver-id",
     "ch_name": "Shana Ophelia [ UVER ID ]",
-    "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "_9twYJOuG9s": {
     "org_slug": "arvi-media",
@@ -93265,49 +93265,49 @@
     "ch_slug": "petite-sabrina-ch",
     "ch_name": "Petite Sabrina Ch.",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "-VlnPVfpOjk": {
     "org_slug": "asobu-production",
     "ch_slug": "hakuro-nakayoshi-asobu",
     "ch_name": "Hakuro Nakayoshi 【ASOBU】",
-    "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "9cCyROwiwS0": {
     "org_slug": "magniv",
     "ch_slug": "istmodius-magniv",
     "ch_name": "Istmodius【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "_wEEtJYQTQA": {
     "org_slug": "project-livium",
     "ch_slug": "yuura-yozakura-ch-livipro",
     "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "aEX6usNgJ5g": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "3Q8Cd8WeDHc": {
     "org_slug": "cozycazt",
     "ch_slug": "vianna-risendria-cozycazt",
     "ch_name": "Vianna Risendria 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "d3lkqqG-Myo": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "J3Khkx2OY-g": {
     "org_slug": "yunome",
@@ -93321,34 +93321,76 @@
     "ch_slug": "vayne-arcellio",
     "ch_name": "Vayne Arcellio",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "reFdb2bLKGw": {
     "org_slug": "prism-nova",
     "ch_slug": "oxa-lydea-prism-nova",
     "ch_name": "Oxa Lydea 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "yvqaP3t6ZvM": {
     "org_slug": "distrct-7",
     "ch_slug": "avnore-daryush",
     "ch_name": "Avnore Daryush",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "OHIxgh1uPGk": {
     "org_slug": "dasoriyal",
     "ch_slug": "karissa-sharlotte-dasoriyal",
     "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
   },
   "9x5eJuW2cVo": {
     "org_slug": "kira-idol-project",
     "ch_slug": "moehara-shizuku-ch-kira-idol",
     "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-12-10 19:16 WIB"
+    "generated_at": "2026-12-10 19:35 WIB"
+  },
+  "mMRNOnqaUFA": {
+    "org_slug": "afterain",
+    "ch_slug": "delia-rinquinn-afterain",
+    "ch_name": "Delia Rinquinn【AFTERAIN】",
+    "status": "live",
+    "generated_at": "2026-12-10 19:35 WIB"
+  },
+  "ZUcQsZqXxME": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "tamisa-ryoko-ch",
+    "ch_name": "Tamisa Ryoko Ch.",
+    "status": "live",
+    "generated_at": "2026-12-10 19:35 WIB"
+  },
+  "y37L9neRDFY": {
+    "org_slug": "vilitera",
+    "ch_slug": "mahiru-rui-ch-vilitera-id",
+    "ch_name": "Mahiru Rui Ch. VILITERA-ID",
+    "status": "live",
+    "generated_at": "2026-12-10 19:35 WIB"
+  },
+  "YIPJnC1-7BM": {
+    "org_slug": "oristarium",
+    "ch_slug": "juliana-shafira",
+    "ch_name": "Juliana Shafira",
+    "status": "live",
+    "generated_at": "2026-12-10 19:35 WIB"
+  },
+  "0CkXPpddXYA": {
+    "org_slug": "distrct-7",
+    "ch_slug": "tabi-noji",
+    "ch_name": "Tabi Noji",
+    "status": "live",
+    "generated_at": "2026-12-10 19:35 WIB"
+  },
+  "1tD5DzcqNHA": {
+    "org_slug": "utora",
+    "ch_slug": "onshannon",
+    "ch_name": "ONShannon",
+    "status": "live",
+    "generated_at": "2026-12-10 19:35 WIB"
   }
 }
