@@ -93215,8 +93215,8 @@
     "org_slug": "snowdrop-live",
     "ch_slug": "bouya-kyuuroku-snowdrop",
     "ch_name": "Bouya Kyuuroku | SNOWDROP",
-    "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "GithVnz87jU": {
     "org_slug": "dasoriyal",
@@ -93411,15 +93411,15 @@
     "org_slug": "whicker-butler",
     "ch_slug": "yukine-clawy-whicker-butler",
     "ch_name": "Yukine Clawy【Whicker Butler】",
-    "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "8yeo5p-uF60": {
     "org_slug": "magniv",
     "ch_slug": "gema-gathika-magniv",
     "ch_name": "Gema Gathika【MagniV】",
-    "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "dr5ZeUazzPo": {
     "org_slug": "uver-id",
@@ -93433,7 +93433,7 @@
     "ch_slug": "ave-kanehoshii-gravt",
     "ch_name": "Ave Kanehoshii【GRAVT】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "7R22Df8EqlM": {
     "org_slug": "neoespoir",
@@ -93482,14 +93482,14 @@
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "LF39rh2jg00": {
     "org_slug": "pandavva",
     "ch_slug": "sadewa-sagara-pandavva",
     "ch_name": "Sadewa Sagara【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "IGJP-ojyhiA": {
     "org_slug": "cozycazt",
@@ -93517,14 +93517,14 @@
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "C-MZ0a22ybU": {
     "org_slug": "crims-on",
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "jU9pOAlUUtE": {
     "org_slug": "aisatset",
@@ -93559,7 +93559,7 @@
     "ch_slug": "flein-ryst-afterain",
     "ch_name": "Flein Ryst【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "67n8a_GaIg0": {
     "org_slug": "afterain",
@@ -93572,28 +93572,35 @@
     "org_slug": "utora",
     "ch_slug": "violetta-calytrix",
     "ch_name": "Violetta Calytrix",
-    "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "f8JW2T8LxvY": {
     "org_slug": "anxia",
     "ch_slug": "ken-ravenhart-ch-anxia",
     "ch_name": "Ken Ravenhart Ch.【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "ncSw-5VDZNw": {
     "org_slug": "versa",
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   },
   "aKstZPF8oyU": {
     "org_slug": "crims-on",
     "ch_slug": "makoto-takuma-crims-on",
     "ch_name": "Makoto Takuma 【CRIMS:on】",
+    "status": "vod",
+    "generated_at": "2026-12-11 00:02 WIB"
+  },
+  "gU41DuygmuM": {
+    "org_slug": "magniv",
+    "ch_slug": "gema-gathika-magniv",
+    "ch_name": "Gema Gathika【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-10 23:47 WIB"
+    "generated_at": "2026-12-11 00:02 WIB"
   }
 }
