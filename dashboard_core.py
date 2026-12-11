@@ -686,8 +686,8 @@ for _slug, _org in ORG_MAP.items():
 
 # to-do list
 # Probably move the Nihil Action from the Indie section
-# Remove Eray Ryuki on November 15th
-  
+# Add CROWN to the tracker
+
 # ══════════════════════════════════════════════════════════════════════════════
 # MANIFEST
 # ══════════════════════════════════════════════════════════════════════════════
