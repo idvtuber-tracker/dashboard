@@ -93607,21 +93607,147 @@
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
-    "status": "live",
-    "generated_at": "2026-12-11 18:29 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-11 23:42 WIB"
   },
   "1ewf0DsQRXA": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
-    "status": "live",
-    "generated_at": "2026-12-11 18:29 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-11 23:42 WIB"
   },
   "uj3efwJJiGk": {
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
+    "status": "vod",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "78Kl2F9adx8": {
+    "org_slug": "magniv",
+    "ch_slug": "istmodius-magniv",
+    "ch_name": "Istmodius【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-11 18:29 WIB"
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "kwpTvZK38-E": {
+    "org_slug": "pandavva",
+    "ch_slug": "bima-bayusena-pandavva",
+    "ch_name": "Bima Bayusena【PANDAVVA】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "-aFe68GIgp4": {
+    "org_slug": "magniv",
+    "ch_slug": "shiru-magniv",
+    "ch_name": "Shiru 【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "pW55YPSk1pc": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "darlyne-nightbloom-whicker-butler",
+    "ch_name": "Darlyne Nightbloom【Whicker Butler】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "6DFCGziz8_4": {
+    "org_slug": "magniv",
+    "ch_slug": "gema-gathika-magniv",
+    "ch_name": "Gema Gathika【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "-OsPkS0blRc": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "valthea-nankila-whicker-butler",
+    "ch_name": "Valthea Nankila 【 Whicker Butler 】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "3KGKAfBxZpg": {
+    "org_slug": "project-livium",
+    "ch_slug": "fareye-closhartt-ch-livipro",
+    "ch_name": "Fareye Closhartt Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "AZm8WEo61mY": {
+    "org_slug": "afterain",
+    "ch_slug": "flein-ryst-afterain",
+    "ch_name": "Flein Ryst【AFTERAIN】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "5GROp3vM1-U": {
+    "org_slug": "uver-id",
+    "ch_slug": "isabella-naemi-ch-uver-id",
+    "ch_name": "Isabella Naemi. Ch. ★ [ UVER ID ]",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "hGdiTE3ZlLw": {
+    "org_slug": "evren-community",
+    "ch_slug": "amami-yoruna",
+    "ch_name": "Amami Yoruna",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "ypsFQNyyUTM": {
+    "org_slug": "crims-on",
+    "ch_slug": "selia-aisnith-crims-on",
+    "ch_name": "Selia Aisnith 【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "u-xth7791eo": {
+    "org_slug": "kanau-virtual",
+    "ch_slug": "fein-kanau-virtual",
+    "ch_name": "fein 【KANAU Virtual】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "Y_u93pj83nE": {
+    "org_slug": "crims-on",
+    "ch_slug": "rijii-crims-on",
+    "ch_name": "Rijii【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "Cm75EdXVPt4": {
+    "org_slug": "crims-on",
+    "ch_slug": "iana-crims-on",
+    "ch_name": "Iana【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "PK7u1rL5yjs": {
+    "org_slug": "gravt",
+    "ch_slug": "ave-kanehoshii-gravt",
+    "ch_name": "Ave Kanehoshii【GRAVT】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "cwAb4aGf2tA": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "gabriel-abyssia-dasoriyal",
+    "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "YQ1OWpnb8LY": {
+    "org_slug": "aisatset",
+    "ch_slug": "chiya-maawiya-ch-aisatset-id",
+    "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
+  },
+  "IBKy3fGTsoY": {
+    "org_slug": "miqela",
+    "ch_slug": "stellaria-vernakila-ch-miqela",
+    "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
+    "status": "live",
+    "generated_at": "2026-12-11 23:42 WIB"
   }
 }
