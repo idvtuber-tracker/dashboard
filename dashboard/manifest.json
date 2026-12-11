@@ -93740,21 +93740,21 @@
     "org_slug": "aisatset",
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
-    "status": "live",
-    "generated_at": "2026-12-12 03:50 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 04:06 WIB"
   },
   "IBKy3fGTsoY": {
     "org_slug": "miqela",
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-12 03:50 WIB"
+    "generated_at": "2026-12-12 04:06 WIB"
   },
   "KnoM2-I-m-M": {
     "org_slug": "uver-id",
     "ch_slug": "norn-haira-uver-id",
     "ch_name": "Norn Haira〔UVER ID〕",
     "status": "live",
-    "generated_at": "2026-12-12 03:50 WIB"
+    "generated_at": "2026-12-12 04:06 WIB"
   }
 }
