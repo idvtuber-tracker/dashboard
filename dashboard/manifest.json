@@ -93719,8 +93719,8 @@
     "org_slug": "crims-on",
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
-    "status": "live",
-    "generated_at": "2026-12-12 03:35 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 03:50 WIB"
   },
   "PK7u1rL5yjs": {
     "org_slug": "gravt",
@@ -93741,20 +93741,20 @@
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-12 03:35 WIB"
+    "generated_at": "2026-12-12 03:50 WIB"
   },
   "IBKy3fGTsoY": {
     "org_slug": "miqela",
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-12 03:35 WIB"
+    "generated_at": "2026-12-12 03:50 WIB"
   },
   "KnoM2-I-m-M": {
     "org_slug": "uver-id",
     "ch_slug": "norn-haira-uver-id",
     "ch_name": "Norn Haira〔UVER ID〕",
     "status": "live",
-    "generated_at": "2026-12-12 03:35 WIB"
+    "generated_at": "2026-12-12 03:50 WIB"
   }
 }
