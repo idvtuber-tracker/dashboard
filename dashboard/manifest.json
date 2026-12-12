@@ -93978,8 +93978,8 @@
     "org_slug": "nawasena-live",
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
-    "status": "live",
-    "generated_at": "2026-12-12 14:23 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 14:42 WIB"
   },
   "g7VNlyABMz4": {
     "org_slug": "whicker-butler",
@@ -94000,7 +94000,7 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-12 14:23 WIB"
+    "generated_at": "2026-12-12 14:42 WIB"
   },
   "F5HUGmWt0vU": {
     "org_slug": "magisona",
@@ -94014,41 +94014,48 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-12 14:23 WIB"
+    "generated_at": "2026-12-12 14:42 WIB"
   },
   "KGcLgf65FC4": {
     "org_slug": "utora",
     "ch_slug": "yuko27",
     "ch_name": "Yuko27",
     "status": "live",
-    "generated_at": "2026-12-12 14:23 WIB"
+    "generated_at": "2026-12-12 14:42 WIB"
   },
   "e0k_X6cl8Sg": {
     "org_slug": "arvi-media",
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-12 14:23 WIB"
+    "generated_at": "2026-12-12 14:42 WIB"
   },
   "hiEFtknUT0Q": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-12 14:23 WIB"
+    "generated_at": "2026-12-12 14:42 WIB"
   },
   "GlkewysNVug": {
     "org_slug": "uver-id",
     "ch_slug": "scardia-agnibrata-uver-id",
     "ch_name": "Scardia Agnibrata ♦ [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-12 14:23 WIB"
+    "generated_at": "2026-12-12 14:42 WIB"
   },
   "Mvzh2Ywtuns": {
     "org_slug": "pandavva",
     "ch_slug": "yudistira-yogendra-pandavva",
     "ch_name": "Yudistira Yogendra 【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-12 14:23 WIB"
+    "generated_at": "2026-12-12 14:42 WIB"
+  },
+  "k2gZZvqUZg8": {
+    "org_slug": "prism-nova",
+    "ch_slug": "thalia-symphonia-prism-nova",
+    "ch_name": "Thalia Symphonia 【Prism:NOVA】",
+    "status": "live",
+    "generated_at": "2026-12-12 14:42 WIB"
   }
 }
