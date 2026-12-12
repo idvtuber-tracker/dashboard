@@ -676,6 +676,19 @@ ORG_MAP = {
             ("Yumeno Aira", "talent", "UC3IxvcFqnF4U9tjyIAcsEdg"),  
         ],
     },
+    "CROWN":  {
+        "label":      "CROWN",
+        "color":      "#cfc068",
+        "color_light":  "#575220",
+        "desc":        "New  VTuber  Indie  group  with  regal  branding.",
+        "channels":  [
+            ("CRØWN  OFFICIAL",  "org",  "UCMwe81LJHNwgd0SaSZtBtFA"),    
+            ("Mashiro  Rin  【CRØWN】",  "talent",  "UCCevLDUfwu4RlJ5fgH7jGJA"),    
+            ("Sean  Rakhsan  【CRØWN】",  "talent",  "UCVGZYoafF8j5lIBvZKQlQvw"),    
+            ("Aquila  Kiorin  【CRØWN】",  "talent",  "UCTwRgLfCF9f2l5aRTtQNBAw"),    
+            ("Randovile  Arsnova  【CRØWN】",  "talent",  "UCQuStjly9eF3mrb8VY7afPg"),    
+        ],
+    },
 }
 
 # Build reverse lookup: channel_name → (org_slug, org)
