@@ -93762,7 +93762,7 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-12 13:07 WIB"
+    "generated_at": "2026-12-12 13:22 WIB"
   },
   "9lCDmmFK8PI": {
     "org_slug": "afterain",
@@ -93943,8 +93943,8 @@
     "org_slug": "pandavva",
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
-    "status": "live",
-    "generated_at": "2026-12-12 13:07 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 13:22 WIB"
   },
   "w6JL9Kp85zk": {
     "org_slug": "aisatset",
@@ -93957,8 +93957,8 @@
     "org_slug": "magniv",
     "ch_slug": "shiru-magniv",
     "ch_name": "Shiru 【MagniV】",
-    "status": "live",
-    "generated_at": "2026-12-12 13:07 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 13:22 WIB"
   },
   "GlX8k-lAivk": {
     "org_slug": "miqela",
@@ -93979,7 +93979,7 @@
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-12 13:07 WIB"
+    "generated_at": "2026-12-12 13:22 WIB"
   },
   "g7VNlyABMz4": {
     "org_slug": "whicker-butler",
@@ -94000,20 +94000,27 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-12 13:07 WIB"
+    "generated_at": "2026-12-12 13:22 WIB"
   },
   "F5HUGmWt0vU": {
     "org_slug": "magisona",
     "ch_slug": "reika-ayasa-magisona",
     "ch_name": "Reika Ayasa 【MagiSona】",
     "status": "live",
-    "generated_at": "2026-12-12 13:07 WIB"
+    "generated_at": "2026-12-12 13:22 WIB"
   },
   "aAorziJERRQ": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-12 13:07 WIB"
+    "generated_at": "2026-12-12 13:22 WIB"
+  },
+  "KGcLgf65FC4": {
+    "org_slug": "utora",
+    "ch_slug": "yuko27",
+    "ch_name": "Yuko27",
+    "status": "live",
+    "generated_at": "2026-12-12 13:22 WIB"
   }
 }
