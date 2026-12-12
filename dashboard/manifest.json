@@ -93762,7 +93762,7 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-12 11:47 WIB"
+    "generated_at": "2026-12-12 12:02 WIB"
   },
   "9lCDmmFK8PI": {
     "org_slug": "afterain",
@@ -93944,7 +93944,7 @@
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-12 11:47 WIB"
+    "generated_at": "2026-12-12 12:02 WIB"
   },
   "w6JL9Kp85zk": {
     "org_slug": "aisatset",
@@ -93958,7 +93958,7 @@
     "ch_slug": "shiru-magniv",
     "ch_name": "Shiru 【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-12 11:47 WIB"
+    "generated_at": "2026-12-12 12:02 WIB"
   },
   "GlX8k-lAivk": {
     "org_slug": "miqela",
@@ -93972,20 +93972,34 @@
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-12 11:47 WIB"
+    "generated_at": "2026-12-12 12:02 WIB"
   },
   "3lVNNyPzTaA": {
     "org_slug": "nawasena-live",
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-12 11:47 WIB"
+    "generated_at": "2026-12-12 12:02 WIB"
   },
   "g7VNlyABMz4": {
     "org_slug": "whicker-butler",
     "ch_slug": "hiyori-renalie",
     "ch_name": "Hiyori Renalie",
     "status": "live",
-    "generated_at": "2026-12-12 11:47 WIB"
+    "generated_at": "2026-12-12 12:02 WIB"
+  },
+  "OxOymKlHzTo": {
+    "org_slug": "enygmyst-project",
+    "ch_slug": "shia-naenia-enigmyst-project",
+    "ch_name": "Shia Naenia 【ENIGMYST Project】",
+    "status": "live",
+    "generated_at": "2026-12-12 12:02 WIB"
+  },
+  "O2CUoxORZvo": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "matchuan-nawasena",
+    "ch_name": "Matchuan [NAWASENA]",
+    "status": "live",
+    "generated_at": "2026-12-12 12:02 WIB"
   }
 }
