@@ -93748,21 +93748,21 @@
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-12 08:21 WIB"
+    "generated_at": "2026-12-12 08:37 WIB"
   },
   "KnoM2-I-m-M": {
     "org_slug": "uver-id",
     "ch_slug": "norn-haira-uver-id",
     "ch_name": "Norn Haira〔UVER ID〕",
     "status": "live",
-    "generated_at": "2026-12-12 08:21 WIB"
+    "generated_at": "2026-12-12 08:37 WIB"
   },
   "1Nxm19e8SuA": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-12 08:21 WIB"
+    "generated_at": "2026-12-12 08:37 WIB"
   },
   "9lCDmmFK8PI": {
     "org_slug": "afterain",
@@ -93924,5 +93924,19 @@
     "ch_name": "Miku Tachibana CH.ミク橘[KIRA IDOL]",
     "status": "vod",
     "generated_at": "2026-12-12 08:06 WIB"
+  },
+  "i8CcXxiDTfE": {
+    "org_slug": "kanau-virtual",
+    "ch_slug": "nela-mellifera-kanau-virtual",
+    "ch_name": "Nela Mellifera【KANAU Virtual】",
+    "status": "live",
+    "generated_at": "2026-12-12 08:37 WIB"
+  },
+  "YxKZFlLCBUs": {
+    "org_slug": "utora",
+    "ch_slug": "onshannon",
+    "ch_name": "ONShannon",
+    "status": "live",
+    "generated_at": "2026-12-12 08:37 WIB"
   }
 }
