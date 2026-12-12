@@ -676,7 +676,7 @@ ORG_MAP = {
             ("Yumeno Aira", "talent", "UC3IxvcFqnF4U9tjyIAcsEdg"),  
         ],
     },
-    "CROWN":  {
+    "crown":  {
         "label":      "CROWN",
         "color":      "#cfc068",
         "color_light":  "#575220",
@@ -687,6 +687,17 @@ ORG_MAP = {
             ("Sean  Rakhsan  【CRØWN】",  "talent",  "UCVGZYoafF8j5lIBvZKQlQvw"),    
             ("Aquila  Kiorin  【CRØWN】",  "talent",  "UCTwRgLfCF9f2l5aRTtQNBAw"),    
             ("Randovile  Arsnova  【CRØWN】",  "talent",  "UCQuStjly9eF3mrb8VY7afPg"),    
+        ],
+    },
+    "moonhop": {
+        "label":   "Moonhop",
+        "color":   "#aa9bf3",
+        "color_light": "#2a1fa8",
+        "desc":    "A community for talents to grow and develop together.",
+        "channels": [
+            ("Moonhop Official", "org", "UCQHx5A15jHJGzO7PX6JPSkA"),  
+            ("Hoshizora Selena", "talent", "UCURDrrN6m8EbT3NvQNbGNcw"),  
+            ("Arashi Ryota", "talent", "UCEwRM0ynXkCqkJIf874wUvw"),  
         ],
     },
 }
