@@ -93762,7 +93762,7 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-12 13:22 WIB"
+    "generated_at": "2026-12-12 13:37 WIB"
   },
   "9lCDmmFK8PI": {
     "org_slug": "afterain",
@@ -93979,7 +93979,7 @@
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-12 13:22 WIB"
+    "generated_at": "2026-12-12 13:37 WIB"
   },
   "g7VNlyABMz4": {
     "org_slug": "whicker-butler",
@@ -94000,27 +94000,34 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-12 13:22 WIB"
+    "generated_at": "2026-12-12 13:37 WIB"
   },
   "F5HUGmWt0vU": {
     "org_slug": "magisona",
     "ch_slug": "reika-ayasa-magisona",
     "ch_name": "Reika Ayasa 【MagiSona】",
     "status": "live",
-    "generated_at": "2026-12-12 13:22 WIB"
+    "generated_at": "2026-12-12 13:37 WIB"
   },
   "aAorziJERRQ": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-12 13:22 WIB"
+    "generated_at": "2026-12-12 13:37 WIB"
   },
   "KGcLgf65FC4": {
     "org_slug": "utora",
     "ch_slug": "yuko27",
     "ch_name": "Yuko27",
     "status": "live",
-    "generated_at": "2026-12-12 13:22 WIB"
+    "generated_at": "2026-12-12 13:37 WIB"
+  },
+  "e0k_X6cl8Sg": {
+    "org_slug": "arvi-media",
+    "ch_slug": "aika-sakuraba-ch-arvi",
+    "ch_name": "Aika Sakuraba Ch. 【ARVI】",
+    "status": "live",
+    "generated_at": "2026-12-12 13:37 WIB"
   }
 }
