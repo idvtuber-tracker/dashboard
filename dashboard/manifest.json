@@ -94063,7 +94063,7 @@
     "ch_slug": "nephthya-anya-ch-uver-id",
     "ch_name": "Nephthya Anya Ch. [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "9u3dgMvbvzA": {
     "org_slug": "pandavva",
@@ -94084,7 +94084,7 @@
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "FbuU6_Mp36w": {
     "org_slug": "aisatset",
@@ -94097,22 +94097,22 @@
     "org_slug": "project-eternoia",
     "ch_slug": "mira-fridayanti",
     "ch_name": "Mira Fridayanti",
-    "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "oWcBeyefKEk": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "UCZ_ZSrujLs": {
     "org_slug": "pandavva",
     "ch_slug": "sadewa-sagara-pandavva",
     "ch_name": "Sadewa Sagara【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "ttD96tA3Shg": {
     "org_slug": "cozycazt",
@@ -94126,14 +94126,14 @@
     "ch_slug": "shana-ophelia-uver-id",
     "ch_name": "Shana Ophelia [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "Z4CoNE5pSYc": {
     "org_slug": "gravt",
     "ch_slug": "ave-kanehoshii-gravt",
     "ch_name": "Ave Kanehoshii【GRAVT】",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "5WOziP4-WSM": {
     "org_slug": "kymera",
@@ -94147,41 +94147,69 @@
     "ch_slug": "karissa-sharlotte-dasoriyal",
     "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "BvLNJ8hrN8g": {
     "org_slug": "anxia",
     "ch_slug": "aesma-deux-ch-anxia",
     "ch_name": "Aesma Deux Ch.【ANXiA】",
-    "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "XV9meete-z8": {
     "org_slug": "aurora-project",
     "ch_slug": "eizie-aletha-ch",
     "ch_name": "Eizie Aletha Ch.",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "jwgE722Y5wc": {
     "org_slug": "kanau-virtual",
     "ch_slug": "noazumi-ch-kanau-virtual",
     "ch_name": "Noazumi Ch.【KANAU Virtual】",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "etcFgNC6ZXE": {
     "org_slug": "hibikasekai",
     "ch_slug": "tamisa-ryoko-ch",
     "ch_name": "Tamisa Ryoko Ch.",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
   },
   "hhBb3kEmfqc": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-12 19:44 WIB"
+    "generated_at": "2026-12-12 19:59 WIB"
+  },
+  "GykwzLZRLjs": {
+    "org_slug": "project-livium",
+    "ch_slug": "lillis-infernallies-ch-livipro",
+    "ch_name": "Lillis Infernallies Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-12 19:59 WIB"
+  },
+  "R5I0tvpIbno": {
+    "org_slug": "afterain",
+    "ch_slug": "nemu-yasumi-afterain",
+    "ch_name": "Nemu Yasumi 【AFTERAIN】",
+    "status": "live",
+    "generated_at": "2026-12-12 19:59 WIB"
+  },
+  "Fap4RSOLPXg": {
+    "org_slug": "laeta",
+    "ch_slug": "shiraishi-oriel-laeta",
+    "ch_name": "Shiraishi Oriel【LAETA】",
+    "status": "live",
+    "generated_at": "2026-12-12 19:59 WIB"
+  },
+  "2MNoy5Nwfoo": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "hali-ch-dasoriyal",
+    "ch_name": "Hali Ch. 『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-12 19:59 WIB"
   }
 }
