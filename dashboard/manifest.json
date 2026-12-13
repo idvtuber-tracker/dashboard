@@ -94434,7 +94434,7 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "9h-zO8jROxQ": {
     "org_slug": "magisona",
@@ -94448,55 +94448,62 @@
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "TGZamabqMCQ": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "cZxpo7_cxLc": {
     "org_slug": "cozycazt",
     "ch_slug": "rannia-taiga-cozycazt",
     "ch_name": "Rannia Taiga 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "ElgtfRp22cU": {
     "org_slug": "versa",
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
-    "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "xIDJJSFXi1Q": {
     "org_slug": "hibikasekai",
     "ch_slug": "alex-von-astaroth-hibikasekai",
     "ch_name": "Alex von Astaroth 🦇 🦊〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "LRJCcjPgfZY": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
-    "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "y-U9nVAR-bQ": {
     "org_slug": "whicker-butler",
     "ch_slug": "yukine-clawy-whicker-butler",
     "ch_name": "Yukine Clawy【Whicker Butler】",
     "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
   },
   "2wg98Iq2ISA": {
     "org_slug": "kira-idol-project",
     "ch_slug": "miku-tachibana-ch-kira-idol",
     "ch_name": "Miku Tachibana CH.ミク橘[KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-12-13 15:01 WIB"
+    "generated_at": "2026-12-13 15:20 WIB"
+  },
+  "nGKZKUEVSSY": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-13 15:20 WIB"
   }
 }
