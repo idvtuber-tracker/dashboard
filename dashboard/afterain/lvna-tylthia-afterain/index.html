@@ -154,13 +154,16 @@
   </div>
 <script>
 (function(){
-  document.querySelectorAll(".month-toggle").forEach(function(btn){
-    btn.addEventListener("click", function(){
-      var grp = btn.closest(".month-group");
-      var open = grp.classList.toggle("is-open");
-      btn.setAttribute("aria-expanded", open ? "true" : "false");
+  function wire(btnSel, grpSel){
+    document.querySelectorAll(btnSel).forEach(function(btn){
+      btn.addEventListener("click", function(){
+        var open = btn.closest(grpSel).classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+      });
     });
-  });
+  }
+  wire(".year-toggle",  ".year-group");
+  wire(".month-toggle", ".month-group");
 })();
 </script>
 <script>
