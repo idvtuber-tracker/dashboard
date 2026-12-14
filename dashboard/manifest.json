@@ -94826,7 +94826,7 @@
     "ch_slug": "yuko27",
     "ch_name": "Yuko27",
     "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "generated_at": "2026-12-14 18:51 WIB"
   },
   "fAA6UpzZscc": {
     "org_slug": "whicker-butler",
@@ -94867,8 +94867,8 @@
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
-    "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-14 18:51 WIB"
   },
   "IZu1w9_wRls": {
     "org_slug": "kymera",
@@ -94910,21 +94910,21 @@
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "generated_at": "2026-12-14 18:51 WIB"
   },
   "GF7p6QBt19M": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "generated_at": "2026-12-14 18:51 WIB"
   },
   "s2WNZwOJEy8": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "generated_at": "2026-12-14 18:51 WIB"
   },
   "NglAKQv55wQ": {
     "org_slug": "kymera",
@@ -94938,27 +94938,34 @@
     "ch_slug": "yuura-yozakura-ch-livipro",
     "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "generated_at": "2026-12-14 18:51 WIB"
   },
   "9CGazzKXojE": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "generated_at": "2026-12-14 18:51 WIB"
   },
   "Nkaz0phiaUc": {
     "org_slug": "asobu-production",
     "ch_slug": "hakuro-nakayoshi-asobu",
     "ch_name": "Hakuro Nakayoshi 【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "generated_at": "2026-12-14 18:51 WIB"
   },
   "EqaDwHVb934": {
     "org_slug": "hibikasekai",
     "ch_slug": "nanami-chia",
     "ch_name": "Nanami Chia",
     "status": "live",
-    "generated_at": "2026-12-14 18:35 WIB"
+    "generated_at": "2026-12-14 18:51 WIB"
+  },
+  "5p6hTp6-eas": {
+    "org_slug": "uver-id",
+    "ch_slug": "scardia-agnibrata-uver-id",
+    "ch_name": "Scardia Agnibrata ♦ [ UVER ID ]",
+    "status": "live",
+    "generated_at": "2026-12-14 18:51 WIB"
   }
 }
