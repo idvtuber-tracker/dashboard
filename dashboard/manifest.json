@@ -94784,13 +94784,20 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-14 10:00 WIB"
+    "generated_at": "2026-12-14 10:15 WIB"
   },
   "FLBuxeKAbhA": {
     "org_slug": "whicker-butler",
     "ch_slug": "yukine-clawy-whicker-butler",
     "ch_name": "Yukine Clawy【Whicker Butler】",
     "status": "live",
-    "generated_at": "2026-12-14 10:00 WIB"
+    "generated_at": "2026-12-14 10:15 WIB"
+  },
+  "lnigtHrtsUM": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "thalita-sylvaine-whicker-butler",
+    "ch_name": "Thalita Sylvaine【Whicker Butler】",
+    "status": "live",
+    "generated_at": "2026-12-14 10:15 WIB"
   }
 }
