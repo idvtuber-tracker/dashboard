@@ -95218,20 +95218,27 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-15 09:53 WIB"
+    "generated_at": "2026-12-15 10:08 WIB"
   },
   "rU3QMAVKkG8": {
     "org_slug": "vcosmix",
     "ch_slug": "lea-lestari-ch",
     "ch_name": "Lea Lestari Ch.",
     "status": "live",
-    "generated_at": "2026-12-15 09:53 WIB"
+    "generated_at": "2026-12-15 10:08 WIB"
   },
   "9R1FpNHAlfM": {
     "org_slug": "pandavva",
     "ch_slug": "sadewa-sagara-pandavva",
     "ch_name": "Sadewa Sagara【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-15 09:53 WIB"
+    "generated_at": "2026-12-15 10:08 WIB"
+  },
+  "zBwO8zrXvGU": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "usami-cyra",
+    "ch_name": "Usami Cyra",
+    "status": "live",
+    "generated_at": "2026-12-15 10:08 WIB"
   }
 }
