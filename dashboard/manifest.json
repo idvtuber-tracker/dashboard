@@ -95218,7 +95218,7 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-15 12:49 WIB"
+    "generated_at": "2026-12-15 13:04 WIB"
   },
   "rU3QMAVKkG8": {
     "org_slug": "vcosmix",
@@ -95232,41 +95232,48 @@
     "ch_slug": "sadewa-sagara-pandavva",
     "ch_name": "Sadewa Sagara【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-15 12:49 WIB"
+    "generated_at": "2026-12-15 13:04 WIB"
   },
   "zBwO8zrXvGU": {
     "org_slug": "hibikasekai",
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-15 12:49 WIB"
+    "generated_at": "2026-12-15 13:04 WIB"
   },
   "prCcV8gUSMw": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-15 12:49 WIB"
+    "generated_at": "2026-12-15 13:04 WIB"
   },
   "fxBwPH7h_bI": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-15 12:49 WIB"
+    "generated_at": "2026-12-15 13:04 WIB"
   },
   "XvJN1NbeC_c": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-15 12:49 WIB"
+    "generated_at": "2026-12-15 13:04 WIB"
   },
   "ahV4Ak9xH7g": {
     "org_slug": "distrct-7",
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-15 12:49 WIB"
+    "generated_at": "2026-12-15 13:04 WIB"
+  },
+  "b60MeRlqoOk": {
+    "org_slug": "neoespoir",
+    "ch_slug": "kurotsuki-amaris-ch",
+    "ch_name": "Kurotsuki Amaris Ch.",
+    "status": "live",
+    "generated_at": "2026-12-15 13:04 WIB"
   }
 }
