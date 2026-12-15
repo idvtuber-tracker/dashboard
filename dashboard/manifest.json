@@ -95217,8 +95217,8 @@
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
-    "status": "live",
-    "generated_at": "2026-12-15 13:19 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-15 13:39 WIB"
   },
   "rU3QMAVKkG8": {
     "org_slug": "vcosmix",
@@ -95232,7 +95232,7 @@
     "ch_slug": "sadewa-sagara-pandavva",
     "ch_name": "Sadewa Sagara【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-15 13:19 WIB"
+    "generated_at": "2026-12-15 13:39 WIB"
   },
   "zBwO8zrXvGU": {
     "org_slug": "hibikasekai",
@@ -95253,27 +95253,34 @@
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-15 13:19 WIB"
+    "generated_at": "2026-12-15 13:39 WIB"
   },
   "XvJN1NbeC_c": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-15 13:19 WIB"
+    "generated_at": "2026-12-15 13:39 WIB"
   },
   "ahV4Ak9xH7g": {
     "org_slug": "distrct-7",
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-15 13:19 WIB"
+    "generated_at": "2026-12-15 13:39 WIB"
   },
   "b60MeRlqoOk": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-15 13:19 WIB"
+    "generated_at": "2026-12-15 13:39 WIB"
+  },
+  "2wjUJPlU8vs": {
+    "org_slug": "uver-id",
+    "ch_slug": "shana-ophelia-uver-id",
+    "ch_name": "Shana Ophelia [ UVER ID ]",
+    "status": "live",
+    "generated_at": "2026-12-15 13:39 WIB"
   }
 }
