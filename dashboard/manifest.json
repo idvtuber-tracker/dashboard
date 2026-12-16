@@ -95792,14 +95792,14 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-16 11:20 WIB"
+    "generated_at": "2026-12-16 11:36 WIB"
   },
   "nJPKUPkzRiI": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-16 11:20 WIB"
+    "generated_at": "2026-12-16 11:36 WIB"
   },
   "FPPmTSJnkIs": {
     "org_slug": "aisatset",
@@ -95812,36 +95812,36 @@
     "org_slug": "prism-nova",
     "ch_slug": "serika-cosmica-prism-nova",
     "ch_name": "Serika Cosmica 【Prism:NOVA】",
-    "status": "live",
-    "generated_at": "2026-12-16 11:20 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-16 11:36 WIB"
   },
   "0Pstjq4RwEI": {
     "org_slug": "hibikasekai",
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-16 11:20 WIB"
+    "generated_at": "2026-12-16 11:36 WIB"
   },
   "q_V4Xd5-Pbk": {
     "org_slug": "vcosmix",
     "ch_slug": "lea-lestari-ch",
     "ch_name": "Lea Lestari Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 11:20 WIB"
+    "generated_at": "2026-12-16 11:36 WIB"
   },
   "WqBIq5M0kRY": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 11:20 WIB"
+    "generated_at": "2026-12-16 11:36 WIB"
   },
   "S3YaYW4oyCc": {
     "org_slug": "arvi-media",
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-16 11:20 WIB"
+    "generated_at": "2026-12-16 11:36 WIB"
   },
   "LRn43NPwBGg": {
     "org_slug": "magniv",
@@ -95855,6 +95855,6 @@
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-16 11:20 WIB"
+    "generated_at": "2026-12-16 11:36 WIB"
   }
 }
