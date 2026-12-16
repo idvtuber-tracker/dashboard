@@ -95792,55 +95792,62 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-16 10:50 WIB"
+    "generated_at": "2026-12-16 11:04 WIB"
   },
   "nJPKUPkzRiI": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-16 10:50 WIB"
+    "generated_at": "2026-12-16 11:04 WIB"
   },
   "FPPmTSJnkIs": {
     "org_slug": "aisatset",
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
-    "status": "live",
-    "generated_at": "2026-12-16 10:50 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-16 11:04 WIB"
   },
   "SdUVdD7dxW0": {
     "org_slug": "prism-nova",
     "ch_slug": "serika-cosmica-prism-nova",
     "ch_name": "Serika Cosmica 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-16 10:50 WIB"
+    "generated_at": "2026-12-16 11:04 WIB"
   },
   "0Pstjq4RwEI": {
     "org_slug": "hibikasekai",
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-16 10:50 WIB"
+    "generated_at": "2026-12-16 11:04 WIB"
   },
   "q_V4Xd5-Pbk": {
     "org_slug": "vcosmix",
     "ch_slug": "lea-lestari-ch",
     "ch_name": "Lea Lestari Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 10:50 WIB"
+    "generated_at": "2026-12-16 11:04 WIB"
   },
   "WqBIq5M0kRY": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 10:50 WIB"
+    "generated_at": "2026-12-16 11:04 WIB"
   },
   "S3YaYW4oyCc": {
     "org_slug": "arvi-media",
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-16 10:50 WIB"
+    "generated_at": "2026-12-16 11:04 WIB"
+  },
+  "LRn43NPwBGg": {
+    "org_slug": "magniv",
+    "ch_slug": "gema-gathika-magniv",
+    "ch_name": "Gema Gathika【MagniV】",
+    "status": "vod",
+    "generated_at": "2026-12-16 11:04 WIB"
   }
 }
