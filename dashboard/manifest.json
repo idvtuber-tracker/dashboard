@@ -95792,27 +95792,48 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-16 10:00 WIB"
+    "generated_at": "2026-12-16 10:15 WIB"
   },
   "nJPKUPkzRiI": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-16 10:00 WIB"
+    "generated_at": "2026-12-16 10:15 WIB"
   },
   "FPPmTSJnkIs": {
     "org_slug": "aisatset",
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-16 10:00 WIB"
+    "generated_at": "2026-12-16 10:15 WIB"
   },
   "SdUVdD7dxW0": {
     "org_slug": "prism-nova",
     "ch_slug": "serika-cosmica-prism-nova",
     "ch_name": "Serika Cosmica 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-16 10:00 WIB"
+    "generated_at": "2026-12-16 10:15 WIB"
+  },
+  "0Pstjq4RwEI": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "usami-cyra",
+    "ch_name": "Usami Cyra",
+    "status": "live",
+    "generated_at": "2026-12-16 10:15 WIB"
+  },
+  "q_V4Xd5-Pbk": {
+    "org_slug": "vcosmix",
+    "ch_slug": "lea-lestari-ch",
+    "ch_name": "Lea Lestari Ch.",
+    "status": "live",
+    "generated_at": "2026-12-16 10:15 WIB"
+  },
+  "WqBIq5M0kRY": {
+    "org_slug": "neoespoir",
+    "ch_slug": "nachann-wa-harmonie-ch",
+    "ch_name": "Nachann Wa Harmonie Ch.",
+    "status": "live",
+    "generated_at": "2026-12-16 10:15 WIB"
   }
 }
