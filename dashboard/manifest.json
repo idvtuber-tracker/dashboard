@@ -95792,7 +95792,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-16 14:30 WIB"
+    "generated_at": "2026-12-16 14:45 WIB"
   },
   "nJPKUPkzRiI": {
     "org_slug": "nawasena-live",
@@ -95841,7 +95841,7 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-16 14:30 WIB"
+    "generated_at": "2026-12-16 14:45 WIB"
   },
   "LRn43NPwBGg": {
     "org_slug": "magniv",
@@ -95855,7 +95855,7 @@
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-16 14:30 WIB"
+    "generated_at": "2026-12-16 14:45 WIB"
   },
   "eo4hQjDAAOU": {
     "org_slug": "neoespoir",
@@ -95869,20 +95869,27 @@
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 14:30 WIB"
+    "generated_at": "2026-12-16 14:45 WIB"
   },
   "OlRVpyqpFrE": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-16 14:30 WIB"
+    "generated_at": "2026-12-16 14:45 WIB"
   },
   "kkGpITfQDmU": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-16 14:30 WIB"
+    "generated_at": "2026-12-16 14:45 WIB"
+  },
+  "n9s-geYvAn8": {
+    "org_slug": "aisatset",
+    "ch_slug": "chiya-maawiya-ch-aisatset-id",
+    "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
+    "status": "live",
+    "generated_at": "2026-12-16 14:45 WIB"
   }
 }
