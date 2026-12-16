@@ -95792,7 +95792,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "nJPKUPkzRiI": {
     "org_slug": "nawasena-live",
@@ -95869,14 +95869,14 @@
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "OlRVpyqpFrE": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "kkGpITfQDmU": {
     "org_slug": "kymera",
@@ -95896,8 +95896,8 @@
     "org_slug": "oristarium",
     "ch_slug": "ahomika-ch-oristarium",
     "ch_name": "Ahomika_Ch【Oristarium】",
-    "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "jIgkKfsZw4c": {
     "org_slug": "evren-community",
@@ -95932,7 +95932,7 @@
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "6z68mY7p-P4": {
     "org_slug": "uver-id",
@@ -95952,56 +95952,77 @@
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
-    "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "AWzrgSIOSew": {
     "org_slug": "nawasena-live",
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "YH0rNT8H_wM": {
     "org_slug": "gravt",
     "ch_slug": "ave-kanehoshii-gravt",
     "ch_name": "Ave Kanehoshii【GRAVT】",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "PbrttA1tf94": {
     "org_slug": "prism-nova",
     "ch_slug": "oxa-lydea-prism-nova",
     "ch_name": "Oxa Lydea 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "Dusz9wYcvkc": {
     "org_slug": "asobu-production",
     "ch_slug": "lyra-monphelia-asobu",
     "ch_name": "Lyra Monphelia 【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "kidExcUHNks": {
     "org_slug": "kira-idol-project",
     "ch_slug": "moehara-shizuku-ch-kira-idol",
     "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "BhJg7oIMDwA": {
     "org_slug": "utora",
     "ch_slug": "petite-sabrina-ch",
     "ch_name": "Petite Sabrina Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
   },
   "rZnsWK6H2IQ": {
     "org_slug": "kymera",
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-16 19:17 WIB"
+    "generated_at": "2026-12-16 19:32 WIB"
+  },
+  "uxFkCQ648W8": {
+    "org_slug": "project-livium",
+    "ch_slug": "wansy-hyerr-ch-livipro",
+    "ch_name": "Wansy Hyerr Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-16 19:32 WIB"
+  },
+  "ysIDo_d_eW0": {
+    "org_slug": "project-livium",
+    "ch_slug": "yuura-yozakura-ch-livipro",
+    "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-16 19:32 WIB"
+  },
+  "ZJc5LPmbzQs": {
+    "org_slug": "styxmata",
+    "ch_slug": "sheira-chavise-ch",
+    "ch_name": "Sheira Chavise Ch.",
+    "status": "live",
+    "generated_at": "2026-12-16 19:32 WIB"
   }
 }
