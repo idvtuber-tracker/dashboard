@@ -95792,7 +95792,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-16 18:47 WIB"
+    "generated_at": "2026-12-16 19:02 WIB"
   },
   "nJPKUPkzRiI": {
     "org_slug": "nawasena-live",
@@ -95869,14 +95869,14 @@
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-12-16 18:47 WIB"
+    "generated_at": "2026-12-16 19:02 WIB"
   },
   "OlRVpyqpFrE": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-16 18:47 WIB"
+    "generated_at": "2026-12-16 19:02 WIB"
   },
   "kkGpITfQDmU": {
     "org_slug": "kymera",
@@ -95897,7 +95897,7 @@
     "ch_slug": "ahomika-ch-oristarium",
     "ch_name": "Ahomika_Ch【Oristarium】",
     "status": "live",
-    "generated_at": "2026-12-16 18:47 WIB"
+    "generated_at": "2026-12-16 19:02 WIB"
   },
   "jIgkKfsZw4c": {
     "org_slug": "evren-community",
@@ -95917,8 +95917,8 @@
     "org_slug": "laeta",
     "ch_slug": "shiraishi-oriel-laeta",
     "ch_name": "Shiraishi Oriel【LAETA】",
-    "status": "live",
-    "generated_at": "2026-12-16 18:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-16 19:02 WIB"
   },
   "OAcHxNySi80": {
     "org_slug": "whicker-butler",
@@ -95932,7 +95932,7 @@
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-16 18:47 WIB"
+    "generated_at": "2026-12-16 19:02 WIB"
   },
   "6z68mY7p-P4": {
     "org_slug": "uver-id",
@@ -95953,6 +95953,27 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-16 18:47 WIB"
+    "generated_at": "2026-12-16 19:02 WIB"
+  },
+  "AWzrgSIOSew": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "kukuryu-nawasena",
+    "ch_name": "KUKURYU【NAWASENA】",
+    "status": "live",
+    "generated_at": "2026-12-16 19:02 WIB"
+  },
+  "YH0rNT8H_wM": {
+    "org_slug": "gravt",
+    "ch_slug": "ave-kanehoshii-gravt",
+    "ch_name": "Ave Kanehoshii【GRAVT】",
+    "status": "live",
+    "generated_at": "2026-12-16 19:02 WIB"
+  },
+  "PbrttA1tf94": {
+    "org_slug": "prism-nova",
+    "ch_slug": "oxa-lydea-prism-nova",
+    "ch_name": "Oxa Lydea 【Prism:NOVA】",
+    "status": "live",
+    "generated_at": "2026-12-16 19:02 WIB"
   }
 }
