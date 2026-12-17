@@ -96240,14 +96240,14 @@
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-17 12:38 WIB"
+    "generated_at": "2026-12-17 12:53 WIB"
   },
   "wYcgU-MWRg4": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-17 12:38 WIB"
+    "generated_at": "2026-12-17 12:53 WIB"
   },
   "AyDL66f50bw": {
     "org_slug": "aisatset",
@@ -96261,27 +96261,34 @@
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-17 12:38 WIB"
+    "generated_at": "2026-12-17 12:53 WIB"
   },
   "247WVO-7YK0": {
     "org_slug": "pandavva",
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-17 12:38 WIB"
+    "generated_at": "2026-12-17 12:53 WIB"
   },
   "hpwhAMuYcbs": {
     "org_slug": "cozycazt",
     "ch_slug": "rannia-taiga-cozycazt",
     "ch_name": "Rannia Taiga 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-17 12:38 WIB"
+    "generated_at": "2026-12-17 12:53 WIB"
   },
   "kBTiZmX_Q3o": {
     "org_slug": "hibikasekai",
     "ch_slug": "kira-hyuu-famisa-hibikasekai",
     "ch_name": "Kira Hyuu Famisa 〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-17 12:38 WIB"
+    "generated_at": "2026-12-17 12:53 WIB"
+  },
+  "KUMPHSwdIlg": {
+    "org_slug": "distrct-7",
+    "ch_slug": "tabi-noji",
+    "ch_name": "Tabi Noji",
+    "status": "live",
+    "generated_at": "2026-12-17 12:53 WIB"
   }
 }
