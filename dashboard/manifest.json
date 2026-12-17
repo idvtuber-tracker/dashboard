@@ -96156,7 +96156,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-17 08:32 WIB"
+    "generated_at": "2026-12-17 09:06 WIB"
   },
   "4WlSjBI8LyU": {
     "org_slug": "evren-community",
@@ -96219,13 +96219,27 @@
     "ch_slug": "luii-lafete-kanau-virtual",
     "ch_name": "Luii Lafete【KANAU Virtual】",
     "status": "live",
-    "generated_at": "2026-12-17 08:32 WIB"
+    "generated_at": "2026-12-17 09:06 WIB"
   },
   "NpM9fEWXTvw": {
     "org_slug": "whicker-butler",
     "ch_slug": "hiyori-renalie",
     "ch_name": "Hiyori Renalie",
     "status": "live",
-    "generated_at": "2026-12-17 08:32 WIB"
+    "generated_at": "2026-12-17 09:06 WIB"
+  },
+  "isBugaEmsz4": {
+    "org_slug": "vcosmix",
+    "ch_slug": "lea-lestari-ch",
+    "ch_name": "Lea Lestari Ch.",
+    "status": "live",
+    "generated_at": "2026-12-17 09:06 WIB"
+  },
+  "U9ImCyV9bUk": {
+    "org_slug": "asobu-production",
+    "ch_slug": "namazu-reire-asobu",
+    "ch_name": "Namazu Reire【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-17 09:06 WIB"
   }
 }
