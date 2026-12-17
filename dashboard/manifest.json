@@ -96526,8 +96526,8 @@
     "org_slug": "whicker-butler",
     "ch_slug": "darlyne-nightbloom-whicker-butler",
     "ch_name": "Darlyne Nightbloom【Whicker Butler】",
-    "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "g_fXaH4W28w": {
     "org_slug": "prism-nova",
@@ -96562,7 +96562,7 @@
     "ch_slug": "ahomika-ch-oristarium",
     "ch_name": "Ahomika_Ch【Oristarium】",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "bXMMHTXd880": {
     "org_slug": "neoespoir",
@@ -96639,7 +96639,7 @@
     "ch_slug": "flein-ryst-afterain",
     "ch_name": "Flein Ryst【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "9QWkLw9Gp5M": {
     "org_slug": "magniv",
@@ -96674,7 +96674,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "55TdQRHc9mw": {
     "org_slug": "whicker-butler",
@@ -96695,7 +96695,7 @@
     "ch_slug": "ymelia-meiru-ch-livipro",
     "ch_name": "Ymelia Meiru Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "wDRFa-DaFY0": {
     "org_slug": "whicker-butler",
@@ -96709,7 +96709,7 @@
     "ch_slug": "arphina-stellaria-cozycazt",
     "ch_name": "Arphina Stellaria【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "gF9HNt_2O8I": {
     "org_slug": "kira-idol-project",
@@ -96723,34 +96723,41 @@
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "AEq4ZoBREKU": {
     "org_slug": "evren-community",
     "ch_slug": "amami-yoruna",
     "ch_name": "Amami Yoruna",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "GlXTmBToQJo": {
     "org_slug": "project-livium",
     "ch_slug": "yuela-guigui-ch-livipro",
     "ch_name": "Yuela GuiGui Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "JhUyIFLZl9M": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
   },
   "hdPSUx9JBa4": {
     "org_slug": "pandavva",
     "ch_slug": "sadewa-sagara-pandavva",
     "ch_name": "Sadewa Sagara【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-18 00:12 WIB"
+    "generated_at": "2026-12-18 00:27 WIB"
+  },
+  "AoU0yfB7Kbc": {
+    "org_slug": "magniv",
+    "ch_slug": "gema-gathika-magniv",
+    "ch_name": "Gema Gathika【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-18 00:27 WIB"
   }
 }
