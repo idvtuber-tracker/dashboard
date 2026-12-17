@@ -96674,7 +96674,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-18 03:53 WIB"
+    "generated_at": "2026-12-18 03:55 WIB"
   },
   "55TdQRHc9mw": {
     "org_slug": "whicker-butler",
@@ -96744,7 +96744,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-18 03:53 WIB"
+    "generated_at": "2026-12-18 03:55 WIB"
   },
   "hdPSUx9JBa4": {
     "org_slug": "pandavva",
@@ -96758,7 +96758,7 @@
     "ch_slug": "gema-gathika-magniv",
     "ch_name": "Gema Gathika【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-18 03:53 WIB"
+    "generated_at": "2026-12-18 03:55 WIB"
   },
   "KtQbK1JPKhA": {
     "org_slug": "versa",
@@ -96766,5 +96766,19 @@
     "ch_name": "Ryoutaa【VERSA】",
     "status": "vod",
     "generated_at": "2026-12-18 02:03 WIB"
+  },
+  "sm-lGdxkodE": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "gabriel-abyssia-dasoriyal",
+    "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
+    "status": "vod",
+    "generated_at": "2026-12-18 03:55 WIB"
+  },
+  "i81D0a7IEO4": {
+    "org_slug": "afterain",
+    "ch_slug": "avy-inkaiserin-afterain",
+    "ch_name": "Avy Inkaiserin 【AFTERAIN】",
+    "status": "vod",
+    "generated_at": "2026-12-18 03:55 WIB"
   }
 }
