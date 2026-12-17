@@ -96219,7 +96219,7 @@
     "ch_slug": "luii-lafete-kanau-virtual",
     "ch_name": "Luii Lafete【KANAU Virtual】",
     "status": "live",
-    "generated_at": "2026-12-17 09:59 WIB"
+    "generated_at": "2026-12-17 10:39 WIB"
   },
   "NpM9fEWXTvw": {
     "org_slug": "whicker-butler",
@@ -96232,28 +96232,35 @@
     "org_slug": "vcosmix",
     "ch_slug": "lea-lestari-ch",
     "ch_name": "Lea Lestari Ch.",
-    "status": "live",
-    "generated_at": "2026-12-17 09:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-17 10:39 WIB"
   },
   "U9ImCyV9bUk": {
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-17 09:59 WIB"
+    "generated_at": "2026-12-17 10:39 WIB"
   },
   "wYcgU-MWRg4": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-17 09:59 WIB"
+    "generated_at": "2026-12-17 10:39 WIB"
   },
   "AyDL66f50bw": {
     "org_slug": "aisatset",
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-17 09:59 WIB"
+    "generated_at": "2026-12-17 10:39 WIB"
+  },
+  "1ZSpnnrtLnk": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "usami-cyra",
+    "ch_name": "Usami Cyra",
+    "status": "live",
+    "generated_at": "2026-12-17 10:39 WIB"
   }
 }
