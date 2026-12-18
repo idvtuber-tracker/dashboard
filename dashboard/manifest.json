@@ -96820,8 +96820,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
-    "status": "live",
-    "generated_at": "2026-12-19 02:19 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-19 02:46 WIB"
   },
   "EO7p9sCCeLs": {
     "org_slug": "neoespoir",
@@ -97059,7 +97059,7 @@
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-19 02:19 WIB"
+    "generated_at": "2026-12-19 02:46 WIB"
   },
   "mU4FbSpczKk": {
     "org_slug": "snowdrop-live",
@@ -97269,7 +97269,7 @@
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-19 02:19 WIB"
+    "generated_at": "2026-12-19 02:46 WIB"
   },
   "BOv-gvP2vgI": {
     "org_slug": "nawasena-live",
@@ -97318,14 +97318,14 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-19 02:19 WIB"
+    "generated_at": "2026-12-19 02:46 WIB"
   },
   "_CPwHfaWhS4": {
     "org_slug": "cozycazt",
     "ch_slug": "arphina-stellaria-cozycazt",
     "ch_name": "Arphina Stellaria【CozyCazt】",
-    "status": "live",
-    "generated_at": "2026-12-19 02:19 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-19 02:46 WIB"
   },
   "nNSTI4XRCYs": {
     "org_slug": "cozycazt",
@@ -97353,7 +97353,7 @@
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-19 02:19 WIB"
+    "generated_at": "2026-12-19 02:46 WIB"
   },
   "cr8JbgM5kKk": {
     "org_slug": "laeta",
@@ -97367,6 +97367,13 @@
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-19 02:19 WIB"
+    "generated_at": "2026-12-19 02:46 WIB"
+  },
+  "1KTCk1wiLms": {
+    "org_slug": "asobu-production",
+    "ch_slug": "keira-nakayura-asobu",
+    "ch_name": "Keira Nakayura【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-19 02:46 WIB"
   }
 }
