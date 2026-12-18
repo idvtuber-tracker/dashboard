@@ -96821,7 +96821,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "EO7p9sCCeLs": {
     "org_slug": "neoespoir",
@@ -96856,7 +96856,7 @@
     "ch_slug": "karissa-sharlotte-dasoriyal",
     "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "d0XnsUE7JC0": {
     "org_slug": "whicker-butler",
@@ -96926,83 +96926,104 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "_8mrJzSowgI": {
     "org_slug": "pandavva",
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "jVSqiMXWtws": {
     "org_slug": "pandavva",
     "ch_slug": "arjuna-arkana-pandavva",
     "ch_name": "Arjuna Arkana【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "91jl7_QDruE": {
     "org_slug": "pandavva",
     "ch_slug": "yudistira-yogendra-pandavva",
     "ch_name": "Yudistira Yogendra 【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "OTgPZ8I_oOM": {
     "org_slug": "gravt",
     "ch_slug": "ave-kanehoshii-gravt",
     "ch_name": "Ave Kanehoshii【GRAVT】",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "IzSviAgM1IY": {
     "org_slug": "kymera",
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "ZV7t47ecQCs": {
     "org_slug": "utora",
     "ch_slug": "petite-sabrina-ch",
     "ch_name": "Petite Sabrina Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "6Bsw0D18RZg": {
     "org_slug": "mejikuhibiniu",
     "ch_slug": "airia-eroselle-mejikuhibiniu",
     "ch_name": "Airia Eroselle【Mejikuhibiniu】",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "bLL24wWypsY": {
     "org_slug": "project-livium",
     "ch_slug": "pierre-iddamont-ch-livipro",
     "ch_name": "Pierre Iddamont Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "VqgJDUc5ZpY": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "OHvweUEhzP8": {
     "org_slug": "oristarium",
     "ch_slug": "juliana-shafira",
     "ch_name": "Juliana Shafira",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
   },
   "_r_3NvHrNWU": {
     "org_slug": "distrct-7",
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 19:33 WIB"
+    "generated_at": "2026-12-18 19:49 WIB"
+  },
+  "KjwT30WJvBc": {
+    "org_slug": "magisona",
+    "ch_slug": "iofiel-feliz-ch-magisona",
+    "ch_name": "ioFiel Feliz Ch.【MagiSona】",
+    "status": "live",
+    "generated_at": "2026-12-18 19:49 WIB"
+  },
+  "hc1-LV9AY6I": {
+    "org_slug": "utora",
+    "ch_slug": "onshannon",
+    "ch_name": "ONShannon",
+    "status": "live",
+    "generated_at": "2026-12-18 19:49 WIB"
+  },
+  "8x4-yoCukRw": {
+    "org_slug": "moonhop",
+    "ch_slug": "arashi-ryota",
+    "ch_name": "Arashi Ryota",
+    "status": "live",
+    "generated_at": "2026-12-18 19:49 WIB"
   }
 }
