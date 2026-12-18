@@ -96821,7 +96821,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "generated_at": "2026-12-18 17:38 WIB"
   },
   "EO7p9sCCeLs": {
     "org_slug": "neoespoir",
@@ -96849,14 +96849,14 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "generated_at": "2026-12-18 17:38 WIB"
   },
   "g5sofaNPFTE": {
     "org_slug": "dasoriyal",
     "ch_slug": "karissa-sharlotte-dasoriyal",
     "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "generated_at": "2026-12-18 17:38 WIB"
   },
   "d0XnsUE7JC0": {
     "org_slug": "whicker-butler",
@@ -96870,14 +96870,14 @@
     "ch_slug": "shana-ophelia-uver-id",
     "ch_name": "Shana Ophelia [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "generated_at": "2026-12-18 17:38 WIB"
   },
   "w2Q-Sb8Kz2I": {
     "org_slug": "aisatset",
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "generated_at": "2026-12-18 17:38 WIB"
   },
   "JhAdUyyatio": {
     "org_slug": "versa",
@@ -96890,28 +96890,35 @@
     "org_slug": "nawasena-live",
     "ch_slug": "aiko-zurie-nawasena",
     "ch_name": "Aiko Zurie 【NAWASENA】",
-    "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-18 17:38 WIB"
   },
   "tG10_tlS3q8": {
     "org_slug": "asobu-production",
     "ch_slug": "hakuro-nakayoshi-asobu",
     "ch_name": "Hakuro Nakayoshi 【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "generated_at": "2026-12-18 17:38 WIB"
   },
   "oHkJVFC7C_U": {
     "org_slug": "kymera",
     "ch_slug": "mythia-batford-ky-mera",
     "ch_name": "Mythia Batford 『 KY:MERA 』",
-    "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-18 17:38 WIB"
   },
   "frHkZM5ofXU": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-18 17:23 WIB"
+    "generated_at": "2026-12-18 17:38 WIB"
+  },
+  "kxaFLkXBzjU": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "hali-ch-dasoriyal",
+    "ch_name": "Hali Ch. 『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-18 17:38 WIB"
   }
 }
