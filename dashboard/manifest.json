@@ -96744,7 +96744,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-18 09:52 WIB"
+    "generated_at": "2026-12-18 10:08 WIB"
   },
   "hdPSUx9JBa4": {
     "org_slug": "pandavva",
@@ -96793,13 +96793,20 @@
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-18 09:52 WIB"
+    "generated_at": "2026-12-18 10:08 WIB"
   },
   "SdZ5BfVK1pM": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-18 09:52 WIB"
+    "generated_at": "2026-12-18 10:08 WIB"
+  },
+  "YkjjwCP0X9Y": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "usami-cyra",
+    "ch_name": "Usami Cyra",
+    "status": "live",
+    "generated_at": "2026-12-18 10:08 WIB"
   }
 }
