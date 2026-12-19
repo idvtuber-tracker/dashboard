@@ -97317,8 +97317,8 @@
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
-    "status": "live",
-    "generated_at": "2026-12-19 07:32 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-19 07:46 WIB"
   },
   "_CPwHfaWhS4": {
     "org_slug": "cozycazt",
@@ -97374,13 +97374,20 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-19 07:32 WIB"
+    "generated_at": "2026-12-19 07:46 WIB"
   },
   "Hkn3ZaaVv7Q": {
     "org_slug": "miqela",
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-19 07:32 WIB"
+    "generated_at": "2026-12-19 07:46 WIB"
+  },
+  "LAhvpCuroFA": {
+    "org_slug": "cozycazt",
+    "ch_slug": "vianna-risendria-cozycazt",
+    "ch_name": "Vianna Risendria 【CozyCazt】",
+    "status": "live",
+    "generated_at": "2026-12-19 07:46 WIB"
   }
 }
