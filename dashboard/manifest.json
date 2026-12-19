@@ -97374,7 +97374,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-19 12:33 WIB"
+    "generated_at": "2026-12-19 12:48 WIB"
   },
   "Hkn3ZaaVv7Q": {
     "org_slug": "miqela",
@@ -97416,7 +97416,7 @@
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-12-19 12:33 WIB"
+    "generated_at": "2026-12-19 12:48 WIB"
   },
   "CFKDBwIkkkQ": {
     "org_slug": "enygmyst-project",
@@ -97437,27 +97437,34 @@
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-19 12:33 WIB"
+    "generated_at": "2026-12-19 12:48 WIB"
   },
   "2m_39-37Yuk": {
     "org_slug": "afterain",
     "ch_slug": "delia-rinquinn-afterain",
     "ch_name": "Delia Rinquinn【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-19 12:33 WIB"
+    "generated_at": "2026-12-19 12:48 WIB"
   },
   "hhgQDLXltZw": {
     "org_slug": "uver-id",
     "ch_slug": "isabella-naemi-ch-uver-id",
     "ch_name": "Isabella Naemi. Ch. ★ [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-19 12:33 WIB"
+    "generated_at": "2026-12-19 12:48 WIB"
   },
   "5k958kwToCQ": {
     "org_slug": "cozycazt",
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-19 12:33 WIB"
+    "generated_at": "2026-12-19 12:48 WIB"
+  },
+  "dc6Hxz0p8NM": {
+    "org_slug": "distrct-7",
+    "ch_slug": "tabi-noji",
+    "ch_name": "Tabi Noji",
+    "status": "live",
+    "generated_at": "2026-12-19 12:48 WIB"
   }
 }
