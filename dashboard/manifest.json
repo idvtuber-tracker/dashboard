@@ -97675,7 +97675,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-20 04:43 WIB"
+    "generated_at": "2026-12-20 04:51 WIB"
   },
   "BGO4wKghbVM": {
     "org_slug": "magisona",
@@ -97843,7 +97843,7 @@
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-20 04:43 WIB"
+    "generated_at": "2026-12-20 04:51 WIB"
   },
   "M5snd1rIVHI": {
     "org_slug": "whicker-butler",
@@ -97864,7 +97864,7 @@
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-20 04:43 WIB"
+    "generated_at": "2026-12-20 04:51 WIB"
   },
   "q9ZTYye_-Po": {
     "org_slug": "hibikasekai",
@@ -97892,6 +97892,20 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-20 04:43 WIB"
+    "generated_at": "2026-12-20 04:51 WIB"
+  },
+  "ck7XIKYxfvg": {
+    "org_slug": "magniv",
+    "ch_slug": "gema-gathika-magniv",
+    "ch_name": "Gema Gathika【MagniV】",
+    "status": "vod",
+    "generated_at": "2026-12-20 04:51 WIB"
+  },
+  "HyhjXKoIWHk": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "murasaki-kenji-hibikasekai",
+    "ch_name": "Murasaki Kenji 🫐〖 HIBIKASEKAI 】",
+    "status": "vod",
+    "generated_at": "2026-12-20 04:51 WIB"
   }
 }
