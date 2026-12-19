@@ -97458,7 +97458,7 @@
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-19 17:49 WIB"
+    "generated_at": "2026-12-19 18:05 WIB"
   },
   "dc6Hxz0p8NM": {
     "org_slug": "distrct-7",
@@ -97493,7 +97493,7 @@
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-19 17:49 WIB"
+    "generated_at": "2026-12-19 18:05 WIB"
   },
   "OKmH4gtewLY": {
     "org_slug": "aisatset",
@@ -97507,7 +97507,7 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-19 17:49 WIB"
+    "generated_at": "2026-12-19 18:05 WIB"
   },
   "JWAqTgk9fPE": {
     "org_slug": "kymera",
@@ -97521,14 +97521,14 @@
     "ch_slug": "flein-ryst-afterain",
     "ch_name": "Flein Ryst【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-19 17:49 WIB"
+    "generated_at": "2026-12-19 18:05 WIB"
   },
   "8spobG2Jyiw": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-19 17:49 WIB"
+    "generated_at": "2026-12-19 18:05 WIB"
   },
   "AUlEGDxXboQ": {
     "org_slug": "prism-nova",
@@ -97542,6 +97542,20 @@
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-19 17:49 WIB"
+    "generated_at": "2026-12-19 18:05 WIB"
+  },
+  "2EEB-fSVi28": {
+    "org_slug": "project-eternoia",
+    "ch_slug": "mira-fridayanti",
+    "ch_name": "Mira Fridayanti",
+    "status": "live",
+    "generated_at": "2026-12-19 18:05 WIB"
+  },
+  "BctQlST8bdc": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "lilian-grimmxandra",
+    "ch_name": "Lilian Grimmxandra",
+    "status": "live",
+    "generated_at": "2026-12-19 18:05 WIB"
   }
 }
