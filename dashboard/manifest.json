@@ -97450,15 +97450,15 @@
     "org_slug": "uver-id",
     "ch_slug": "isabella-naemi-ch-uver-id",
     "ch_name": "Isabella Naemi. Ch. ★ [ UVER ID ]",
-    "status": "live",
-    "generated_at": "2026-12-19 17:19 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-19 17:34 WIB"
   },
   "5k958kwToCQ": {
     "org_slug": "cozycazt",
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-19 17:19 WIB"
+    "generated_at": "2026-12-19 17:34 WIB"
   },
   "dc6Hxz0p8NM": {
     "org_slug": "distrct-7",
@@ -97493,21 +97493,21 @@
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-19 17:19 WIB"
+    "generated_at": "2026-12-19 17:34 WIB"
   },
   "OKmH4gtewLY": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
-    "status": "live",
-    "generated_at": "2026-12-19 17:19 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-19 17:34 WIB"
   },
   "oMlKwGEHoDc": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-19 17:19 WIB"
+    "generated_at": "2026-12-19 17:34 WIB"
   },
   "JWAqTgk9fPE": {
     "org_slug": "kymera",
@@ -97521,14 +97521,14 @@
     "ch_slug": "flein-ryst-afterain",
     "ch_name": "Flein Ryst【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-19 17:19 WIB"
+    "generated_at": "2026-12-19 17:34 WIB"
   },
   "8spobG2Jyiw": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-19 17:19 WIB"
+    "generated_at": "2026-12-19 17:34 WIB"
   },
   "AUlEGDxXboQ": {
     "org_slug": "prism-nova",
@@ -97536,5 +97536,12 @@
     "ch_name": "Thalia Symphonia 【Prism:NOVA】",
     "status": "vod",
     "generated_at": "2026-12-19 17:19 WIB"
+  },
+  "kntSoXg9zr8": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "hali-ch-dasoriyal",
+    "ch_name": "Hali Ch. 『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-19 17:34 WIB"
   }
 }
