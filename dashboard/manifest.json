@@ -97373,8 +97373,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
-    "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "Hkn3ZaaVv7Q": {
     "org_slug": "miqela",
@@ -97436,8 +97436,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
-    "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "2m_39-37Yuk": {
     "org_slug": "afterain",
@@ -97451,62 +97451,69 @@
     "ch_slug": "isabella-naemi-ch-uver-id",
     "ch_name": "Isabella Naemi. Ch. ★ [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "5k958kwToCQ": {
     "org_slug": "cozycazt",
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "dc6Hxz0p8NM": {
     "org_slug": "distrct-7",
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "8_LpulFnfBU": {
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "xVIUucPRFdI": {
     "org_slug": "vcosmix",
     "ch_slug": "miichan-chu-ch",
     "ch_name": "Miichan Chu Ch.",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "kdE4f8Sefco": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "EzLO_m0GgLI": {
     "org_slug": "nawasena-live",
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "OKmH4gtewLY": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
   },
   "oMlKwGEHoDc": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-19 14:24 WIB"
+    "generated_at": "2026-12-19 14:39 WIB"
+  },
+  "JWAqTgk9fPE": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-19 14:39 WIB"
   }
 }
