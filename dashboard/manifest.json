@@ -97919,8 +97919,8 @@
     "org_slug": "cozycazt",
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
-    "status": "live",
-    "generated_at": "2026-12-20 13:10 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 13:26 WIB"
   },
   "l3hwOu4-XnI": {
     "org_slug": "magisona",
@@ -97940,8 +97940,8 @@
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
-    "status": "live",
-    "generated_at": "2026-12-20 13:10 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 13:26 WIB"
   },
   "QTjBVh2jxVg": {
     "org_slug": "project-livium",
@@ -97962,41 +97962,48 @@
     "ch_slug": "thalia-symphonia-prism-nova",
     "ch_name": "Thalia Symphonia 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-20 13:10 WIB"
+    "generated_at": "2026-12-20 13:26 WIB"
   },
   "S_CXM54LEtA": {
     "org_slug": "hibikasekai",
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-20 13:10 WIB"
+    "generated_at": "2026-12-20 13:26 WIB"
   },
   "_BU1WDajnjY": {
     "org_slug": "distrct-7",
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 13:10 WIB"
+    "generated_at": "2026-12-20 13:26 WIB"
   },
   "gG3-YvUv0lI": {
     "org_slug": "aisatset",
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-20 13:10 WIB"
+    "generated_at": "2026-12-20 13:26 WIB"
   },
   "80e82iNQdeU": {
     "org_slug": "project-livium",
     "ch_slug": "kian-kishanya-ch-livipro",
     "ch_name": "Kian Kishanya Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-20 13:10 WIB"
+    "generated_at": "2026-12-20 13:26 WIB"
   },
   "pJfIflFFmhQ": {
     "org_slug": "asobu-production",
     "ch_slug": "lyra-monphelia-asobu",
     "ch_name": "Lyra Monphelia 【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-20 13:10 WIB"
+    "generated_at": "2026-12-20 13:26 WIB"
+  },
+  "Xw1_kVxFq4A": {
+    "org_slug": "neoespoir",
+    "ch_slug": "kurotsuki-amaris-ch",
+    "ch_name": "Kurotsuki Amaris Ch.",
+    "status": "live",
+    "generated_at": "2026-12-20 13:26 WIB"
   }
 }
