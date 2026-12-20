@@ -98067,27 +98067,34 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-20 19:17 WIB"
+    "generated_at": "2026-12-20 19:32 WIB"
   },
   "wu5zEI87EAQ": {
     "org_slug": "project-livium",
     "ch_slug": "wansy-hyerr-ch-livipro",
     "ch_name": "Wansy Hyerr Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-20 19:17 WIB"
+    "generated_at": "2026-12-20 19:32 WIB"
   },
   "1S2r8xHLe5E": {
     "org_slug": "kira-idol-project",
     "ch_slug": "moehara-shizuku-ch-kira-idol",
     "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-12-20 19:17 WIB"
+    "generated_at": "2026-12-20 19:32 WIB"
   },
   "Sl2zdi9dlcg": {
     "org_slug": "reverie",
     "ch_slug": "cygne-ictis-r-verie",
     "ch_name": "Cygne Ictis 【 R𝄢VERIE 】",
     "status": "live",
-    "generated_at": "2026-12-20 19:17 WIB"
+    "generated_at": "2026-12-20 19:32 WIB"
+  },
+  "vjsO6tzybrY": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "aiko-zurie-nawasena",
+    "ch_name": "Aiko Zurie 【NAWASENA】",
+    "status": "live",
+    "generated_at": "2026-12-20 19:32 WIB"
   }
 }
