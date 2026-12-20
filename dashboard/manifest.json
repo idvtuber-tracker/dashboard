@@ -97969,7 +97969,7 @@
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-20 14:46 WIB"
+    "generated_at": "2026-12-20 15:01 WIB"
   },
   "_BU1WDajnjY": {
     "org_slug": "distrct-7",
@@ -97996,42 +97996,49 @@
     "org_slug": "asobu-production",
     "ch_slug": "lyra-monphelia-asobu",
     "ch_name": "Lyra Monphelia 【ASOBU】",
-    "status": "live",
-    "generated_at": "2026-12-20 14:46 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 15:01 WIB"
   },
   "Xw1_kVxFq4A": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 14:46 WIB"
+    "generated_at": "2026-12-20 15:01 WIB"
   },
   "bPQu07LHho8": {
     "org_slug": "afterain",
     "ch_slug": "miri-murasaki-afterain",
     "ch_name": "Miri Murasaki🐨【AfteRain】",
     "status": "live",
-    "generated_at": "2026-12-20 14:46 WIB"
+    "generated_at": "2026-12-20 15:01 WIB"
   },
   "IWzYTXQbMjY": {
     "org_slug": "versa",
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-20 14:46 WIB"
+    "generated_at": "2026-12-20 15:01 WIB"
   },
   "ttrth06zhlE": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-20 14:46 WIB"
+    "generated_at": "2026-12-20 15:01 WIB"
   },
   "BEGjkg7QyPQ": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-20 14:46 WIB"
+    "generated_at": "2026-12-20 15:01 WIB"
+  },
+  "2KWi3thq0KA": {
+    "org_slug": "anxia",
+    "ch_slug": "scarla-catessa-anxia",
+    "ch_name": "Scarla Catessa【ANXiA】",
+    "status": "live",
+    "generated_at": "2026-12-20 15:01 WIB"
   }
 }
