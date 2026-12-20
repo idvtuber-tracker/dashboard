@@ -98179,7 +98179,7 @@
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-21 01:38 WIB"
+    "generated_at": "2026-12-21 01:53 WIB"
   },
   "96chbDmN-kA": {
     "org_slug": "anxia",
@@ -98305,7 +98305,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-21 01:38 WIB"
+    "generated_at": "2026-12-21 01:53 WIB"
   },
   "E9WV2rk7DgQ": {
     "org_slug": "uver-id",
@@ -98320,5 +98320,12 @@
     "ch_name": "Cygne Ictis 【 R𝄢VERIE 】",
     "status": "vod",
     "generated_at": "2026-12-20 23:45 WIB"
+  },
+  "TbKVKLXwB2k": {
+    "org_slug": "miqela",
+    "ch_slug": "stellaria-vernakila-ch-miqela",
+    "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
+    "status": "live",
+    "generated_at": "2026-12-21 01:53 WIB"
   }
 }
