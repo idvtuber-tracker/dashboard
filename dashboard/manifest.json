@@ -98067,34 +98067,55 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-20 19:32 WIB"
+    "generated_at": "2026-12-20 19:47 WIB"
   },
   "wu5zEI87EAQ": {
     "org_slug": "project-livium",
     "ch_slug": "wansy-hyerr-ch-livipro",
     "ch_name": "Wansy Hyerr Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-20 19:32 WIB"
+    "generated_at": "2026-12-20 19:47 WIB"
   },
   "1S2r8xHLe5E": {
     "org_slug": "kira-idol-project",
     "ch_slug": "moehara-shizuku-ch-kira-idol",
     "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-12-20 19:32 WIB"
+    "generated_at": "2026-12-20 19:47 WIB"
   },
   "Sl2zdi9dlcg": {
     "org_slug": "reverie",
     "ch_slug": "cygne-ictis-r-verie",
     "ch_name": "Cygne Ictis 【 R𝄢VERIE 】",
-    "status": "live",
-    "generated_at": "2026-12-20 19:32 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-20 19:47 WIB"
   },
   "vjsO6tzybrY": {
     "org_slug": "nawasena-live",
     "ch_slug": "aiko-zurie-nawasena",
     "ch_name": "Aiko Zurie 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-20 19:32 WIB"
+    "generated_at": "2026-12-20 19:47 WIB"
+  },
+  "sBv_U0RxBj8": {
+    "org_slug": "project-livium",
+    "ch_slug": "yuura-yozakura-ch-livipro",
+    "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-20 19:47 WIB"
+  },
+  "unR2nl-osS0": {
+    "org_slug": "crims-on",
+    "ch_slug": "cole-calamello-crims-on",
+    "ch_name": "Cole Calamello【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-20 19:47 WIB"
+  },
+  "6yMm9U_HF6s": {
+    "org_slug": "magniv",
+    "ch_slug": "istmodius-magniv",
+    "ch_name": "Istmodius【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-20 19:47 WIB"
   }
 }
