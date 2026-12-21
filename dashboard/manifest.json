@@ -98389,7 +98389,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-21 18:58 WIB"
+    "generated_at": "2026-12-21 19:14 WIB"
   },
   "5FOR-sShjx8": {
     "org_slug": "neoespoir",
@@ -98466,20 +98466,55 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-21 18:58 WIB"
+    "generated_at": "2026-12-21 19:14 WIB"
   },
   "aUIC-PHLPP4": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-21 18:58 WIB"
+    "generated_at": "2026-12-21 19:14 WIB"
   },
   "dPOF5NlKp0g": {
     "org_slug": "project-livium",
     "ch_slug": "pierre-iddamont-ch-livipro",
     "ch_name": "Pierre Iddamont Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-21 18:58 WIB"
+    "generated_at": "2026-12-21 19:14 WIB"
+  },
+  "oXlCc-ewp7E": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "alex-von-astaroth-hibikasekai",
+    "ch_name": "Alex von Astaroth 🦇 🦊〖 HIBIKASEKAI 】",
+    "status": "live",
+    "generated_at": "2026-12-21 19:14 WIB"
+  },
+  "iLbAUBsVi7A": {
+    "org_slug": "versa",
+    "ch_slug": "ryoutaa-versa",
+    "ch_name": "Ryoutaa【VERSA】",
+    "status": "live",
+    "generated_at": "2026-12-21 19:14 WIB"
+  },
+  "SLzjbg5DO5E": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "kukuryu-nawasena",
+    "ch_name": "KUKURYU【NAWASENA】",
+    "status": "live",
+    "generated_at": "2026-12-21 19:14 WIB"
+  },
+  "zr30_Rjrs20": {
+    "org_slug": "asobu-production",
+    "ch_slug": "lyra-monphelia-asobu",
+    "ch_name": "Lyra Monphelia 【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-21 19:14 WIB"
+  },
+  "nLTPfKfHD6A": {
+    "org_slug": "kira-idol-project",
+    "ch_slug": "miku-tachibana-ch-kira-idol",
+    "ch_name": "Miku Tachibana CH.ミク橘[KIRA IDOL]",
+    "status": "live",
+    "generated_at": "2026-12-21 19:14 WIB"
   }
 }
