@@ -98389,7 +98389,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-21 18:43 WIB"
+    "generated_at": "2026-12-21 18:58 WIB"
   },
   "5FOR-sShjx8": {
     "org_slug": "neoespoir",
@@ -98466,13 +98466,20 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-21 18:43 WIB"
+    "generated_at": "2026-12-21 18:58 WIB"
   },
   "aUIC-PHLPP4": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-21 18:43 WIB"
+    "generated_at": "2026-12-21 18:58 WIB"
+  },
+  "dPOF5NlKp0g": {
+    "org_slug": "project-livium",
+    "ch_slug": "pierre-iddamont-ch-livipro",
+    "ch_name": "Pierre Iddamont Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-21 18:58 WIB"
   }
 }
