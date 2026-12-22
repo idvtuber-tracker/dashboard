@@ -98767,7 +98767,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-22 09:30 WIB"
+    "generated_at": "2026-12-22 09:50 WIB"
   },
   "MQFgU9-TYzE": {
     "org_slug": "miqela",
@@ -98788,6 +98788,13 @@
     "ch_slug": "vianna-risendria-cozycazt",
     "ch_name": "Vianna Risendria 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-22 09:30 WIB"
+    "generated_at": "2026-12-22 09:50 WIB"
+  },
+  "3sF7FiJ19l0": {
+    "org_slug": "noisette",
+    "ch_slug": "madu-rumble-noisette",
+    "ch_name": "Madu Rumble【Noisette】",
+    "status": "live",
+    "generated_at": "2026-12-22 09:50 WIB"
   }
 }
