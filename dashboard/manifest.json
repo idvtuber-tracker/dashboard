@@ -98767,7 +98767,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-22 10:51 WIB"
+    "generated_at": "2026-12-22 11:06 WIB"
   },
   "MQFgU9-TYzE": {
     "org_slug": "miqela",
@@ -98788,34 +98788,41 @@
     "ch_slug": "vianna-risendria-cozycazt",
     "ch_name": "Vianna Risendria 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-22 10:51 WIB"
+    "generated_at": "2026-12-22 11:06 WIB"
   },
   "3sF7FiJ19l0": {
     "org_slug": "noisette",
     "ch_slug": "madu-rumble-noisette",
     "ch_name": "Madu Rumble【Noisette】",
     "status": "live",
-    "generated_at": "2026-12-22 10:51 WIB"
+    "generated_at": "2026-12-22 11:06 WIB"
   },
   "U1L8JZvEDuo": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-22 10:51 WIB"
+    "generated_at": "2026-12-22 11:06 WIB"
   },
   "H5A6Id-vSTs": {
     "org_slug": "nawasena-live",
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-22 10:51 WIB"
+    "generated_at": "2026-12-22 11:06 WIB"
   },
   "O4_e9-QK33o": {
     "org_slug": "hibikasekai",
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-22 10:51 WIB"
+    "generated_at": "2026-12-22 11:06 WIB"
+  },
+  "760Kdm7IS7c": {
+    "org_slug": "aurora-project",
+    "ch_slug": "eizie-aletha-ch",
+    "ch_name": "Eizie Aletha Ch.",
+    "status": "live",
+    "generated_at": "2026-12-22 11:06 WIB"
   }
 }
