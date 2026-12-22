@@ -98836,8 +98836,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
-    "status": "live",
-    "generated_at": "2026-12-22 17:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-22 18:02 WIB"
   },
   "Mfs4v66OMy0": {
     "org_slug": "project-livium",
@@ -98857,8 +98857,8 @@
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
-    "status": "live",
-    "generated_at": "2026-12-22 17:47 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-22 18:02 WIB"
   },
   "42u0ZQlFR-w": {
     "org_slug": "utora",
@@ -98879,7 +98879,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-22 17:47 WIB"
+    "generated_at": "2026-12-22 18:02 WIB"
   },
   "-lKyr4CPjGw": {
     "org_slug": "kymera",
@@ -98900,14 +98900,14 @@
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-22 17:47 WIB"
+    "generated_at": "2026-12-22 18:02 WIB"
   },
   "Z1D0kQ0Qx80": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-22 17:47 WIB"
+    "generated_at": "2026-12-22 18:02 WIB"
   },
   "s8chO7NtxZU": {
     "org_slug": "kira-idol-project",
@@ -98921,13 +98921,27 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-22 17:47 WIB"
+    "generated_at": "2026-12-22 18:02 WIB"
   },
   "84yS4k0zTRo": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-22 17:47 WIB"
+    "generated_at": "2026-12-22 18:02 WIB"
+  },
+  "rSklEQ_H53Q": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "homura-minami-ch",
+    "ch_name": "Homura Minami Ch.",
+    "status": "live",
+    "generated_at": "2026-12-22 18:02 WIB"
+  },
+  "kX64GX4ONcg": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "lilian-grimmxandra",
+    "ch_name": "Lilian Grimmxandra",
+    "status": "live",
+    "generated_at": "2026-12-22 18:02 WIB"
   }
 }
