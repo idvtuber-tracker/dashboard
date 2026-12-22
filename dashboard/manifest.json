@@ -98767,20 +98767,27 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-22 07:25 WIB"
+    "generated_at": "2026-12-22 07:40 WIB"
   },
   "MQFgU9-TYzE": {
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-22 07:25 WIB"
+    "generated_at": "2026-12-22 07:40 WIB"
   },
   "PXykUQXZw8c": {
     "org_slug": "versa",
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-22 07:25 WIB"
+    "generated_at": "2026-12-22 07:40 WIB"
+  },
+  "nFxByiOyHGU": {
+    "org_slug": "cozycazt",
+    "ch_slug": "vianna-risendria-cozycazt",
+    "ch_name": "Vianna Risendria 【CozyCazt】",
+    "status": "live",
+    "generated_at": "2026-12-22 07:40 WIB"
   }
 }
