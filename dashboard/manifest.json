@@ -98879,7 +98879,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-22 18:48 WIB"
+    "generated_at": "2026-12-22 19:03 WIB"
   },
   "-lKyr4CPjGw": {
     "org_slug": "kymera",
@@ -98900,7 +98900,7 @@
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-22 18:48 WIB"
+    "generated_at": "2026-12-22 19:03 WIB"
   },
   "Z1D0kQ0Qx80": {
     "org_slug": "arvi-media",
@@ -98920,8 +98920,8 @@
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
-    "status": "live",
-    "generated_at": "2026-12-22 18:48 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-22 19:03 WIB"
   },
   "84yS4k0zTRo": {
     "org_slug": "dasoriyal",
@@ -98935,20 +98935,69 @@
     "ch_slug": "homura-minami-ch",
     "ch_name": "Homura Minami Ch.",
     "status": "live",
-    "generated_at": "2026-12-22 18:48 WIB"
+    "generated_at": "2026-12-22 19:03 WIB"
   },
   "kX64GX4ONcg": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-22 18:48 WIB"
+    "generated_at": "2026-12-22 19:03 WIB"
   },
   "-tsT3LGdj6s": {
     "org_slug": "crims-on",
     "ch_slug": "makoto-takuma-crims-on",
     "ch_name": "Makoto Takuma 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-22 18:48 WIB"
+    "generated_at": "2026-12-22 19:03 WIB"
+  },
+  "yeWf3SOEYI0": {
+    "org_slug": "afterain",
+    "ch_slug": "sierra-mooniva",
+    "ch_name": "Sierra Mooniva",
+    "status": "live",
+    "generated_at": "2026-12-22 19:03 WIB"
+  },
+  "gf5SsaGz4rI": {
+    "org_slug": "magniv",
+    "ch_slug": "gema-gathika-magniv",
+    "ch_name": "Gema Gathika【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-22 19:03 WIB"
+  },
+  "W98Xytg3UsM": {
+    "org_slug": "arvi-media",
+    "ch_slug": "aika-sakuraba-ch-arvi",
+    "ch_name": "Aika Sakuraba Ch. 【ARVI】",
+    "status": "live",
+    "generated_at": "2026-12-22 19:03 WIB"
+  },
+  "O_Icm6wNuck": {
+    "org_slug": "project-livium",
+    "ch_slug": "yuura-yozakura-ch-livipro",
+    "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-22 19:03 WIB"
+  },
+  "1EzghA-2iyE": {
+    "org_slug": "gravt",
+    "ch_slug": "ave-kanehoshii-gravt",
+    "ch_name": "Ave Kanehoshii【GRAVT】",
+    "status": "live",
+    "generated_at": "2026-12-22 19:03 WIB"
+  },
+  "2UJzhMkeiCo": {
+    "org_slug": "distrct-7",
+    "ch_slug": "vayne-arcellio",
+    "ch_name": "Vayne Arcellio",
+    "status": "live",
+    "generated_at": "2026-12-22 19:03 WIB"
+  },
+  "MkKhs6FQlro": {
+    "org_slug": "distrct-7",
+    "ch_slug": "avnore-daryush",
+    "ch_name": "Avnore Daryush",
+    "status": "live",
+    "generated_at": "2026-12-22 19:03 WIB"
   }
 }
