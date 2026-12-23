@@ -99467,7 +99467,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-23 19:16 WIB"
+    "generated_at": "2026-12-23 19:31 WIB"
   },
   "5di7e7Yreo0": {
     "org_slug": "dasoriyal",
@@ -99523,7 +99523,7 @@
     "ch_slug": "yudistira-yogendra-pandavva",
     "ch_name": "Yudistira Yogendra 【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-23 19:16 WIB"
+    "generated_at": "2026-12-23 19:31 WIB"
   },
   "kqk0E_lBUEM": {
     "org_slug": "hibikasekai",
@@ -99537,41 +99537,76 @@
     "ch_slug": "pierre-iddamont-ch-livipro",
     "ch_name": "Pierre Iddamont Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-23 19:16 WIB"
+    "generated_at": "2026-12-23 19:31 WIB"
   },
   "6yinxTKuPoE": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-23 19:16 WIB"
+    "generated_at": "2026-12-23 19:31 WIB"
   },
   "XwO-g5Pfr98": {
     "org_slug": "hibikasekai",
     "ch_slug": "nanami-chia",
     "ch_name": "Nanami Chia",
     "status": "live",
-    "generated_at": "2026-12-23 19:16 WIB"
+    "generated_at": "2026-12-23 19:31 WIB"
   },
   "b0WWUndj6qs": {
     "org_slug": "asobu-production",
     "ch_slug": "lyra-monphelia-asobu",
     "ch_name": "Lyra Monphelia 【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-23 19:16 WIB"
+    "generated_at": "2026-12-23 19:31 WIB"
   },
   "xd42KdLqKec": {
     "org_slug": "project-livium",
     "ch_slug": "arvent-durra-ch-livipro",
     "ch_name": "Arvent Durra Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-23 19:16 WIB"
+    "generated_at": "2026-12-23 19:31 WIB"
   },
   "cWcznIsS_XQ": {
     "org_slug": "kira-idol-project",
     "ch_slug": "moehara-shizuku-ch-kira-idol",
     "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-12-23 19:16 WIB"
+    "generated_at": "2026-12-23 19:31 WIB"
+  },
+  "kz2JMAJxu8I": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "alex-von-astaroth-hibikasekai",
+    "ch_name": "Alex von Astaroth 🦇 🦊〖 HIBIKASEKAI 】",
+    "status": "live",
+    "generated_at": "2026-12-23 19:31 WIB"
+  },
+  "tBbgCERr5I4": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "chie-estelle-hibikasekai",
+    "ch_name": "Chie Estelle🦊🌼〖 HIBIKASEKAI 】",
+    "status": "live",
+    "generated_at": "2026-12-23 19:31 WIB"
+  },
+  "YLTSWQ0xIE0": {
+    "org_slug": "yunome",
+    "ch_slug": "yumeno-aira",
+    "ch_name": "Yumeno Aira",
+    "status": "live",
+    "generated_at": "2026-12-23 19:31 WIB"
+  },
+  "VYt21pWwge8": {
+    "org_slug": "distrct-7",
+    "ch_slug": "kiyomi-gummy-ch",
+    "ch_name": "Kiyomi Gummy Ch.",
+    "status": "live",
+    "generated_at": "2026-12-23 19:31 WIB"
+  },
+  "33yYjq4kAgc": {
+    "org_slug": "aurora-project",
+    "ch_slug": "eizie-aletha-ch",
+    "ch_name": "Eizie Aletha Ch.",
+    "status": "live",
+    "generated_at": "2026-12-23 19:31 WIB"
   }
 }
