@@ -99355,7 +99355,7 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-23 12:35 WIB"
+    "generated_at": "2026-12-23 12:54 WIB"
   },
   "U3PQJlmdWjI": {
     "org_slug": "vcosmix",
@@ -99368,8 +99368,8 @@
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
-    "status": "live",
-    "generated_at": "2026-12-23 12:35 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-23 12:54 WIB"
   },
   "1-vQLtVHjtg": {
     "org_slug": "neoespoir",
@@ -99383,7 +99383,7 @@
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-23 12:35 WIB"
+    "generated_at": "2026-12-23 12:54 WIB"
   },
   "hYgD1qi2fgQ": {
     "org_slug": "aisatset",
@@ -99396,28 +99396,42 @@
     "org_slug": "distrct-7",
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
-    "status": "live",
-    "generated_at": "2026-12-23 12:35 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-23 12:54 WIB"
   },
   "RxQ1jAy_wls": {
     "org_slug": "dasoriyal",
     "ch_slug": "karissa-sharlotte-dasoriyal",
     "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-23 12:35 WIB"
+    "generated_at": "2026-12-23 12:54 WIB"
   },
   "Hb3-TR65ByE": {
     "org_slug": "nawasena-live",
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-23 12:35 WIB"
+    "generated_at": "2026-12-23 12:54 WIB"
   },
   "PlHoM8Q_pW4": {
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-23 12:35 WIB"
+    "generated_at": "2026-12-23 12:54 WIB"
+  },
+  "iMSRF5VKVc0": {
+    "org_slug": "afterain",
+    "ch_slug": "sierra-mooniva",
+    "ch_name": "Sierra Mooniva",
+    "status": "live",
+    "generated_at": "2026-12-23 12:54 WIB"
+  },
+  "aRyOcaCdD20": {
+    "org_slug": "cozycazt",
+    "ch_slug": "rannia-taiga-cozycazt",
+    "ch_name": "Rannia Taiga 【CozyCazt】",
+    "status": "live",
+    "generated_at": "2026-12-23 12:54 WIB"
   }
 }
