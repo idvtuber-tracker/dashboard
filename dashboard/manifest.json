@@ -99341,7 +99341,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-23 11:00 WIB"
+    "generated_at": "2026-12-23 11:19 WIB"
   },
   "xgwEBRlQBLU": {
     "org_slug": "anxia",
@@ -99355,7 +99355,7 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-23 11:00 WIB"
+    "generated_at": "2026-12-23 11:19 WIB"
   },
   "U3PQJlmdWjI": {
     "org_slug": "vcosmix",
@@ -99369,7 +99369,7 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-23 11:00 WIB"
+    "generated_at": "2026-12-23 11:19 WIB"
   },
   "1-vQLtVHjtg": {
     "org_slug": "neoespoir",
@@ -99383,13 +99383,20 @@
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-23 11:00 WIB"
+    "generated_at": "2026-12-23 11:19 WIB"
   },
   "hYgD1qi2fgQ": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-23 11:00 WIB"
+    "generated_at": "2026-12-23 11:19 WIB"
+  },
+  "kxhB2CTi5tg": {
+    "org_slug": "distrct-7",
+    "ch_slug": "kiyomi-gummy-ch",
+    "ch_name": "Kiyomi Gummy Ch.",
+    "status": "live",
+    "generated_at": "2026-12-23 11:19 WIB"
   }
 }
