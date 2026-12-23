@@ -99355,7 +99355,7 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "U3PQJlmdWjI": {
     "org_slug": "vcosmix",
@@ -99411,62 +99411,76 @@
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "PlHoM8Q_pW4": {
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "iMSRF5VKVc0": {
     "org_slug": "afterain",
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
-    "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "aRyOcaCdD20": {
     "org_slug": "cozycazt",
     "ch_slug": "rannia-taiga-cozycazt",
     "ch_name": "Rannia Taiga 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "Djl_6qN00PY": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "UnXMZYyte8o": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
-    "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "iglOsI1jO7U": {
     "org_slug": "hibikasekai",
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "Xqg-g-nYMXs": {
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "generated_at": "2026-12-23 15:15 WIB"
   },
   "tN2C7A1rOi0": {
     "org_slug": "yorukaze",
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-23 14:59 WIB"
+    "generated_at": "2026-12-23 15:15 WIB"
+  },
+  "5di7e7Yreo0": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "hali-ch-dasoriyal",
+    "ch_name": "Hali Ch. 『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-23 15:15 WIB"
+  },
+  "QE8oxd9swEc": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "thalita-sylvaine-whicker-butler",
+    "ch_name": "Thalita Sylvaine【Whicker Butler】",
+    "status": "live",
+    "generated_at": "2026-12-23 15:15 WIB"
   }
 }
