@@ -100034,7 +100034,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "3uKKF1XTPeU": {
     "org_slug": "aisatset",
@@ -100076,7 +100076,7 @@
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "yTXW9EIgJyg": {
     "org_slug": "whicker-butler",
@@ -100174,7 +100174,7 @@
     "ch_slug": "arjuna-arkana-pandavva",
     "ch_name": "Arjuna Arkana【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "a1O5EZ1xtLw": {
     "org_slug": "nawasena-live",
@@ -100187,15 +100187,15 @@
     "org_slug": "dasoriyal",
     "ch_slug": "karissa-sharlotte-dasoriyal",
     "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
-    "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "pBnyqdfkin8": {
     "org_slug": "distrct-7",
     "ch_slug": "avnore-daryush",
     "ch_name": "Avnore Daryush",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "3DroNSLlhvw": {
     "org_slug": "kira-idol-project",
@@ -100209,7 +100209,7 @@
     "ch_slug": "thalia-symphonia-prism-nova",
     "ch_name": "Thalia Symphonia 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "8hAyV-tSdLo": {
     "org_slug": "kymera",
@@ -100286,35 +100286,35 @@
     "ch_slug": "faeleren-vael-ch-anxia",
     "ch_name": "Faeleren Vael Ch.【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "9MXtx52QNf8": {
     "org_slug": "miqela",
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
-    "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "Y_xn-a_fAG4": {
     "org_slug": "anxia",
     "ch_slug": "ken-ravenhart-ch-anxia",
     "ch_name": "Ken Ravenhart Ch.【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "Qe8WKo_hy_w": {
     "org_slug": "moonhop",
     "ch_slug": "arashi-ryota",
     "ch_name": "Arashi Ryota",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "D5NPIK5bdxc": {
     "org_slug": "yunome",
     "ch_slug": "kazama-yuu-yunome",
     "ch_name": "Kazama Yuu【YUNOME】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "Ep1JjBc0Eh0": {
     "org_slug": "project-livium",
@@ -100335,139 +100335,153 @@
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "PbYWPODjWYs": {
     "org_slug": "oristarium",
     "ch_slug": "juliana-shafira",
     "ch_name": "Juliana Shafira",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "TDSb6gog3qY": {
     "org_slug": "kanau-virtual",
     "ch_slug": "ryuzaki-ayato-ch-worstgenesis",
     "ch_name": "Ryuzaki Ayato Ch. #WorstGenesis",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "r0yn4Htlnak": {
     "org_slug": "noisette",
     "ch_slug": "madu-rumble-noisette",
     "ch_name": "Madu Rumble【Noisette】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "_QzrVTe74-4": {
     "org_slug": "distrct-7",
     "ch_slug": "vayne-arcellio",
     "ch_name": "Vayne Arcellio",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "jd6eIJOT6uM": {
     "org_slug": "whicker-butler",
     "ch_slug": "vanessa-yue",
     "ch_name": "Vanessa Yue",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "E6g1M1Xl41g": {
     "org_slug": "whicker-butler",
     "ch_slug": "hiyori-renalie",
     "ch_name": "Hiyori Renalie",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "FouKOLOti9U": {
     "org_slug": "cozycazt",
     "ch_slug": "arphina-stellaria-cozycazt",
     "ch_name": "Arphina Stellaria【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "SZj-VrsgKO4": {
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "0rwy8H7R8cs": {
     "org_slug": "crims-on",
     "ch_slug": "makoto-takuma-crims-on",
     "ch_name": "Makoto Takuma 【CRIMS:on】",
-    "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "DflXhJ3VRhM": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "6FKtFE_1Wh4": {
     "org_slug": "afterain",
     "ch_slug": "delia-rinquinn-afterain",
     "ch_name": "Delia Rinquinn【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "ykX_j3VPHag": {
     "org_slug": "magniv",
     "ch_slug": "gema-gathika-magniv",
     "ch_name": "Gema Gathika【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "uwh-T9Wf8QI": {
     "org_slug": "laeta",
     "ch_slug": "mizuky-okami-laeta",
     "ch_name": "Mizuky Okami 【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "bO9BpLjPs4A": {
     "org_slug": "project-livium",
     "ch_slug": "kian-kishanya-ch-livipro",
     "ch_name": "Kian Kishanya Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "BAi2J2AsXpg": {
     "org_slug": "crims-on",
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "4Ci6V4mn6N0": {
     "org_slug": "crims-on",
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "eWfIrrDODzY": {
     "org_slug": "project-livium",
     "ch_slug": "ymelia-meiru-ch-livipro",
     "ch_name": "Ymelia Meiru Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "eQRhJVN-vPg": {
     "org_slug": "whicker-butler",
     "ch_slug": "valthea-nankila-whicker-butler",
     "ch_name": "Valthea Nankila 【 Whicker Butler 】",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
   },
   "Op68g-nTiUo": {
     "org_slug": "utora",
     "ch_slug": "yuko27",
     "ch_name": "Yuko27",
     "status": "live",
-    "generated_at": "2026-12-24 22:15 WIB"
+    "generated_at": "2026-12-24 22:30 WIB"
+  },
+  "QVAHp4xrmdc": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "ibame-masagi-hibikasekai",
+    "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
+    "status": "live",
+    "generated_at": "2026-12-24 22:30 WIB"
+  },
+  "4M-m4S0fICw": {
+    "org_slug": "asobu-production",
+    "ch_slug": "namazu-reire-asobu",
+    "ch_name": "Namazu Reire【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-24 22:30 WIB"
   }
 }
