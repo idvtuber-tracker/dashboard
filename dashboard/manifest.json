@@ -99943,48 +99943,55 @@
     "ch_slug": "mila-dragon-laeta",
     "ch_name": "Mila Dragon【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-24 10:48 WIB"
+    "generated_at": "2026-12-24 11:08 WIB"
   },
   "SJbcUD3vdzM": {
     "org_slug": "dasoriyal",
     "ch_slug": "gabriel-abyssia-dasoriyal",
     "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-24 10:48 WIB"
+    "generated_at": "2026-12-24 11:08 WIB"
   },
   "U_qhtMKb4Vs": {
     "org_slug": "vcosmix",
     "ch_slug": "lea-lestari-ch",
     "ch_name": "Lea Lestari Ch.",
-    "status": "live",
-    "generated_at": "2026-12-24 10:48 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-24 11:08 WIB"
   },
   "cJTnqxp35G4": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-24 10:48 WIB"
+    "generated_at": "2026-12-24 11:08 WIB"
   },
   "cUgfJIxK9pU": {
     "org_slug": "hibikasekai",
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-24 10:48 WIB"
+    "generated_at": "2026-12-24 11:08 WIB"
   },
   "mtEwxnXCbec": {
     "org_slug": "project-livium",
     "ch_slug": "arvent-durra-ch-livipro",
     "ch_name": "Arvent Durra Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-24 10:48 WIB"
+    "generated_at": "2026-12-24 11:08 WIB"
   },
   "4gBv-MG0AxM": {
     "org_slug": "hibikasekai",
     "ch_slug": "usami-cyra",
     "ch_name": "Usami Cyra",
     "status": "live",
-    "generated_at": "2026-12-24 10:48 WIB"
+    "generated_at": "2026-12-24 11:08 WIB"
+  },
+  "EzMgLjv4umM": {
+    "org_slug": "project-livium",
+    "ch_slug": "lillis-infernallies-ch-livipro",
+    "ch_name": "Lillis Infernallies Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-24 11:08 WIB"
   }
 }
