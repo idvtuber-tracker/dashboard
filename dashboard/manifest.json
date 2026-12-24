@@ -99467,7 +99467,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-24 07:37 WIB"
+    "generated_at": "2026-12-24 07:57 WIB"
   },
   "5di7e7Yreo0": {
     "org_slug": "dasoriyal",
@@ -99937,5 +99937,12 @@
     "ch_name": "Aesma Deux Ch.【ANXiA】",
     "status": "vod",
     "generated_at": "2026-12-24 05:16 WIB"
+  },
+  "unYAcxzLm7Y": {
+    "org_slug": "laeta",
+    "ch_slug": "mila-dragon-laeta",
+    "ch_name": "Mila Dragon【LAETA】",
+    "status": "live",
+    "generated_at": "2026-12-24 07:57 WIB"
   }
 }
