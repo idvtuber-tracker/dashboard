@@ -99466,8 +99466,8 @@
     "org_slug": "yorukaze",
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
-    "status": "live",
-    "generated_at": "2026-12-24 08:27 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-24 08:42 WIB"
   },
   "5di7e7Yreo0": {
     "org_slug": "dasoriyal",
@@ -99943,6 +99943,13 @@
     "ch_slug": "mila-dragon-laeta",
     "ch_name": "Mila Dragon【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-24 08:27 WIB"
+    "generated_at": "2026-12-24 08:42 WIB"
+  },
+  "SJbcUD3vdzM": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "gabriel-abyssia-dasoriyal",
+    "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-24 08:42 WIB"
   }
 }
