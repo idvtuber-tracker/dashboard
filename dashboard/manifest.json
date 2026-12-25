@@ -100545,7 +100545,7 @@
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "generated_at": "2026-12-25 19:10 WIB"
   },
   "bFf7RzyPpaw": {
     "org_slug": "whicker-butler",
@@ -100671,7 +100671,7 @@
     "ch_slug": "cancncn-ezacancan-magniv",
     "ch_name": "CANCNCN -Ezacancan-【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "generated_at": "2026-12-25 19:10 WIB"
   },
   "78wazvmgNwU": {
     "org_slug": "hibikasekai",
@@ -100698,49 +100698,84 @@
     "org_slug": "miqela",
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
-    "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-25 19:10 WIB"
   },
   "m8VCwKTF7bA": {
     "org_slug": "miqela",
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
-    "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-25 19:10 WIB"
   },
   "sTv65PpID2Y": {
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "generated_at": "2026-12-25 19:10 WIB"
   },
   "RqMLXqU-ZYA": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "generated_at": "2026-12-25 19:10 WIB"
   },
   "eUlR5ujFbmo": {
     "org_slug": "styxmata",
     "ch_slug": "sheira-chavise-ch",
     "ch_name": "Sheira Chavise Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "generated_at": "2026-12-25 19:10 WIB"
   },
   "ekwNKacXOmw": {
     "org_slug": "yorukaze",
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "generated_at": "2026-12-25 19:10 WIB"
   },
   "bccx1kiB2jI": {
     "org_slug": "hibikasekai",
     "ch_slug": "homura-minami-ch",
     "ch_name": "Homura Minami Ch.",
+    "status": "vod",
+    "generated_at": "2026-12-25 19:10 WIB"
+  },
+  "zJ9n1-p5d8s": {
+    "org_slug": "arvi-media",
+    "ch_slug": "aika-sakuraba-ch-arvi",
+    "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-25 18:54 WIB"
+    "generated_at": "2026-12-25 19:10 WIB"
+  },
+  "Pb7t0TNd4KU": {
+    "org_slug": "asobu-production",
+    "ch_slug": "lyra-monphelia-asobu",
+    "ch_name": "Lyra Monphelia 【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-25 19:10 WIB"
+  },
+  "u6e1MVMoVEI": {
+    "org_slug": "kymera",
+    "ch_slug": "shin-derra-ky-mera",
+    "ch_name": "Shin Derra 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-25 19:10 WIB"
+  },
+  "1Nr1HfxZRFc": {
+    "org_slug": "styxmata",
+    "ch_slug": "atalia-altair-styx",
+    "ch_name": "Atalia Altair 『 STYX 』",
+    "status": "live",
+    "generated_at": "2026-12-25 19:10 WIB"
+  },
+  "MC1SgGii8wA": {
+    "org_slug": "utora",
+    "ch_slug": "onshannon",
+    "ch_name": "ONShannon",
+    "status": "live",
+    "generated_at": "2026-12-25 19:10 WIB"
   }
 }
