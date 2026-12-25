@@ -100734,7 +100734,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-26 02:01 WIB"
+    "generated_at": "2026-12-26 02:16 WIB"
   },
   "bccx1kiB2jI": {
     "org_slug": "hibikasekai",
@@ -100881,7 +100881,7 @@
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-26 02:01 WIB"
+    "generated_at": "2026-12-26 02:16 WIB"
   },
   "LzWwC-VsBd0": {
     "org_slug": "laeta",
@@ -100923,7 +100923,7 @@
     "ch_slug": "rijii-crims-on",
     "ch_name": "Rijii【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-26 02:01 WIB"
+    "generated_at": "2026-12-26 02:16 WIB"
   },
   "2gp_Mgbdphs": {
     "org_slug": "crims-on",
@@ -100958,7 +100958,7 @@
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-26 02:01 WIB"
+    "generated_at": "2026-12-26 02:16 WIB"
   },
   "zohDrhusXqA": {
     "org_slug": "cozycazt",
@@ -100993,21 +100993,21 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-26 02:01 WIB"
+    "generated_at": "2026-12-26 02:16 WIB"
   },
   "QCOM1oKoQ1I": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-26 02:01 WIB"
+    "generated_at": "2026-12-26 02:16 WIB"
   },
   "qessOXNAjmM": {
     "org_slug": "aisatset",
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-26 02:01 WIB"
+    "generated_at": "2026-12-26 02:16 WIB"
   },
   "Y7KIbL2exec": {
     "org_slug": "whicker-butler",
@@ -101062,7 +101062,14 @@
     "org_slug": "evren-community",
     "ch_slug": "mazy-mayse",
     "ch_name": "Mazy Mayse",
+    "status": "vod",
+    "generated_at": "2026-12-26 02:16 WIB"
+  },
+  "Fji7VbD9bks": {
+    "org_slug": "magisona",
+    "ch_slug": "iofiel-feliz-ch-magisona",
+    "ch_name": "ioFiel Feliz Ch.【MagiSona】",
     "status": "live",
-    "generated_at": "2026-12-26 02:01 WIB"
+    "generated_at": "2026-12-26 02:16 WIB"
   }
 }
