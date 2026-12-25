@@ -100545,7 +100545,7 @@
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "bFf7RzyPpaw": {
     "org_slug": "whicker-butler",
@@ -100608,7 +100608,7 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "kSSnXAbdUBk": {
     "org_slug": "versa",
@@ -100643,7 +100643,7 @@
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "1Dt9ZxBSsQc": {
     "org_slug": "project-livium",
@@ -100671,7 +100671,7 @@
     "ch_slug": "cancncn-ezacancan-magniv",
     "ch_name": "CANCNCN -Ezacancan-【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "78wazvmgNwU": {
     "org_slug": "hibikasekai",
@@ -100684,49 +100684,56 @@
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
-    "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "ybmqsLByI_o": {
     "org_slug": "whicker-butler",
     "ch_slug": "hiyori-renalie",
     "ch_name": "Hiyori Renalie",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "Td2KzyHDR4E": {
     "org_slug": "miqela",
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "m8VCwKTF7bA": {
     "org_slug": "miqela",
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "sTv65PpID2Y": {
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "RqMLXqU-ZYA": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
   },
   "eUlR5ujFbmo": {
     "org_slug": "styxmata",
     "ch_slug": "sheira-chavise-ch",
     "ch_name": "Sheira Chavise Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 17:34 WIB"
+    "generated_at": "2026-12-25 17:49 WIB"
+  },
+  "ekwNKacXOmw": {
+    "org_slug": "yorukaze",
+    "ch_slug": "crystallyn-caparina",
+    "ch_name": "Crystallyn Caparina",
+    "status": "live",
+    "generated_at": "2026-12-25 17:49 WIB"
   }
 }
