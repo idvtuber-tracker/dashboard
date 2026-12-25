@@ -100516,28 +100516,28 @@
     "org_slug": "utora",
     "ch_slug": "petite-sabrina-ch",
     "ch_name": "Petite Sabrina Ch.",
-    "status": "live",
-    "generated_at": "2026-12-25 10:57 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-25 11:12 WIB"
   },
   "YHmlaElGMZc": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
-    "status": "live",
-    "generated_at": "2026-12-25 10:57 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-25 11:12 WIB"
   },
   "vniQCtNCY00": {
     "org_slug": "laeta",
     "ch_slug": "mila-dragon-laeta",
     "ch_name": "Mila Dragon【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-25 10:57 WIB"
+    "generated_at": "2026-12-25 11:12 WIB"
   },
   "vX-9OIt-S1I": {
     "org_slug": "nawasena-live",
     "ch_slug": "aiko-zurie-nawasena",
     "ch_name": "Aiko Zurie 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-25 10:57 WIB"
+    "generated_at": "2026-12-25 11:12 WIB"
   }
 }
