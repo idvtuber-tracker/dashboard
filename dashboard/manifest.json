@@ -100531,13 +100531,34 @@
     "ch_slug": "mila-dragon-laeta",
     "ch_name": "Mila Dragon【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-25 11:58 WIB"
+    "generated_at": "2026-12-25 12:13 WIB"
   },
   "vX-9OIt-S1I": {
     "org_slug": "nawasena-live",
     "ch_slug": "aiko-zurie-nawasena",
     "ch_name": "Aiko Zurie 【NAWASENA】",
+    "status": "vod",
+    "generated_at": "2026-12-25 12:13 WIB"
+  },
+  "zo7IwfkY5zo": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "moomi-latte-nawasena",
+    "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-25 11:58 WIB"
+    "generated_at": "2026-12-25 12:13 WIB"
+  },
+  "bFf7RzyPpaw": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "lilian-grimmxandra",
+    "ch_name": "Lilian Grimmxandra",
+    "status": "live",
+    "generated_at": "2026-12-25 12:13 WIB"
+  },
+  "uX3v8MRgJvM": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "nanami-chia",
+    "ch_name": "Nanami Chia",
+    "status": "live",
+    "generated_at": "2026-12-25 12:13 WIB"
   }
 }
