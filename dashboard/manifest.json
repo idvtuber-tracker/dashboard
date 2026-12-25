@@ -100545,7 +100545,7 @@
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "bFf7RzyPpaw": {
     "org_slug": "whicker-butler",
@@ -100559,7 +100559,7 @@
     "ch_slug": "nanami-chia",
     "ch_name": "Nanami Chia",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "ZC9TOplP-I8": {
     "org_slug": "vcosmix",
@@ -100573,14 +100573,14 @@
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "xNckOguQnGs": {
     "org_slug": "evren-community",
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "-obKHi-U4kk": {
     "org_slug": "nawasena-live",
@@ -100594,35 +100594,35 @@
     "ch_slug": "faeleren-vael-ch-anxia",
     "ch_name": "Faeleren Vael Ch.【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "mI1oKFkgr5U": {
     "org_slug": "anxia",
     "ch_slug": "aesma-deux-ch-anxia",
     "ch_name": "Aesma Deux Ch.【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "6yqsUaJcIEA": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "kSSnXAbdUBk": {
     "org_slug": "versa",
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "BwpXos7lI5Q": {
     "org_slug": "oristarium",
     "ch_slug": "juliana-shafira",
     "ch_name": "Juliana Shafira",
-    "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "OZ_R4wMmnRc": {
     "org_slug": "kymera",
@@ -100643,34 +100643,41 @@
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "1Dt9ZxBSsQc": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "qRVYHSHSYa8": {
     "org_slug": "hibikasekai",
     "ch_slug": "chie-estelle-hibikasekai",
     "ch_name": "Chie Estelle🦊🌼〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "l5yGVWx-v08": {
     "org_slug": "hibikasekai",
     "ch_slug": "alex-von-astaroth-hibikasekai",
     "ch_name": "Alex von Astaroth 🦇 🦊〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
   },
   "ZaNdjNe0CaY": {
     "org_slug": "magniv",
     "ch_slug": "cancncn-ezacancan-magniv",
     "ch_name": "CANCNCN -Ezacancan-【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-25 15:43 WIB"
+    "generated_at": "2026-12-25 15:59 WIB"
+  },
+  "78wazvmgNwU": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "ibame-masagi-hibikasekai",
+    "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
+    "status": "live",
+    "generated_at": "2026-12-25 15:59 WIB"
   }
 }
