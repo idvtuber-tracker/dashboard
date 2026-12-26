@@ -101098,7 +101098,7 @@
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-26 17:37 WIB"
+    "generated_at": "2026-12-26 17:52 WIB"
   },
   "LbPPTQGiIUw": {
     "org_slug": "aisatset",
@@ -101112,7 +101112,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-26 17:37 WIB"
+    "generated_at": "2026-12-26 17:52 WIB"
   },
   "xjPCsetRzsg": {
     "org_slug": "cozycazt",
@@ -101126,7 +101126,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-26 17:37 WIB"
+    "generated_at": "2026-12-26 17:52 WIB"
   },
   "UOOmCJ-amz4": {
     "org_slug": "kymera",
@@ -101154,21 +101154,21 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-26 17:37 WIB"
+    "generated_at": "2026-12-26 17:52 WIB"
   },
   "pmdyCyyYTuw": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-26 17:37 WIB"
+    "generated_at": "2026-12-26 17:52 WIB"
   },
   "VxhxU2Fkpzs": {
     "org_slug": "vcosmix",
     "ch_slug": "miichan-chu-ch",
     "ch_name": "Miichan Chu Ch.",
     "status": "live",
-    "generated_at": "2026-12-26 17:37 WIB"
+    "generated_at": "2026-12-26 17:52 WIB"
   },
   "MaIrNGNnsGI": {
     "org_slug": "dasoriyal",
@@ -101182,13 +101182,20 @@
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-26 17:37 WIB"
+    "generated_at": "2026-12-26 17:52 WIB"
   },
   "2X99SewZFfE": {
     "org_slug": "uver-id",
     "ch_slug": "shana-ophelia-uver-id",
     "ch_name": "Shana Ophelia [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-26 17:37 WIB"
+    "generated_at": "2026-12-26 17:52 WIB"
+  },
+  "Tg5U-MIJmfk": {
+    "org_slug": "miqela",
+    "ch_slug": "teaqillla-ch-miqela",
+    "ch_name": "Teaqillla Ch. 【MIQELA】",
+    "status": "live",
+    "generated_at": "2026-12-26 17:52 WIB"
   }
 }
