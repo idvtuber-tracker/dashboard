@@ -101098,7 +101098,7 @@
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-26 13:07 WIB"
+    "generated_at": "2026-12-26 13:22 WIB"
   },
   "LbPPTQGiIUw": {
     "org_slug": "aisatset",
@@ -101112,27 +101112,34 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-26 13:07 WIB"
+    "generated_at": "2026-12-26 13:22 WIB"
   },
   "xjPCsetRzsg": {
     "org_slug": "cozycazt",
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-26 13:07 WIB"
+    "generated_at": "2026-12-26 13:22 WIB"
   },
   "GpGq562zGRs": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-26 13:07 WIB"
+    "generated_at": "2026-12-26 13:22 WIB"
   },
   "UOOmCJ-amz4": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-26 13:07 WIB"
+    "generated_at": "2026-12-26 13:22 WIB"
+  },
+  "GPHXNX3Z3XE": {
+    "org_slug": "magniv",
+    "ch_slug": "shiru-magniv",
+    "ch_name": "Shiru 【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-26 13:22 WIB"
   }
 }
