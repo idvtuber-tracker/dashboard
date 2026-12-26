@@ -101098,7 +101098,7 @@
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-26 15:47 WIB"
+    "generated_at": "2026-12-26 16:03 WIB"
   },
   "LbPPTQGiIUw": {
     "org_slug": "aisatset",
@@ -101112,21 +101112,21 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-26 15:47 WIB"
+    "generated_at": "2026-12-26 16:03 WIB"
   },
   "xjPCsetRzsg": {
     "org_slug": "cozycazt",
     "ch_slug": "lyta-luciana-ch-cozycazt",
     "ch_name": "Lyta Luciana Ch.【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-26 15:47 WIB"
+    "generated_at": "2026-12-26 16:03 WIB"
   },
   "GpGq562zGRs": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-26 15:47 WIB"
+    "generated_at": "2026-12-26 16:03 WIB"
   },
   "UOOmCJ-amz4": {
     "org_slug": "kymera",
@@ -101140,27 +101140,41 @@
     "ch_slug": "shiru-magniv",
     "ch_name": "Shiru 【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-26 15:47 WIB"
+    "generated_at": "2026-12-26 16:03 WIB"
   },
   "btf5Z08drnM": {
     "org_slug": "prism-nova",
     "ch_slug": "thalia-symphonia-prism-nova",
     "ch_name": "Thalia Symphonia 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-26 15:47 WIB"
+    "generated_at": "2026-12-26 16:03 WIB"
   },
   "z6k51ZUwPOE": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-26 15:47 WIB"
+    "generated_at": "2026-12-26 16:03 WIB"
   },
   "pmdyCyyYTuw": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-26 15:47 WIB"
+    "generated_at": "2026-12-26 16:03 WIB"
+  },
+  "VxhxU2Fkpzs": {
+    "org_slug": "vcosmix",
+    "ch_slug": "miichan-chu-ch",
+    "ch_name": "Miichan Chu Ch.",
+    "status": "live",
+    "generated_at": "2026-12-26 16:03 WIB"
+  },
+  "MaIrNGNnsGI": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "gabriel-abyssia-dasoriyal",
+    "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-26 16:03 WIB"
   }
 }
