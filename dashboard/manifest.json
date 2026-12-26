@@ -101112,7 +101112,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "xjPCsetRzsg": {
     "org_slug": "cozycazt",
@@ -101126,7 +101126,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "UOOmCJ-amz4": {
     "org_slug": "kymera",
@@ -101363,8 +101363,8 @@
     "org_slug": "snowdrop-live",
     "ch_slug": "bouya-kyuuroku-snowdrop",
     "ch_name": "Bouya Kyuuroku | SNOWDROP",
-    "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "kh5FKIuUPPM": {
     "org_slug": "hibikasekai",
@@ -101462,7 +101462,7 @@
     "ch_slug": "karissa-sharlotte-dasoriyal",
     "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "QLu7ImG99AI": {
     "org_slug": "hibikasekai",
@@ -101476,28 +101476,28 @@
     "ch_slug": "isabella-naemi-ch-uver-id",
     "ch_name": "Isabella Naemi. Ch. ★ [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "KMa06N2ks2E": {
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "3XwEgZN_Ttw": {
     "org_slug": "oristarium",
     "ch_slug": "ahomika-ch-oristarium",
     "ch_name": "Ahomika_Ch【Oristarium】",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "evTEVk5FcqE": {
     "org_slug": "hibikasekai",
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "yLcUzsYY6ZY": {
     "org_slug": "versa",
@@ -101511,21 +101511,21 @@
     "ch_slug": "alex-von-astaroth-hibikasekai",
     "ch_name": "Alex von Astaroth 🦇 🦊〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "DpruaoZ6-58": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "FB3pzNUdRtk": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "kJG5g7X6a7A": {
     "org_slug": "uver-id",
@@ -101546,20 +101546,20 @@
     "ch_slug": "edgar-tyrsonted-ch-livipro",
     "ch_name": "Edgar Tyrsonted Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "-L1Ed7nwFcs": {
     "org_slug": "afterain",
     "ch_slug": "delia-rinquinn-afterain",
     "ch_name": "Delia Rinquinn【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   },
   "OZ6mXZQYgZk": {
     "org_slug": "versa",
     "ch_slug": "ryoutaa-versa",
     "ch_name": "Ryoutaa【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-27 01:20 WIB"
+    "generated_at": "2026-12-27 01:36 WIB"
   }
 }
