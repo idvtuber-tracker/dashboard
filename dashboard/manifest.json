@@ -101098,7 +101098,7 @@
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "LbPPTQGiIUw": {
     "org_slug": "aisatset",
@@ -101112,7 +101112,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "xjPCsetRzsg": {
     "org_slug": "cozycazt",
@@ -101126,7 +101126,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "UOOmCJ-amz4": {
     "org_slug": "kymera",
@@ -101189,21 +101189,21 @@
     "ch_slug": "shana-ophelia-uver-id",
     "ch_name": "Shana Ophelia [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "Tg5U-MIJmfk": {
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "czP7KO9xK_g": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "L2pTReOJm2U": {
     "org_slug": "kymera",
@@ -101217,62 +101217,83 @@
     "ch_slug": "anns-neun-styx",
     "ch_name": "Anns Neun『 STYX 』",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "qxAffzHs2JI": {
     "org_slug": "project-livium",
     "ch_slug": "arvent-durra-ch-livipro",
     "ch_name": "Arvent Durra Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "MKmfh3xsrCs": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "Nbqc1t1hSns": {
     "org_slug": "distrct-7",
     "ch_slug": "vayne-arcellio",
     "ch_name": "Vayne Arcellio",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "M8VSDgPTQ80": {
     "org_slug": "project-livium",
     "ch_slug": "pierre-iddamont-ch-livipro",
     "ch_name": "Pierre Iddamont Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "0U_g55OtE38": {
     "org_slug": "pandavva",
     "ch_slug": "arjuna-arkana-pandavva",
     "ch_name": "Arjuna Arkana【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "wJJ004IiMKc": {
     "org_slug": "kymera",
     "ch_slug": "shin-derra-ky-mera",
     "ch_name": "Shin Derra 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "yn_Maj5xSP0": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
   },
   "qlzDNpemxsU": {
     "org_slug": "distrct-7",
     "ch_slug": "kiyomi-gummy-ch",
     "ch_name": "Kiyomi Gummy Ch.",
     "status": "live",
-    "generated_at": "2026-12-26 19:28 WIB"
+    "generated_at": "2026-12-26 19:43 WIB"
+  },
+  "ZQGycyTBdbs": {
+    "org_slug": "project-livium",
+    "ch_slug": "wansy-hyerr-ch-livipro",
+    "ch_name": "Wansy Hyerr Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-26 19:43 WIB"
+  },
+  "9oPNF2yCvQA": {
+    "org_slug": "magisona",
+    "ch_slug": "magisona",
+    "ch_name": "MagiSona",
+    "status": "live",
+    "generated_at": "2026-12-26 19:43 WIB"
+  },
+  "2BZ7mccXHk8": {
+    "org_slug": "asobu-production",
+    "ch_slug": "lyra-monphelia-asobu",
+    "ch_name": "Lyra Monphelia 【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-26 19:43 WIB"
   }
 }
