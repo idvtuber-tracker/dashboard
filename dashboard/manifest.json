@@ -101000,7 +101000,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-26 09:26 WIB"
+    "generated_at": "2026-12-26 09:42 WIB"
   },
   "qessOXNAjmM": {
     "org_slug": "aisatset",
@@ -101077,20 +101077,27 @@
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-26 09:26 WIB"
+    "generated_at": "2026-12-26 09:42 WIB"
   },
   "fwR8YwBTlIc": {
     "org_slug": "evren-community",
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
-    "status": "live",
-    "generated_at": "2026-12-26 09:26 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-26 09:42 WIB"
   },
   "z7cRXzx98vw": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-26 09:26 WIB"
+    "generated_at": "2026-12-26 09:42 WIB"
+  },
+  "97y0cafwQ7M": {
+    "org_slug": "distrct-7",
+    "ch_slug": "tabi-noji",
+    "ch_name": "Tabi Noji",
+    "status": "live",
+    "generated_at": "2026-12-26 09:42 WIB"
   }
 }
