@@ -102015,7 +102015,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-28 06:02 WIB"
+    "generated_at": "2026-12-28 06:17 WIB"
   },
   "EmppTOFEJ_A": {
     "org_slug": "miqela",
@@ -102043,13 +102043,20 @@
     "ch_slug": "gema-gathika-magniv",
     "ch_name": "Gema Gathika【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-28 06:02 WIB"
+    "generated_at": "2026-12-28 06:17 WIB"
   },
   "Y4B1x1ck58Q": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-28 06:02 WIB"
+    "generated_at": "2026-12-28 06:17 WIB"
+  },
+  "dNufeYYZfTM": {
+    "org_slug": "miqela",
+    "ch_slug": "stellaria-vernakila-ch-miqela",
+    "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
+    "status": "live",
+    "generated_at": "2026-12-28 06:17 WIB"
   }
 }
