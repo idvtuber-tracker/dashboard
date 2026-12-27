@@ -101608,8 +101608,8 @@
     "org_slug": "arvi-media",
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
-    "status": "live",
-    "generated_at": "2026-12-27 17:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-27 18:14 WIB"
   },
   "vPx4BLRTk9o": {
     "org_slug": "neoespoir",
@@ -101728,7 +101728,7 @@
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-27 17:59 WIB"
+    "generated_at": "2026-12-27 18:14 WIB"
   },
   "qNLEmMDLH9A": {
     "org_slug": "oristarium",
@@ -101742,27 +101742,34 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-27 17:59 WIB"
+    "generated_at": "2026-12-27 18:14 WIB"
   },
   "anwf3RRVB10": {
     "org_slug": "evren-community",
     "ch_slug": "aloisa-arbeiter",
     "ch_name": "Aloisa Arbeiter",
     "status": "live",
-    "generated_at": "2026-12-27 17:59 WIB"
+    "generated_at": "2026-12-27 18:14 WIB"
   },
   "AISoMyus8yQ": {
     "org_slug": "yorukaze",
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-27 17:59 WIB"
+    "generated_at": "2026-12-27 18:14 WIB"
   },
   "qrDtwhsq_Tw": {
     "org_slug": "magniv",
     "ch_slug": "funin-mamori-magniv",
     "ch_name": "Funin Mamori【MagniV】",
+    "status": "vod",
+    "generated_at": "2026-12-27 18:14 WIB"
+  },
+  "G9qtRcM8b_0": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "lilian-grimmxandra",
+    "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-27 17:59 WIB"
+    "generated_at": "2026-12-27 18:14 WIB"
   }
 }
