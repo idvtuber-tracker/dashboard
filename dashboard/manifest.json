@@ -101594,8 +101594,8 @@
     "org_slug": "miqela",
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
-    "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "2HOHwv3HHic": {
     "org_slug": "uver-id",
@@ -101609,7 +101609,7 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "vPx4BLRTk9o": {
     "org_slug": "neoespoir",
@@ -101672,7 +101672,7 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "4pLtMSjOeLQ": {
     "org_slug": "distrct-7",
@@ -101686,7 +101686,7 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "yH_UHgdbf2k": {
     "org_slug": "nawasena-live",
@@ -101707,41 +101707,48 @@
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "xnTJ17NMWQo": {
     "org_slug": "project-livium",
     "ch_slug": "indira-naylarissa-ch-livipro",
     "ch_name": "Indira Naylarissa Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "o0mVgTPp0ko": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "Kjs97-aNtSE": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "qNLEmMDLH9A": {
     "org_slug": "oristarium",
     "ch_slug": "juliana-shafira",
     "ch_name": "Juliana Shafira",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
   },
   "5Joxji5HTcc": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-27 15:53 WIB"
+    "generated_at": "2026-12-27 16:08 WIB"
+  },
+  "anwf3RRVB10": {
+    "org_slug": "evren-community",
+    "ch_slug": "aloisa-arbeiter",
+    "ch_name": "Aloisa Arbeiter",
+    "status": "live",
+    "generated_at": "2026-12-27 16:08 WIB"
   }
 }
