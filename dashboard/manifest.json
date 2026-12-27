@@ -101567,7 +101567,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "O1vfN58IjH8": {
     "org_slug": "distrct-7",
@@ -101581,7 +101581,7 @@
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "jfbUi4xk8W8": {
     "org_slug": "uver-id",
@@ -101595,7 +101595,7 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "2HOHwv3HHic": {
     "org_slug": "uver-id",
@@ -101609,14 +101609,14 @@
     "ch_slug": "aika-sakuraba-ch-arvi",
     "ch_name": "Aika Sakuraba Ch. 【ARVI】",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "vPx4BLRTk9o": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "09T21V8QzA4": {
     "org_slug": "project-livium",
@@ -101644,41 +101644,48 @@
     "ch_slug": "keiko-lynx-ch-villain",
     "ch_name": "Keiko Lynx Ch. #villain",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "ic4JSHqyQu0": {
     "org_slug": "prism-nova",
     "ch_slug": "thalia-symphonia-prism-nova",
     "ch_name": "Thalia Symphonia 【Prism:NOVA】",
-    "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "SRGwoARZwVU": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "I4FmTU-X9oc": {
     "org_slug": "nawasena-live",
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "Xi8i4jeq3rw": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
   },
   "4pLtMSjOeLQ": {
     "org_slug": "distrct-7",
     "ch_slug": "tabi-noji",
     "ch_name": "Tabi Noji",
     "status": "live",
-    "generated_at": "2026-12-27 12:57 WIB"
+    "generated_at": "2026-12-27 13:13 WIB"
+  },
+  "OVkkZ9UBL6g": {
+    "org_slug": "neoespoir",
+    "ch_slug": "kurotsuki-amaris-ch",
+    "ch_name": "Kurotsuki Amaris Ch.",
+    "status": "live",
+    "generated_at": "2026-12-27 13:13 WIB"
   }
 }
