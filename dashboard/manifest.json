@@ -102442,7 +102442,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-29 06:36 WIB"
+    "generated_at": "2026-12-29 06:52 WIB"
   },
   "Zkb_BbL0B4s": {
     "org_slug": "afterain",
@@ -102469,8 +102469,8 @@
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
-    "status": "live",
-    "generated_at": "2026-12-29 06:36 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-29 06:52 WIB"
   },
   "k7_ljH3PeqI": {
     "org_slug": "magniv",
@@ -102492,5 +102492,12 @@
     "ch_name": "Avy Inkaiserin 【AFTERAIN】",
     "status": "vod",
     "generated_at": "2026-12-29 03:36 WIB"
+  },
+  "ezqarTvBLT4": {
+    "org_slug": "project-livium",
+    "ch_slug": "silvia-valleria-ch-livipro",
+    "ch_name": "Silvia Valleria Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-29 06:52 WIB"
   }
 }
