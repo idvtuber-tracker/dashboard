@@ -102049,8 +102049,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
-    "status": "live",
-    "generated_at": "2026-12-28 16:34 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 16:53 WIB"
   },
   "dNufeYYZfTM": {
     "org_slug": "miqela",
@@ -102064,7 +102064,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-28 16:34 WIB"
+    "generated_at": "2026-12-28 16:53 WIB"
   },
   "ooRQItocwRM": {
     "org_slug": "dasoriyal",
@@ -102112,8 +102112,8 @@
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
-    "status": "live",
-    "generated_at": "2026-12-28 16:34 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 16:53 WIB"
   },
   "56edLnSz1mc": {
     "org_slug": "kymera",
@@ -102127,34 +102127,34 @@
     "ch_slug": "serika-cosmica-prism-nova",
     "ch_name": "Serika Cosmica 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2026-12-28 16:34 WIB"
+    "generated_at": "2026-12-28 16:53 WIB"
   },
   "nViLnmBviy4": {
     "org_slug": "whicker-butler",
     "ch_slug": "vanessa-yue",
     "ch_name": "Vanessa Yue",
-    "status": "live",
-    "generated_at": "2026-12-28 16:34 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 16:53 WIB"
   },
   "LSiV6EfqVKg": {
     "org_slug": "crims-on",
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-28 16:34 WIB"
+    "generated_at": "2026-12-28 16:53 WIB"
   },
   "x-VoYXf58P4": {
     "org_slug": "project-livium",
     "ch_slug": "pierre-iddamont-ch-livipro",
     "ch_name": "Pierre Iddamont Ch.〔LiviPro〕",
     "status": "live",
-    "generated_at": "2026-12-28 16:34 WIB"
+    "generated_at": "2026-12-28 16:53 WIB"
   },
   "anYc219T5F8": {
     "org_slug": "whicker-butler",
     "ch_slug": "darlyne-nightbloom-whicker-butler",
     "ch_name": "Darlyne Nightbloom【Whicker Butler】",
     "status": "live",
-    "generated_at": "2026-12-28 16:34 WIB"
+    "generated_at": "2026-12-28 16:53 WIB"
   }
 }
