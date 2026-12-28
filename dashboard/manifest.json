@@ -102014,8 +102014,8 @@
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
-    "status": "live",
-    "generated_at": "2026-12-28 07:03 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 07:22 WIB"
   },
   "EmppTOFEJ_A": {
     "org_slug": "miqela",
@@ -102050,13 +102050,13 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-28 07:03 WIB"
+    "generated_at": "2026-12-28 07:22 WIB"
   },
   "dNufeYYZfTM": {
     "org_slug": "miqela",
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-28 07:03 WIB"
+    "generated_at": "2026-12-28 07:22 WIB"
   }
 }
