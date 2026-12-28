@@ -102064,7 +102064,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-28 18:59 WIB"
+    "generated_at": "2026-12-28 19:14 WIB"
   },
   "ooRQItocwRM": {
     "org_slug": "dasoriyal",
@@ -102162,20 +102162,62 @@
     "ch_slug": "shana-ophelia-uver-id",
     "ch_name": "Shana Ophelia [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-28 18:59 WIB"
+    "generated_at": "2026-12-28 19:14 WIB"
   },
   "y3GFSAwRNcE": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-28 18:59 WIB"
+    "generated_at": "2026-12-28 19:14 WIB"
   },
   "jGNJkFeqHXo": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-28 18:59 WIB"
+    "generated_at": "2026-12-28 19:14 WIB"
+  },
+  "JtLLJ9vZaBo": {
+    "org_slug": "kymera",
+    "ch_slug": "shin-derra-ky-mera",
+    "ch_name": "Shin Derra 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-28 19:14 WIB"
+  },
+  "TbFHfqve7Nw": {
+    "org_slug": "project-livium",
+    "ch_slug": "arvent-durra-ch-livipro",
+    "ch_name": "Arvent Durra Ch.〔LiviPro〕",
+    "status": "live",
+    "generated_at": "2026-12-28 19:14 WIB"
+  },
+  "ylxreZyx51U": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "matchuan-nawasena",
+    "ch_name": "Matchuan [NAWASENA]",
+    "status": "live",
+    "generated_at": "2026-12-28 19:14 WIB"
+  },
+  "841fCR1iVf8": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "nanami-chia",
+    "ch_name": "Nanami Chia",
+    "status": "live",
+    "generated_at": "2026-12-28 19:14 WIB"
+  },
+  "pbAog2BXVFY": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-28 19:14 WIB"
+  },
+  "umZcK81CKCo": {
+    "org_slug": "kira-idol-project",
+    "ch_slug": "miku-tachibana-ch-kira-idol",
+    "ch_name": "Miku Tachibana CH.ミク橘[KIRA IDOL]",
+    "status": "live",
+    "generated_at": "2026-12-28 19:14 WIB"
   }
 }
