@@ -102064,7 +102064,7 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-28 17:23 WIB"
+    "generated_at": "2026-12-28 17:38 WIB"
   },
   "ooRQItocwRM": {
     "org_slug": "dasoriyal",
@@ -102126,8 +102126,8 @@
     "org_slug": "prism-nova",
     "ch_slug": "serika-cosmica-prism-nova",
     "ch_name": "Serika Cosmica 【Prism:NOVA】",
-    "status": "live",
-    "generated_at": "2026-12-28 17:23 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-28 17:38 WIB"
   },
   "nViLnmBviy4": {
     "org_slug": "whicker-butler",
@@ -102156,5 +102156,12 @@
     "ch_name": "Darlyne Nightbloom【Whicker Butler】",
     "status": "vod",
     "generated_at": "2026-12-28 17:23 WIB"
+  },
+  "JqdBZmzHyck": {
+    "org_slug": "uver-id",
+    "ch_slug": "shana-ophelia-uver-id",
+    "ch_name": "Shana Ophelia [ UVER ID ]",
+    "status": "live",
+    "generated_at": "2026-12-28 17:38 WIB"
   }
 }
