@@ -102547,55 +102547,62 @@
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-29 14:34 WIB"
+    "generated_at": "2026-12-29 14:50 WIB"
   },
   "BlFdGRyNtqc": {
     "org_slug": "versa",
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
-    "status": "live",
-    "generated_at": "2026-12-29 14:34 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-29 14:50 WIB"
   },
   "YRFK2W2wOzA": {
     "org_slug": "vcosmix",
     "ch_slug": "miichan-chu-ch",
     "ch_name": "Miichan Chu Ch.",
     "status": "live",
-    "generated_at": "2026-12-29 14:34 WIB"
+    "generated_at": "2026-12-29 14:50 WIB"
   },
   "tLTg5lh5r7Y": {
     "org_slug": "magniv",
     "ch_slug": "cancncn-ezacancan-magniv",
     "ch_name": "CANCNCN -Ezacancan-【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-29 14:34 WIB"
+    "generated_at": "2026-12-29 14:50 WIB"
   },
   "hyWKNgwoJs4": {
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2026-12-29 14:34 WIB"
+    "generated_at": "2026-12-29 14:50 WIB"
   },
   "30QFAGA5UFg": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-29 14:34 WIB"
+    "generated_at": "2026-12-29 14:50 WIB"
   },
   "IWXuXIqfBe0": {
     "org_slug": "aisatset",
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-29 14:34 WIB"
+    "generated_at": "2026-12-29 14:50 WIB"
   },
   "pvqOz8WLOh8": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2026-12-29 14:34 WIB"
+    "generated_at": "2026-12-29 14:50 WIB"
+  },
+  "IUpfXNH5viw": {
+    "org_slug": "uver-id",
+    "ch_slug": "isabella-naemi-ch-uver-id",
+    "ch_name": "Isabella Naemi. Ch. ★ [ UVER ID ]",
+    "status": "live",
+    "generated_at": "2026-12-29 14:50 WIB"
   }
 }
