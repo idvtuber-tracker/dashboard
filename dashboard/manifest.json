@@ -102861,8 +102861,8 @@
     "org_slug": "hibikasekai",
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
-    "status": "live",
-    "generated_at": "2026-12-30 02:37 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-30 02:45 WIB"
   },
   "vFuWu_2FKZg": {
     "org_slug": "whicker-butler",
@@ -102911,14 +102911,14 @@
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-30 02:37 WIB"
+    "generated_at": "2026-12-30 02:45 WIB"
   },
   "NO3jxXS2IDA": {
     "org_slug": "distrct-7",
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-30 02:37 WIB"
+    "generated_at": "2026-12-30 02:45 WIB"
   },
   "FnXzGL_uFbg": {
     "org_slug": "arvi-media",
@@ -102932,7 +102932,7 @@
     "ch_slug": "gema-gathika-magniv",
     "ch_name": "Gema Gathika【MagniV】",
     "status": "live",
-    "generated_at": "2026-12-30 02:37 WIB"
+    "generated_at": "2026-12-30 02:45 WIB"
   },
   "SY38bMKOZWI": {
     "org_slug": "oristarium",
@@ -102946,7 +102946,7 @@
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-30 02:37 WIB"
+    "generated_at": "2026-12-30 02:45 WIB"
   },
   "a36di89yPPI": {
     "org_slug": "afterain",
@@ -102954,5 +102954,12 @@
     "ch_name": "Sierra Mooniva",
     "status": "vod",
     "generated_at": "2026-12-30 02:03 WIB"
+  },
+  "y51h5gDX60A": {
+    "org_slug": "vcosmix",
+    "ch_slug": "miichan-chu-ch",
+    "ch_name": "Miichan Chu Ch.",
+    "status": "vod",
+    "generated_at": "2026-12-30 02:45 WIB"
   }
 }
