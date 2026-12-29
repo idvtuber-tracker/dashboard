@@ -102918,7 +102918,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2026-12-30 06:03 WIB"
+    "generated_at": "2026-12-30 06:18 WIB"
   },
   "FnXzGL_uFbg": {
     "org_slug": "arvi-media",
@@ -102961,5 +102961,12 @@
     "ch_name": "Miichan Chu Ch.",
     "status": "vod",
     "generated_at": "2026-12-30 02:45 WIB"
+  },
+  "x5KsQp5rXic": {
+    "org_slug": "miqela",
+    "ch_slug": "teaqillla-ch-miqela",
+    "ch_name": "Teaqillla Ch. 【MIQELA】",
+    "status": "live",
+    "generated_at": "2026-12-30 06:18 WIB"
   }
 }
