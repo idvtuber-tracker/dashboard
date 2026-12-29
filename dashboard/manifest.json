@@ -102505,7 +102505,7 @@
     "ch_slug": "mila-dragon-laeta",
     "ch_name": "Mila Dragon【LAETA】",
     "status": "live",
-    "generated_at": "2026-12-29 11:58 WIB"
+    "generated_at": "2026-12-29 12:13 WIB"
   },
   "4rEpFc6XS-Y": {
     "org_slug": "nawasena-live",
@@ -102519,20 +102519,27 @@
     "ch_slug": "thalita-sylvaine-whicker-butler",
     "ch_name": "Thalita Sylvaine【Whicker Butler】",
     "status": "live",
-    "generated_at": "2026-12-29 11:58 WIB"
+    "generated_at": "2026-12-29 12:13 WIB"
   },
   "gE6o4aGV6LY": {
     "org_slug": "vcosmix",
     "ch_slug": "lea-lestari-ch",
     "ch_name": "Lea Lestari Ch.",
-    "status": "live",
-    "generated_at": "2026-12-29 11:58 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-29 12:13 WIB"
   },
   "PfWI36xvahs": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-29 11:58 WIB"
+    "generated_at": "2026-12-29 12:13 WIB"
+  },
+  "YsvsOC-Qiec": {
+    "org_slug": "magniv",
+    "ch_slug": "shiru-magniv",
+    "ch_name": "Shiru 【MagniV】",
+    "status": "live",
+    "generated_at": "2026-12-29 12:13 WIB"
   }
 }
