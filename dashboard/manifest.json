@@ -102574,22 +102574,22 @@
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
-    "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "30QFAGA5UFg": {
     "org_slug": "evren-community",
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "IWXuXIqfBe0": {
     "org_slug": "aisatset",
     "ch_slug": "chiya-maawiya-ch-aisatset-id",
     "ch_name": "Chiya Maawiya Ch.【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "pvqOz8WLOh8": {
     "org_slug": "kymera",
@@ -102603,55 +102603,62 @@
     "ch_slug": "isabella-naemi-ch-uver-id",
     "ch_name": "Isabella Naemi. Ch. ★ [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "6F92_mx-bkM": {
     "org_slug": "dasoriyal",
     "ch_slug": "krystalize-moon-dasoriyal",
     "ch_name": "Krystalize Moon『 DASORiYAL 』",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "8i_C8txmF-Q": {
     "org_slug": "anxia",
     "ch_slug": "ken-ravenhart-ch-anxia",
     "ch_name": "Ken Ravenhart Ch.【ANXiA】",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "boFmc0pGutw": {
     "org_slug": "afterain",
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "g6zH_Dpoz38": {
     "org_slug": "pandavva",
     "ch_slug": "bima-bayusena-pandavva",
     "ch_name": "Bima Bayusena【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "VZdrrJ2nl6M": {
     "org_slug": "noisette",
     "ch_slug": "chinami-fumi-noisette",
     "ch_name": "Chinami Fumi【Noisette】",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "M12hwAZmhjI": {
     "org_slug": "yunome",
     "ch_slug": "yogiri-saya-yunome",
     "ch_name": "Yogiri Saya【YUNOME】",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
   },
   "tj78Nt2HTfs": {
     "org_slug": "arvi-media",
     "ch_slug": "makotoshi-ch",
     "ch_name": "Makotoshi Ch.",
     "status": "live",
-    "generated_at": "2026-12-29 16:59 WIB"
+    "generated_at": "2026-12-29 17:14 WIB"
+  },
+  "o5cCfZ87ybg": {
+    "org_slug": "uver-id",
+    "ch_slug": "scardia-agnibrata-uver-id",
+    "ch_name": "Scardia Agnibrata ♦ [ UVER ID ]",
+    "status": "live",
+    "generated_at": "2026-12-29 17:14 WIB"
   }
 }
