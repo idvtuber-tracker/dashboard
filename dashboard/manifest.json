@@ -102967,14 +102967,14 @@
     "ch_slug": "teaqillla-ch-miqela",
     "ch_name": "Teaqillla Ch. 【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-30 11:04 WIB"
+    "generated_at": "2026-12-30 11:20 WIB"
   },
   "leqAi6C48WU": {
     "org_slug": "miqela",
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-30 11:04 WIB"
+    "generated_at": "2026-12-30 11:20 WIB"
   },
   "KFJiw1oSAhY": {
     "org_slug": "project-livium",
@@ -102988,28 +102988,28 @@
     "ch_slug": "rannia-taiga-cozycazt",
     "ch_name": "Rannia Taiga 【CozyCazt】",
     "status": "live",
-    "generated_at": "2026-12-30 11:04 WIB"
+    "generated_at": "2026-12-30 11:20 WIB"
   },
   "L5QTih7HCms": {
     "org_slug": "hibikasekai",
     "ch_slug": "tamisa-ryoko-ch",
     "ch_name": "Tamisa Ryoko Ch.",
     "status": "live",
-    "generated_at": "2026-12-30 11:04 WIB"
+    "generated_at": "2026-12-30 11:20 WIB"
   },
   "CiWySGI4SuU": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-30 11:04 WIB"
+    "generated_at": "2026-12-30 11:20 WIB"
   },
   "JWwvke7fK6M": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2026-12-30 11:04 WIB"
+    "generated_at": "2026-12-30 11:20 WIB"
   },
   "e2wCJk-AnfI": {
     "org_slug": "vcosmix",
@@ -103017,5 +103017,19 @@
     "ch_name": "Lea Lestari Ch.",
     "status": "vod",
     "generated_at": "2026-12-30 11:04 WIB"
+  },
+  "BwRwP4Stsms": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "keiko-lynx-ch-villain",
+    "ch_name": "Keiko Lynx Ch. #villain",
+    "status": "live",
+    "generated_at": "2026-12-30 11:20 WIB"
+  },
+  "WWqH8fZ2oHk": {
+    "org_slug": "vcosmix",
+    "ch_slug": "lea-lestari-ch",
+    "ch_name": "Lea Lestari Ch.",
+    "status": "live",
+    "generated_at": "2026-12-30 11:20 WIB"
   }
 }
