@@ -103121,97 +103121,104 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "CZAGn6C_5bo": {
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
-    "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "2Oj-0HA9GRQ": {
     "org_slug": "kanau-virtual",
     "ch_slug": "fein-kanau-virtual",
     "ch_name": "fein 【KANAU Virtual】",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "jH2epBEh9YU": {
     "org_slug": "uver-id",
     "ch_slug": "jae-min-ho-uver-id",
     "ch_name": "Jae Min Ho [ UVER ID ]",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "ZeOgdn6KBDg": {
     "org_slug": "pandavva",
     "ch_slug": "yudistira-yogendra-pandavva",
     "ch_name": "Yudistira Yogendra 【PANDAVVA】",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "Bat-P45peFU": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "zdMZ2twU2pY": {
     "org_slug": "crims-on",
     "ch_slug": "makoto-takuma-crims-on",
     "ch_name": "Makoto Takuma 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "g6_MpStpjoU": {
     "org_slug": "nawasena-live",
     "ch_slug": "moomi-latte-nawasena",
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "ww2T-GimINY": {
     "org_slug": "crims-on",
     "ch_slug": "iana-crims-on",
     "ch_name": "Iana【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "g1rndY6fcNY": {
     "org_slug": "crims-on",
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "AYNfBlqeIpg": {
     "org_slug": "kanau-virtual",
     "ch_slug": "nela-mellifera-kanau-virtual",
     "ch_name": "Nela Mellifera【KANAU Virtual】",
-    "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "MjoKXjO1YIw": {
     "org_slug": "nawasena-live",
     "ch_slug": "kukuryu-nawasena",
     "ch_name": "KUKURYU【NAWASENA】",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "l38pLBA-inI": {
     "org_slug": "styxmata",
     "ch_slug": "atalia-altair-styx",
     "ch_name": "Atalia Altair 『 STYX 』",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
   },
   "cIrACNMrDUA": {
     "org_slug": "kira-idol-project",
     "ch_slug": "moehara-shizuku-ch-kira-idol",
     "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
     "status": "live",
-    "generated_at": "2026-12-30 19:03 WIB"
+    "generated_at": "2026-12-30 19:18 WIB"
+  },
+  "5qg4khDBmOo": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "karissa-sharlotte-dasoriyal",
+    "ch_name": "Karissa Sharlotte『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-30 19:18 WIB"
   }
 }
