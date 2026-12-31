@@ -6,8 +6,6 @@ excerpt: "Data migrations, feature showcase, new groups, and what's next for IDV
 tags: [update, feature, roster]
 ---
 
-# Tracker Update: New Groups and Year-End Plans
-
 To close out the year, here is a roster update for IDVTuber Tracker: some long-awaited data migrations, a batch of new groups, and what I plan to add next.
 
 ## Migrations and moves
@@ -21,7 +19,7 @@ I have finally migrated the data for the **Nihil Action** and **Wakukira** membe
 Now that it has been a month since the new feature is implemented, you can now see the changes in the organization level of the tracker, where you can see the growth highlight of every talents and the org channel as well.
 
 <figure style="margin: 1.5rem 0;">
-  <img src="images/org_sub_showcase.jpg" alt="Showcase preview for the organization level growth" style="display:block; margin:0 auto; max-width:320px; width:100%; height:auto; border-radius:4px;">
+  <img src="images/org_sub_showcase.jpg" alt="Showcase preview for the organization level growth" style="display:block; margin:0 auto; max-width:700px; width:100%; height:auto; border-radius:4px;">
   <figcaption style="text-align:center; font-family:'DM Mono', monospace; font-size:0.7rem; letter-spacing:0.04em; color:var(--muted, #5a5a7a); margin-top:0.5rem;">
     Showcase preview for the organization level
   </figcaption>
@@ -30,7 +28,7 @@ Now that it has been a month since the new feature is implemented, you can now s
 In the talent level, there is now a link in the Subscribers section, where you can click it and see the growth history throughout the month. Going forward this will be a rolling data so that you can observe talents growth in the span of 30 or 90 days.
 
 <figure style="margin: 1.5rem 0;">
-  <img src="images/detailed_historical_sub.jpg" alt="Detailed historical growth view for each talents" style="display:block; margin:0 auto; max-width:320px; width:100%; height:auto; border-radius:4px;">
+  <img src="images/detailed_historical_sub.jpg" alt="Detailed historical growth view for each talents" style="display:block; margin:0 auto; max-width:700px; width:100%; height:auto; border-radius:4px;">
   <figcaption style="text-align:center; font-family:'DM Mono', monospace; font-size:0.7rem; letter-spacing:0.04em; color:var(--muted, #5a5a7a); margin-top:0.5rem;">
     Detailed historical growth view for each talents
   </figcaption>
