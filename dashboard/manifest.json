@@ -103540,14 +103540,28 @@
     "org_slug": "project-livium",
     "ch_slug": "yuura-yozakura-ch-livipro",
     "ch_name": "Yuura Yozakura Ch.〔LiviPro〕",
-    "status": "live",
-    "generated_at": "2026-12-31 08:58 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-31 09:13 WIB"
   },
   "QbkqyMa6aZo": {
     "org_slug": "versa",
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-31 08:58 WIB"
+    "generated_at": "2026-12-31 09:13 WIB"
+  },
+  "KiXnq1t4x8w": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "matchuan-nawasena",
+    "ch_name": "Matchuan [NAWASENA]",
+    "status": "live",
+    "generated_at": "2026-12-31 09:13 WIB"
+  },
+  "eqrJq0nwLn4": {
+    "org_slug": "afterain",
+    "ch_slug": "delia-rinquinn-afterain",
+    "ch_name": "Delia Rinquinn【AFTERAIN】",
+    "status": "live",
+    "generated_at": "2026-12-31 09:13 WIB"
   }
 }
