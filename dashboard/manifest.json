@@ -103547,28 +103547,42 @@
     "org_slug": "versa",
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
-    "status": "live",
-    "generated_at": "2026-12-31 09:58 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-31 10:14 WIB"
   },
   "KiXnq1t4x8w": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-31 09:58 WIB"
+    "generated_at": "2026-12-31 10:14 WIB"
   },
   "eqrJq0nwLn4": {
     "org_slug": "afterain",
     "ch_slug": "delia-rinquinn-afterain",
     "ch_name": "Delia Rinquinn【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-31 09:58 WIB"
+    "generated_at": "2026-12-31 10:14 WIB"
   },
   "iwNQLI_D9is": {
     "org_slug": "yorukaze",
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-31 09:58 WIB"
+    "generated_at": "2026-12-31 10:14 WIB"
+  },
+  "4yZezkcuYu0": {
+    "org_slug": "asobu-production",
+    "ch_slug": "keira-nakayura-asobu",
+    "ch_name": "Keira Nakayura【ASOBU】",
+    "status": "live",
+    "generated_at": "2026-12-31 10:14 WIB"
+  },
+  "HeFB-cw4FQg": {
+    "org_slug": "miqela",
+    "ch_slug": "stellaria-vernakila-ch-miqela",
+    "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
+    "status": "live",
+    "generated_at": "2026-12-31 10:14 WIB"
   }
 }
