@@ -103548,20 +103548,27 @@
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2026-12-31 09:13 WIB"
+    "generated_at": "2026-12-31 09:28 WIB"
   },
   "KiXnq1t4x8w": {
     "org_slug": "nawasena-live",
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-31 09:13 WIB"
+    "generated_at": "2026-12-31 09:28 WIB"
   },
   "eqrJq0nwLn4": {
     "org_slug": "afterain",
     "ch_slug": "delia-rinquinn-afterain",
     "ch_name": "Delia Rinquinn【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-31 09:13 WIB"
+    "generated_at": "2026-12-31 09:28 WIB"
+  },
+  "iwNQLI_D9is": {
+    "org_slug": "yorukaze",
+    "ch_slug": "crystallyn-caparina",
+    "ch_name": "Crystallyn Caparina",
+    "status": "live",
+    "generated_at": "2026-12-31 09:28 WIB"
   }
 }
