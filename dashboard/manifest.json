@@ -103576,7 +103576,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-31 17:45 WIB"
+    "generated_at": "2026-12-31 18:00 WIB"
   },
   "HeFB-cw4FQg": {
     "org_slug": "miqela",
@@ -103659,8 +103659,8 @@
     "org_slug": "laeta",
     "ch_slug": "shiraishi-oriel-laeta",
     "ch_name": "Shiraishi Oriel【LAETA】",
-    "status": "live",
-    "generated_at": "2026-12-31 17:45 WIB"
+    "status": "vod",
+    "generated_at": "2026-12-31 18:00 WIB"
   },
   "USWLxTA92Tc": {
     "org_slug": "dasoriyal",
@@ -103681,7 +103681,7 @@
     "ch_slug": "ayakocak-miqela",
     "ch_name": "Ayakocak【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-31 17:45 WIB"
+    "generated_at": "2026-12-31 18:00 WIB"
   },
   "c9qha1BpSHk": {
     "org_slug": "nihil-action",
@@ -104760,5 +104760,19 @@
     "ch_name": "tapiocaalice 【Negi no Tomodachi】",
     "status": "vod",
     "generated_at": "2026-12-31 17:36 WIB"
+  },
+  "NQfjt8cVS4o": {
+    "org_slug": "crims-on",
+    "ch_slug": "iana-crims-on",
+    "ch_name": "Iana【CRIMS:on】",
+    "status": "live",
+    "generated_at": "2026-12-31 18:00 WIB"
+  },
+  "ZRvEYeX8Qws": {
+    "org_slug": "dasoriyal",
+    "ch_slug": "gabriel-abyssia-dasoriyal",
+    "ch_name": "Gabriel Abyssia『 DASORiYAL 』",
+    "status": "live",
+    "generated_at": "2026-12-31 18:00 WIB"
   }
 }
