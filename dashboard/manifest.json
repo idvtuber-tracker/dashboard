@@ -103555,7 +103555,7 @@
     "ch_slug": "matchuan-nawasena",
     "ch_name": "Matchuan [NAWASENA]",
     "status": "live",
-    "generated_at": "2026-12-31 11:34 WIB"
+    "generated_at": "2026-12-31 11:49 WIB"
   },
   "eqrJq0nwLn4": {
     "org_slug": "afterain",
@@ -103569,34 +103569,41 @@
     "ch_slug": "crystallyn-caparina",
     "ch_name": "Crystallyn Caparina",
     "status": "live",
-    "generated_at": "2026-12-31 11:34 WIB"
+    "generated_at": "2026-12-31 11:49 WIB"
   },
   "4yZezkcuYu0": {
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2026-12-31 11:34 WIB"
+    "generated_at": "2026-12-31 11:49 WIB"
   },
   "HeFB-cw4FQg": {
     "org_slug": "miqela",
     "ch_slug": "stellaria-vernakila-ch-miqela",
     "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2026-12-31 11:34 WIB"
+    "generated_at": "2026-12-31 11:49 WIB"
   },
   "hmgjjV7vc3U": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
     "status": "live",
-    "generated_at": "2026-12-31 11:34 WIB"
+    "generated_at": "2026-12-31 11:49 WIB"
   },
   "nw4jsZr7Wj4": {
     "org_slug": "afterain",
     "ch_slug": "avy-inkaiserin-afterain",
     "ch_name": "Avy Inkaiserin 【AFTERAIN】",
     "status": "live",
-    "generated_at": "2026-12-31 11:34 WIB"
+    "generated_at": "2026-12-31 11:49 WIB"
+  },
+  "W3xCLTbNW_I": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2026-12-31 11:49 WIB"
   }
 }
