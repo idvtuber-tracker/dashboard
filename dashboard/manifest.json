@@ -105431,7 +105431,7 @@
     "ch_slug": "ibame-masagi-hibikasekai",
     "ch_name": "Ibame Masagi 🗝  〖 HIBIKASEKAI 】",
     "status": "live",
-    "generated_at": "2027-01-02 00:44 WIB"
+    "generated_at": "2027-01-02 00:55 WIB"
   },
   "ecxmSM3XE68": {
     "org_slug": "aisatset",
@@ -105465,8 +105465,8 @@
     "org_slug": "utora",
     "ch_slug": "violetta-calytrix",
     "ch_name": "Violetta Calytrix",
-    "status": "live",
-    "generated_at": "2027-01-02 00:44 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-02 00:55 WIB"
   },
   "-DkgJ7uv0lU": {
     "org_slug": "whicker-butler",
@@ -105487,7 +105487,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-02 00:44 WIB"
+    "generated_at": "2027-01-02 00:55 WIB"
   },
   "UpW_DTstD6E": {
     "org_slug": "cozycazt",
@@ -105501,7 +105501,7 @@
     "ch_slug": "hasegawa-miu",
     "ch_name": "Hasegawa Miu",
     "status": "live",
-    "generated_at": "2027-01-02 00:44 WIB"
+    "generated_at": "2027-01-02 00:55 WIB"
   },
   "sIIOnt7RagE": {
     "org_slug": "wakukira",
@@ -105514,7 +105514,14 @@
     "org_slug": "vilitera",
     "ch_slug": "mahiru-rui-ch-vilitera-id",
     "ch_name": "Mahiru Rui Ch. VILITERA-ID",
+    "status": "vod",
+    "generated_at": "2027-01-02 00:55 WIB"
+  },
+  "idfwj0FLjZo": {
+    "org_slug": "miqela",
+    "ch_slug": "stellaria-vernakila-ch-miqela",
+    "ch_name": "Stellaria Vernakila Ch.【MIQELA】",
     "status": "live",
-    "generated_at": "2027-01-02 00:44 WIB"
+    "generated_at": "2027-01-02 00:55 WIB"
   }
 }
