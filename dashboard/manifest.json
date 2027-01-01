@@ -105200,7 +105200,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 13:04 WIB"
+    "generated_at": "2027-01-01 13:20 WIB"
   },
   "MsPwyIJ8JLM": {
     "org_slug": "aisatset",
@@ -105214,13 +105214,27 @@
     "ch_slug": "kalani-rainash-asobu",
     "ch_name": "Kalani Rainash 【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 13:04 WIB"
+    "generated_at": "2027-01-01 13:20 WIB"
   },
   "iFvn0Hlua0s": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2027-01-01 13:04 WIB"
+    "generated_at": "2027-01-01 13:20 WIB"
+  },
+  "xdiImKMlx88": {
+    "org_slug": "nihil-action",
+    "ch_slug": "kumis-aster-nihil-action",
+    "ch_name": "Kumis Aster 〘 Nihil Action 〙",
+    "status": "live",
+    "generated_at": "2027-01-01 13:20 WIB"
+  },
+  "kL1VoyKgsF8": {
+    "org_slug": "aisatset",
+    "ch_slug": "ungaume-aisatset-id",
+    "ch_name": "UngaUme【AISATSET ID】",
+    "status": "live",
+    "generated_at": "2027-01-01 13:20 WIB"
   }
 }
