@@ -105200,7 +105200,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 18:42 WIB"
+    "generated_at": "2027-01-01 18:57 WIB"
   },
   "MsPwyIJ8JLM": {
     "org_slug": "aisatset",
@@ -105213,8 +105213,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "kalani-rainash-asobu",
     "ch_name": "Kalani Rainash 【ASOBU】",
-    "status": "live",
-    "generated_at": "2027-01-01 18:42 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 18:57 WIB"
   },
   "iFvn0Hlua0s": {
     "org_slug": "neoespoir",
@@ -105283,8 +105283,8 @@
     "org_slug": "yunome",
     "ch_slug": "yogiri-saya-yunome",
     "ch_name": "Yogiri Saya【YUNOME】",
-    "status": "live",
-    "generated_at": "2027-01-01 18:42 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 18:57 WIB"
   },
   "kqlMPU10FN4": {
     "org_slug": "uver-id",
@@ -105298,7 +105298,7 @@
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 18:42 WIB"
+    "generated_at": "2027-01-01 18:57 WIB"
   },
   "ZjSovUjwQZU": {
     "org_slug": "mejikuhibiniu",
@@ -105312,6 +105312,6 @@
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2027-01-01 18:42 WIB"
+    "generated_at": "2027-01-01 18:57 WIB"
   }
 }
