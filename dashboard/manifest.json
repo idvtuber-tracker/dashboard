@@ -105200,20 +105200,20 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 11:44 WIB"
+    "generated_at": "2027-01-01 12:00 WIB"
   },
   "MsPwyIJ8JLM": {
     "org_slug": "aisatset",
     "ch_slug": "ungaume-aisatset-id",
     "ch_name": "UngaUme【AISATSET ID】",
-    "status": "live",
-    "generated_at": "2027-01-01 11:44 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 12:00 WIB"
   },
   "DDyebflVCtA": {
     "org_slug": "asobu-production",
     "ch_slug": "kalani-rainash-asobu",
     "ch_name": "Kalani Rainash 【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 11:44 WIB"
+    "generated_at": "2027-01-01 12:00 WIB"
   }
 }
