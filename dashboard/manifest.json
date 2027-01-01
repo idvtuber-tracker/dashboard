@@ -105200,7 +105200,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "generated_at": "2027-01-01 18:42 WIB"
   },
   "MsPwyIJ8JLM": {
     "org_slug": "aisatset",
@@ -105214,7 +105214,7 @@
     "ch_slug": "kalani-rainash-asobu",
     "ch_name": "Kalani Rainash 【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "generated_at": "2027-01-01 18:42 WIB"
   },
   "iFvn0Hlua0s": {
     "org_slug": "neoespoir",
@@ -105262,29 +105262,29 @@
     "org_slug": "afterain",
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
-    "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 18:42 WIB"
   },
   "EOcQjkWcgcE": {
     "org_slug": "magisona",
     "ch_slug": "iofiel-feliz-ch-magisona",
     "ch_name": "ioFiel Feliz Ch.【MagiSona】",
-    "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 18:42 WIB"
   },
   "qEy9MuEWkm8": {
     "org_slug": "aisatset",
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
-    "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 18:42 WIB"
   },
   "K-Aj5l_gsdc": {
     "org_slug": "yunome",
     "ch_slug": "yogiri-saya-yunome",
     "ch_name": "Yogiri Saya【YUNOME】",
     "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "generated_at": "2027-01-01 18:42 WIB"
   },
   "kqlMPU10FN4": {
     "org_slug": "uver-id",
@@ -105298,20 +105298,20 @@
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "generated_at": "2027-01-01 18:42 WIB"
   },
   "ZjSovUjwQZU": {
     "org_slug": "mejikuhibiniu",
     "ch_slug": "airia-eroselle-mejikuhibiniu",
     "ch_name": "Airia Eroselle【Mejikuhibiniu】",
-    "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 18:42 WIB"
   },
   "_bUo_EUBeGU": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2027-01-01 18:22 WIB"
+    "generated_at": "2027-01-01 18:42 WIB"
   }
 }
