@@ -105200,7 +105200,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
   },
   "MsPwyIJ8JLM": {
     "org_slug": "aisatset",
@@ -105214,7 +105214,7 @@
     "ch_slug": "kalani-rainash-asobu",
     "ch_name": "Kalani Rainash 【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
   },
   "iFvn0Hlua0s": {
     "org_slug": "neoespoir",
@@ -105242,7 +105242,7 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
   },
   "ONCOni1A6pQ": {
     "org_slug": "kymera",
@@ -105263,41 +105263,48 @@
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
   },
   "EOcQjkWcgcE": {
     "org_slug": "magisona",
     "ch_slug": "iofiel-feliz-ch-magisona",
     "ch_name": "ioFiel Feliz Ch.【MagiSona】",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
   },
   "qEy9MuEWkm8": {
     "org_slug": "aisatset",
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
   },
   "K-Aj5l_gsdc": {
     "org_slug": "yunome",
     "ch_slug": "yogiri-saya-yunome",
     "ch_name": "Yogiri Saya【YUNOME】",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
   },
   "kqlMPU10FN4": {
     "org_slug": "uver-id",
     "ch_slug": "shana-ophelia-uver-id",
     "ch_name": "Shana Ophelia [ UVER ID ]",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
   },
   "tXJG6yEaSo8": {
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 17:21 WIB"
+    "generated_at": "2027-01-01 17:36 WIB"
+  },
+  "ZjSovUjwQZU": {
+    "org_slug": "mejikuhibiniu",
+    "ch_slug": "airia-eroselle-mejikuhibiniu",
+    "ch_name": "Airia Eroselle【Mejikuhibiniu】",
+    "status": "live",
+    "generated_at": "2027-01-01 17:36 WIB"
   }
 }
