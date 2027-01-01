@@ -105200,7 +105200,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "generated_at": "2027-01-01 16:46 WIB"
   },
   "MsPwyIJ8JLM": {
     "org_slug": "aisatset",
@@ -105214,14 +105214,14 @@
     "ch_slug": "kalani-rainash-asobu",
     "ch_name": "Kalani Rainash 【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "generated_at": "2027-01-01 16:46 WIB"
   },
   "iFvn0Hlua0s": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "generated_at": "2027-01-01 16:46 WIB"
   },
   "xdiImKMlx88": {
     "org_slug": "nihil-action",
@@ -105242,41 +105242,48 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "generated_at": "2027-01-01 16:46 WIB"
   },
   "ONCOni1A6pQ": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
-    "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-01 16:46 WIB"
   },
   "rSm4_5b5hIE": {
     "org_slug": "uver-id",
     "ch_slug": "nephthya-anya-ch-uver-id",
     "ch_name": "Nephthya Anya Ch. [ UVER ID ]",
     "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "generated_at": "2027-01-01 16:46 WIB"
   },
   "qRn0Z2qZdUU": {
     "org_slug": "afterain",
     "ch_slug": "sierra-mooniva",
     "ch_name": "Sierra Mooniva",
     "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "generated_at": "2027-01-01 16:46 WIB"
   },
   "EOcQjkWcgcE": {
     "org_slug": "magisona",
     "ch_slug": "iofiel-feliz-ch-magisona",
     "ch_name": "ioFiel Feliz Ch.【MagiSona】",
     "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "generated_at": "2027-01-01 16:46 WIB"
   },
   "qEy9MuEWkm8": {
     "org_slug": "aisatset",
     "ch_slug": "blessicaa-aisatset-id",
     "ch_name": "Blessicaa【AISATSET ID】",
     "status": "live",
-    "generated_at": "2027-01-01 16:31 WIB"
+    "generated_at": "2027-01-01 16:46 WIB"
+  },
+  "K-Aj5l_gsdc": {
+    "org_slug": "yunome",
+    "ch_slug": "yogiri-saya-yunome",
+    "ch_name": "Yogiri Saya【YUNOME】",
+    "status": "live",
+    "generated_at": "2027-01-01 16:46 WIB"
   }
 }
