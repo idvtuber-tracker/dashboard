@@ -105557,7 +105557,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-02 14:02 WIB"
+    "generated_at": "2027-01-02 14:18 WIB"
   },
   "xRIP3e3UUbw": {
     "org_slug": "laeta",
@@ -105571,7 +105571,7 @@
     "ch_slug": "agata-seven-versa",
     "ch_name": "Agata Seven【VERSA】",
     "status": "live",
-    "generated_at": "2027-01-02 14:02 WIB"
+    "generated_at": "2027-01-02 14:18 WIB"
   },
   "pG6uJ5lSw3Q": {
     "org_slug": "nawasena-live",
@@ -105579,5 +105579,12 @@
     "ch_name": "MooMi Latte 【NAWASENA】",
     "status": "vod",
     "generated_at": "2027-01-02 13:47 WIB"
+  },
+  "jsZT6A_4rzU": {
+    "org_slug": "versa",
+    "ch_slug": "alarich-versa",
+    "ch_name": "Alarich【VERSA】",
+    "status": "live",
+    "generated_at": "2027-01-02 14:18 WIB"
   }
 }
