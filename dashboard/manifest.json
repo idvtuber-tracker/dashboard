@@ -105557,7 +105557,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-02 18:48 WIB"
+    "generated_at": "2027-01-02 18:56 WIB"
   },
   "xRIP3e3UUbw": {
     "org_slug": "laeta",
@@ -105634,20 +105634,34 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2027-01-02 18:48 WIB"
+    "generated_at": "2027-01-02 18:56 WIB"
   },
   "OxkqopsaBF0": {
     "org_slug": "ukoi-virtual",
     "ch_slug": "allencia-nirvellia-ukoi-virtual",
     "ch_name": "Allencia Nirvellia【UKOI Virtual】",
     "status": "live",
-    "generated_at": "2027-01-02 18:48 WIB"
+    "generated_at": "2027-01-02 18:56 WIB"
   },
   "G2-r0t7NOQU": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2027-01-02 18:48 WIB"
+    "generated_at": "2027-01-02 18:56 WIB"
+  },
+  "lmDs6sIRTDg": {
+    "org_slug": "kymera",
+    "ch_slug": "pomu-vr-ky-mera",
+    "ch_name": "Pomu VR 『 KY:MERA 』",
+    "status": "live",
+    "generated_at": "2027-01-02 18:56 WIB"
+  },
+  "f1lHd61Lgrk": {
+    "org_slug": "anxia",
+    "ch_slug": "scarla-catessa-anxia",
+    "ch_name": "Scarla Catessa【ANXiA】",
+    "status": "live",
+    "generated_at": "2027-01-02 18:56 WIB"
   }
 }
