@@ -105557,7 +105557,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-02 14:48 WIB"
+    "generated_at": "2027-01-02 15:03 WIB"
   },
   "xRIP3e3UUbw": {
     "org_slug": "laeta",
@@ -105585,13 +105585,27 @@
     "ch_slug": "alarich-versa",
     "ch_name": "Alarich【VERSA】",
     "status": "live",
-    "generated_at": "2027-01-02 14:48 WIB"
+    "generated_at": "2027-01-02 15:03 WIB"
   },
   "61W8iCqbLG0": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2027-01-02 14:48 WIB"
+    "generated_at": "2027-01-02 15:03 WIB"
+  },
+  "JGyClmm5_HM": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "moomi-latte-nawasena",
+    "ch_name": "MooMi Latte 【NAWASENA】",
+    "status": "live",
+    "generated_at": "2027-01-02 15:03 WIB"
+  },
+  "1ou0b39caBc": {
+    "org_slug": "aisatset",
+    "ch_slug": "ungaume-aisatset-id",
+    "ch_name": "UngaUme【AISATSET ID】",
+    "status": "live",
+    "generated_at": "2027-01-02 15:03 WIB"
   }
 }
