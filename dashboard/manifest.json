@@ -105528,22 +105528,22 @@
     "org_slug": "neoespoir",
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
-    "status": "live",
-    "generated_at": "2027-01-02 11:53 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-02 12:13 WIB"
   },
   "U8t_iJV2h8Y": {
     "org_slug": "kira-idol-project",
     "ch_slug": "moehara-shizuku-ch-kira-idol",
     "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
-    "status": "live",
-    "generated_at": "2027-01-02 11:53 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-02 12:13 WIB"
   },
   "hkGkPoMGszo": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2027-01-02 11:53 WIB"
+    "generated_at": "2027-01-02 12:13 WIB"
   },
   "Dtgsb0Lgd3Q": {
     "org_slug": "hibikasekai",
@@ -105557,13 +105557,27 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-02 11:53 WIB"
+    "generated_at": "2027-01-02 12:13 WIB"
   },
   "xRIP3e3UUbw": {
     "org_slug": "laeta",
     "ch_slug": "mila-dragon-laeta",
     "ch_name": "Mila Dragon【LAETA】",
     "status": "live",
-    "generated_at": "2027-01-02 11:53 WIB"
+    "generated_at": "2027-01-02 12:13 WIB"
+  },
+  "L4PArJEofDs": {
+    "org_slug": "versa",
+    "ch_slug": "agata-seven-versa",
+    "ch_name": "Agata Seven【VERSA】",
+    "status": "live",
+    "generated_at": "2027-01-02 12:13 WIB"
+  },
+  "pG6uJ5lSw3Q": {
+    "org_slug": "nawasena-live",
+    "ch_slug": "moomi-latte-nawasena",
+    "ch_name": "MooMi Latte 【NAWASENA】",
+    "status": "live",
+    "generated_at": "2027-01-02 12:13 WIB"
   }
 }
