@@ -105557,7 +105557,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-02 17:44 WIB"
+    "generated_at": "2027-01-02 17:59 WIB"
   },
   "xRIP3e3UUbw": {
     "org_slug": "laeta",
@@ -105612,15 +105612,15 @@
     "org_slug": "dasoriyal",
     "ch_slug": "hali-ch-dasoriyal",
     "ch_name": "Hali Ch. 『 DASORiYAL 』",
-    "status": "live",
-    "generated_at": "2027-01-02 17:44 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-02 17:59 WIB"
   },
   "HY-CGz3OK9Y": {
     "org_slug": "noisette",
     "ch_slug": "chinami-fumi-noisette",
     "ch_name": "Chinami Fumi【Noisette】",
     "status": "live",
-    "generated_at": "2027-01-02 17:44 WIB"
+    "generated_at": "2027-01-02 17:59 WIB"
   },
   "zEDp3T4pURw": {
     "org_slug": "afterain",
@@ -105634,6 +105634,13 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2027-01-02 17:44 WIB"
+    "generated_at": "2027-01-02 17:59 WIB"
+  },
+  "OxkqopsaBF0": {
+    "org_slug": "ukoi-virtual",
+    "ch_slug": "allencia-nirvellia-ukoi-virtual",
+    "ch_name": "Allencia Nirvellia【UKOI Virtual】",
+    "status": "live",
+    "generated_at": "2027-01-02 17:59 WIB"
   }
 }
