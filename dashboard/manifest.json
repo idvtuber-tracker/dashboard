@@ -105557,7 +105557,7 @@
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-02 17:59 WIB"
+    "generated_at": "2027-01-02 18:14 WIB"
   },
   "xRIP3e3UUbw": {
     "org_slug": "laeta",
@@ -105620,7 +105620,7 @@
     "ch_slug": "chinami-fumi-noisette",
     "ch_name": "Chinami Fumi【Noisette】",
     "status": "live",
-    "generated_at": "2027-01-02 17:59 WIB"
+    "generated_at": "2027-01-02 18:14 WIB"
   },
   "zEDp3T4pURw": {
     "org_slug": "afterain",
@@ -105634,13 +105634,20 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2027-01-02 17:59 WIB"
+    "generated_at": "2027-01-02 18:14 WIB"
   },
   "OxkqopsaBF0": {
     "org_slug": "ukoi-virtual",
     "ch_slug": "allencia-nirvellia-ukoi-virtual",
     "ch_name": "Allencia Nirvellia【UKOI Virtual】",
     "status": "live",
-    "generated_at": "2027-01-02 17:59 WIB"
+    "generated_at": "2027-01-02 18:14 WIB"
+  },
+  "G2-r0t7NOQU": {
+    "org_slug": "whicker-butler",
+    "ch_slug": "lilian-grimmxandra",
+    "ch_name": "Lilian Grimmxandra",
+    "status": "live",
+    "generated_at": "2027-01-02 18:14 WIB"
   }
 }
