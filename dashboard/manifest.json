@@ -105486,8 +105486,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
-    "status": "live",
-    "generated_at": "2027-01-02 10:02 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-02 10:17 WIB"
   },
   "UpW_DTstD6E": {
     "org_slug": "cozycazt",
@@ -105529,20 +105529,41 @@
     "ch_slug": "kurotsuki-amaris-ch",
     "ch_name": "Kurotsuki Amaris Ch.",
     "status": "live",
-    "generated_at": "2027-01-02 10:02 WIB"
+    "generated_at": "2027-01-02 10:17 WIB"
   },
   "U8t_iJV2h8Y": {
     "org_slug": "kira-idol-project",
     "ch_slug": "moehara-shizuku-ch-kira-idol",
     "ch_name": "Moehara Shizuku CH.モエハラ雫 [KIRA IDOL]",
     "status": "live",
-    "generated_at": "2027-01-02 10:02 WIB"
+    "generated_at": "2027-01-02 10:17 WIB"
   },
   "hkGkPoMGszo": {
     "org_slug": "neoespoir",
     "ch_slug": "nachann-wa-harmonie-ch",
     "ch_name": "Nachann Wa Harmonie Ch.",
     "status": "live",
-    "generated_at": "2027-01-02 10:02 WIB"
+    "generated_at": "2027-01-02 10:17 WIB"
+  },
+  "Dtgsb0Lgd3Q": {
+    "org_slug": "hibikasekai",
+    "ch_slug": "alex-von-astaroth-hibikasekai",
+    "ch_name": "Alex von Astaroth 🦇 🦊〖 HIBIKASEKAI 】",
+    "status": "live",
+    "generated_at": "2027-01-02 10:17 WIB"
+  },
+  "AUxA2SRtnh8": {
+    "org_slug": "asobu-production",
+    "ch_slug": "keira-nakayura-asobu",
+    "ch_name": "Keira Nakayura【ASOBU】",
+    "status": "live",
+    "generated_at": "2027-01-02 10:17 WIB"
+  },
+  "xRIP3e3UUbw": {
+    "org_slug": "laeta",
+    "ch_slug": "mila-dragon-laeta",
+    "ch_name": "Mila Dragon【LAETA】",
+    "status": "live",
+    "generated_at": "2027-01-02 10:17 WIB"
   }
 }
