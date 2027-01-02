@@ -105556,8 +105556,8 @@
     "org_slug": "asobu-production",
     "ch_slug": "keira-nakayura-asobu",
     "ch_name": "Keira Nakayura【ASOBU】",
-    "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "xRIP3e3UUbw": {
     "org_slug": "laeta",
@@ -105634,69 +105634,83 @@
     "ch_slug": "lyanna-chernovskaya",
     "ch_name": "Lyanna Chernovskaya",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "OxkqopsaBF0": {
     "org_slug": "ukoi-virtual",
     "ch_slug": "allencia-nirvellia-ukoi-virtual",
     "ch_name": "Allencia Nirvellia【UKOI Virtual】",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "G2-r0t7NOQU": {
     "org_slug": "whicker-butler",
     "ch_slug": "lilian-grimmxandra",
     "ch_name": "Lilian Grimmxandra",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "lmDs6sIRTDg": {
     "org_slug": "kymera",
     "ch_slug": "pomu-vr-ky-mera",
     "ch_name": "Pomu VR 『 KY:MERA 』",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "f1lHd61Lgrk": {
     "org_slug": "anxia",
     "ch_slug": "scarla-catessa-anxia",
     "ch_name": "Scarla Catessa【ANXiA】",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "8V-9ieGg7zk": {
     "org_slug": "crims-on",
     "ch_slug": "selia-aisnith-crims-on",
     "ch_name": "Selia Aisnith 【CRIMS:on】",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "kXca10vKvPM": {
     "org_slug": "utora",
     "ch_slug": "onshannon",
     "ch_name": "ONShannon",
-    "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "status": "vod",
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "y3fhEgAYTUc": {
     "org_slug": "prism-nova",
     "ch_slug": "serika-cosmica-prism-nova",
     "ch_name": "Serika Cosmica 【Prism:NOVA】",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "n_LXQioMbOo": {
     "org_slug": "asobu-production",
     "ch_slug": "namazu-reire-asobu",
     "ch_name": "Namazu Reire【ASOBU】",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
   },
   "f3gRwbpQwFM": {
     "org_slug": "lvii",
     "ch_slug": "loudra-lvii",
     "ch_name": "LOUDra【LVII】",
     "status": "live",
-    "generated_at": "2027-01-02 19:03 WIB"
+    "generated_at": "2027-01-02 19:18 WIB"
+  },
+  "Zyt_tc0tz9c": {
+    "org_slug": "prism-nova",
+    "ch_slug": "thalia-symphonia-prism-nova",
+    "ch_name": "Thalia Symphonia 【Prism:NOVA】",
+    "status": "live",
+    "generated_at": "2027-01-02 19:18 WIB"
+  },
+  "DRdOLEnTJpY": {
+    "org_slug": "prism-nova",
+    "ch_slug": "oxa-lydea-prism-nova",
+    "ch_name": "Oxa Lydea 【Prism:NOVA】",
+    "status": "live",
+    "generated_at": "2027-01-02 19:18 WIB"
   }
 }
